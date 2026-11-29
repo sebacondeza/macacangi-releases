@@ -1,0 +1,54 @@
+{
+	"events": [
+		{
+			"events": [
+				{
+					"type": "Play Cutscene",
+					"value1": "PerritoCueca1",
+					"value2": ""
+				}
+			],
+			"time": 10333.3333333333
+		},
+		{
+			"time": 40000,
+			"events": [
+				{
+					"value1": "PerritoCueca2",
+					"type": "Play Cutscene",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Play Cutscene",
+					"value1": "PerritoCueca3",
+					"value2": ""
+				}
+			],
+			"time": 42500
+		},
+		{
+			"events": [
+				{
+					"type": "Play Cutscene",
+					"value1": "PerritoCueca4",
+					"value2": ""
+				}
+			],
+			"time": 98333.3333333333
+		},
+		{
+			"time": 132166.666666667,
+			"events": [
+				{
+					"value1": "PerritoCueca5",
+					"type": "Play Cutscene",
+					"value2": ""
+				}
+			]
+		}
+	]
+}

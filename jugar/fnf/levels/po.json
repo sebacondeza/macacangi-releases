@@ -1,0 +1,17 @@
+{
+  "name": "Po'",
+  "location": "Fonda en la Mansión Dearest en la noche",
+  "songs": [
+    {
+      "name": "po",
+      "loading": "ultima-fonda",
+      "icon": "shaggy3",
+      "color": "#002D8A"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true,
+    "condition": "El Cierre"
+  }
+}

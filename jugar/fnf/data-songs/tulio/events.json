@@ -1,0 +1,259 @@
+{
+	"events": [
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "2.2",
+					"value2": ""
+				},
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			],
+			"time": 0
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Follow Pos",
+					"value1": "705",
+					"value2": "-80"
+				}
+			],
+			"time": 123.2
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Speed",
+					"value1": "0.1",
+					"value2": ""
+				}
+			],
+			"time": 5794.14193548387
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "",
+					"value2": "11.445"
+				},
+				{
+					"type": "Camera Follow Pos",
+					"value1": "450",
+					"value2": "-65"
+				},
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1.4,sineinout,11"
+				}
+			],
+			"time": 6193.54838709677
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Speed",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 17870.1
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Follow Pos",
+					"value1": "",
+					"value2": ""
+				},
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 18193.5483870968
+		},
+		{
+			"events": [
+				{
+					"type": "Move Camera to Character",
+					"value1": "dad",
+					"value2": "0.4,sineout,0,0"
+				}
+			],
+			"time": 18204.7483870968
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "2",
+					"value2": ""
+				}
+			],
+			"time": 18580.6451612903
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.9",
+					"value2": ""
+				}
+			],
+			"time": 30967.7419354839
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1.05,sineinout,3"
+				}
+			],
+			"time": 34060.1
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 37161.2903225807
+		},
+		{
+			"time": 49548.3870967742,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "1.05,sineinout,3"
+				}
+			]
+		},
+		{
+			"time": 54193.5483870968,
+			"events": [
+				{
+					"value1": "1.2",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 54975.8,
+			"events": [
+				{
+					"value1": "1.3",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 55548.7032258064,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sinein,0.3"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.9,sineinout,9"
+				}
+			],
+			"time": 60387.0967741936
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.2",
+					"value2": ""
+				}
+			],
+			"time": 80511.5999999996
+		},
+		{
+			"time": 81684.9,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sinein,0.4"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1.05,sineinout,3"
+				}
+			],
+			"time": 83612.6
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 88259.7999999999
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.97,sinein,0.3"
+				}
+			],
+			"time": 94261.6
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 106838.70967742
+		},
+		{
+			"time": 120774.193548387,
+			"events": [
+				{
+					"value1": "0",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				},
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "4"
+				}
+			]
+		}
+	]
+}

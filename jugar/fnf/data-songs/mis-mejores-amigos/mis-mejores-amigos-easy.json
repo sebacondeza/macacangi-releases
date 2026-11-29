@@ -1,0 +1,2118 @@
+{
+	"composer": "Mimikitty3 & Chisy_swing",
+	"songName": "WEB-iando",
+	"player": "mimi",
+	"events": [],
+	"girlfriend": "gf",
+	"charter": "Mimikitty3, Sulayre & Honton129",
+	"keys": 4,
+	"opponent": "sul",
+	"song": "mis-mejores-amigos",
+	"stage": "webfishing",
+	"sections": [
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 300
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 750
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 1200
+				},
+				{
+					"length": 150,
+					"data": 4,
+					"time": 1500,
+					"type": ""
+				},
+				{
+					"length": 150,
+					"data": 6,
+					"time": 1950,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 2700
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 3150
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 4350,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 4650,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 4050,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 3600,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"type": "Extra Character Sing (2)",
+					"time": 5100
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"type": "Extra Character Sing (2)",
+					"time": 5850
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"type": "Extra Character Sing (2)",
+					"time": 6150
+				},
+				{
+					"length": 150,
+					"data": 5,
+					"type": "Extra Character Sing (2)",
+					"time": 5550
+				},
+				{
+					"length": 150,
+					"data": 6,
+					"type": "Extra Character Sing (2)",
+					"time": 6450
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"type": "Extra Character Sing (2)",
+					"time": 6750
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"type": "Extra Character Sing (2)",
+					"time": 7050
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"length": 0,
+					"data": 7,
+					"type": "Extra Character Sing (2)",
+					"time": 7500
+				},
+				{
+					"length": 150,
+					"data": 5,
+					"type": "Extra Character Sing (2)",
+					"time": 7950
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"type": "Extra Character Sing (2)",
+					"time": 8400
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"type": "Extra Character Sing (2)",
+					"time": 8700
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"type": "Extra Character Sing (2)",
+					"time": 9000
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"type": "Extra Character Sing (2)",
+					"time": 9300
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"type": "Extra Character Sing (1)",
+					"time": 9900
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"type": "Extra Character Sing (1)",
+					"time": 10350
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"type": "Extra Character Sing (1)",
+					"time": 10650
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"type": "Extra Character Sing (1)",
+					"time": 10950
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "Extra Character Sing (1)",
+					"time": 11250
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"type": "Extra Character Sing (1)",
+					"time": 11550
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "Extra Character Sing (1)",
+					"time": 11850
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"length": 0,
+					"data": 2,
+					"type": "Extra Character Sing (1)",
+					"time": 12300
+				},
+				{
+					"length": 150,
+					"data": 3,
+					"type": "Extra Character Sing (1)",
+					"time": 12750
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "Extra Character Sing (1)",
+					"time": 13050
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"type": "Extra Character Sing (1)",
+					"time": 13350
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"type": "Extra Character Sing (1)",
+					"time": 13650
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "Extra Character Sing (1)",
+					"time": 13950
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"type": "Extra Character Sing (1)",
+					"time": 14250
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 15300
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 15750
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 16350
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 16650
+				},
+				{
+					"length": 300,
+					"data": 3,
+					"time": 14700,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 15600,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 16050,
+					"type": ""
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 17100
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 17550
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 17850,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 18000,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 18750,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 19050,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 18450,
+					"type": ""
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 19500
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 19950
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 20400
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 20700
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 20850
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 21150
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 21300,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 21900
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 300,
+					"time": 22350
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 0,
+					"time": 22800
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 22950
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 23250
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 24000
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 21600,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 23700,
+					"type": "Extra Character Sing (2)"
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 23400,
+					"type": "Extra Character Sing (2)"
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 1,
+					"length": 0,
+					"time": 24300
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 2,
+					"length": 0,
+					"time": 25650
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 25950
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 26250
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 0,
+					"time": 26400
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 25200,
+					"type": "Extra Character Sing (1)"
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 24750,
+					"type": "Extra Character Sing (1)"
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 25050,
+					"type": "Extra Character Sing (1)"
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 26700
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 27150
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 27450
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 27600
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 27900
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 28200
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 28350
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 525,
+					"time": 28800
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 28800
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 28500,
+					"type": ""
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 31200
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 0,
+					"time": 29700
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 300,
+					"time": 30000
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 300,
+					"time": 30600
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 31500
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 32250
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 32400
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 33000
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 0,
+					"time": 33600
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 31950,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 33300,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 1,
+					"length": 150,
+					"time": 36000
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 33900
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 1,
+					"length": 0,
+					"time": 34350
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 1,
+					"length": 0,
+					"time": 34650
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 300,
+					"time": 34800
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 2,
+					"length": 300,
+					"time": 35400
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 36300
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 36600
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 37200
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 36900,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 37500,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 37800,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 37950,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 38100,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 38250,
+					"type": ""
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 5,
+					"length": 75,
+					"time": 38700
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 39000
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 39300
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 0,
+					"time": 39450
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 39600
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 0,
+					"time": 39750
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 40050
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 0,
+					"time": 40200
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 40500
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 40800
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 38400,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 41100
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 5,
+					"length": 0,
+					"time": 41250
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 5,
+					"length": 0,
+					"time": 41550
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 0,
+					"time": 41700
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 75,
+					"time": 42000
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 42300
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 42450
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 42750
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 43050
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 43200
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 43500
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 43800
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 44100
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 44250
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 44550
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 44700
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 44850
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 45150
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 45450
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 45600
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 46350
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 46800
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 47100
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 525,
+					"time": 48000
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 45900,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 46650,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 47400,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 47700,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 47850,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 48900
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 2,
+					"length": 300,
+					"time": 49200
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 1,
+					"length": 300,
+					"time": 49800
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 525,
+					"time": 50400
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 52800
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 300,
+					"time": 52200
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 300,
+					"time": 51600
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 51300
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 53100
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 300,
+					"time": 54000
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 54600
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 54900
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 53700,
+					"type": ""
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 55500
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 55950
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 56250
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 56550
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 57150
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 57450
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 56700,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 57900
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 58050
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 58500
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 58800
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 59100
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 59850
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 59550,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 1,
+					"length": 0,
+					"time": 60300
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 60750
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 61050
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 0,
+					"time": 61200
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 1,
+					"length": 0,
+					"time": 61500
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 61950
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 62250
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 0,
+					"time": 62400
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 525,
+					"time": 62400
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 60000,
+					"type": ""
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 0,
+					"time": 63300
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 63600
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 63900
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 64200
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 64500
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 525,
+					"time": 64800
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 67200
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 65700
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 5,
+					"length": 300,
+					"time": 66000
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 300,
+					"time": 66600
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 68100
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 150,
+					"time": 68400
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 69300
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 150,
+					"time": 69600
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 70500
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 300,
+					"time": 70800
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 300,
+					"time": 71400
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 600,
+					"time": 72000
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 72900
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 73200
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 73500
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 73800
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 74100
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 74400
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 74700
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 300,
+					"time": 75600
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 300,
+					"time": 76200
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 74850,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 75300,
+					"type": "Extra Character Sing (1)"
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 75000,
+					"type": "Extra Character Sing (1)"
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 77100
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 77550
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 77850
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 79050
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 78300,
+					"type": ""
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 78750,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 79500
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 79950
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 80250
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 80400
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 80700
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 81000
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 81300,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 81900
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 5,
+					"length": 150,
+					"time": 82350
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 82650
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 5,
+					"length": 0,
+					"time": 82950
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 150,
+					"time": 83250
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 0,
+					"time": 83550
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 83850
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 7,
+					"length": 0,
+					"time": 84300
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 5,
+					"length": 150,
+					"time": 84750
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 4,
+					"length": 0,
+					"time": 85800
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 0,
+					"time": 86100
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 85200,
+					"type": "Extra Character Sing (2)"
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 85500,
+					"type": "Extra Character Sing (2)"
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 0,
+					"time": 86700
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 150,
+					"time": 87150
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 87600
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 2,
+					"length": 0,
+					"time": 87900
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 0,
+					"time": 88350
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 88650
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 2,
+					"length": 0,
+					"time": 89100
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 3,
+					"length": 150,
+					"time": 89550
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 1,
+					"length": 0,
+					"time": 90150
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 89850
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 2,
+					"length": 0,
+					"time": 90450
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 0,
+					"length": 0,
+					"time": 90600
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 1,
+					"length": 0,
+					"time": 90900
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 91500
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 91950
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 92100
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 92250
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 92550
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 92850
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 93150
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 93450
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 93900
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 150,
+					"time": 94050
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 94350
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 94650
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 94800
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 95100
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 95250
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 95550
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 95850
+				},
+				{
+					"type": "Extra Character Sing (1)",
+					"data": 2,
+					"length": 150,
+					"time": 96000
+				},
+				{
+					"type": "Extra Character Sing (2)",
+					"data": 6,
+					"length": 150,
+					"time": 96000
+				}
+			],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [
+				{
+					"length": 150,
+					"data": 5,
+					"time": 96000,
+					"type": ""
+				},
+				{
+					"length": 150,
+					"data": 1,
+					"time": 96000,
+					"type": ""
+				}
+			],
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		}
+	],
+	"bpm": 100,
+	"speed": 2.5
+}

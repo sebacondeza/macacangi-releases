@@ -1,0 +1,25 @@
+{
+  "name": "Chocona",
+  "location": "Laboratorio Abandonado",
+  "render": "minnie",
+  "achievement": "W_minnie",
+  "songs": [
+    {
+      "name": "chocona",
+      "loading": "minnie",
+      "icon": "maracaculia",
+      "color": "#FFBEFF"
+    },
+    {
+      "name": "mouske-choque",
+      "loading": "minnie",
+      "icon": "minnie",
+      "color": "#ED42FF"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Canal 13"
+  }
+}

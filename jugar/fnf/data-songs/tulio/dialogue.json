@@ -1,0 +1,175 @@
+{
+  "dialogues": [
+    {
+      "character": "bf",
+      "text": "31minutos.tulio.d1",
+      "background": "tulontrivino/1",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/1"
+        }
+      ]
+    },
+    {
+      "character": "bodoque",
+      "text": "31minutos.tulio.d2",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/2"
+        }
+      ]
+    },
+    {
+      "character": "bodoque",
+      "text": "31minutos.tulio.d3",
+      "background": "tulontrivino/2",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/3"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "31minutos.tulio.d31", 
+      "background": "tulontrivino/7",
+	  "automaticPass": true,
+      "speed": 0.18,	  
+      "boxAlpha": 0,
+      "skipTransition": true,	  
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/locutor"
+        }
+      ],
+      "boxSounds": {
+        "writeVolume": 0
+      }
+    },
+    {
+      "character": "juanin",
+      "text": "31minutos.tulio.d4",
+      "skipTransition": true,	  
+      "background": "tulontrivino/3",	  
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/4"
+        }
+      ]
+    },
+    {
+      "character": "bodoque",
+      "text": "31minutos.tulio.d5",
+      "background": "tulontrivino/4",	  
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/5"
+        },
+		{
+          "audio": "general_sfx/minutos_wosh",
+		  "priority": true,
+		  "group": 2		  		  
+        }
+      ]
+    },	
+    {
+      "character": "tulio",
+      "text": "31minutos.tulio.d6",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/6"
+        }
+      ]
+    },	
+    {
+      "character": "bodoque",
+      "text": "31minutos.tulio.d7",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/7"
+        }
+      ]
+    },	
+    {
+      "character": "bodoque",
+      "text": "31minutos.tulio.d71",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/8"
+        }
+      ]
+    },		
+    {
+      "character": "bodoque",
+      "text": "31minutos.tulio.d72",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/9"
+        }
+      ]
+    },	
+    {
+      "character": "tulio",
+	  "background": "tulontrivino/5",	  
+      "text": "31minutos.tulio.d8",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/10"
+        }
+      ]  
+    },	
+    {
+      "character": "bodoque",
+      "text": "31minutos.tulio.d9",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/11"
+        }
+      ]  
+    },
+    {
+      "character": "tulio",
+      "text": "31minutos.tulio.d10",
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/12"
+        }
+      ]	  
+    },
+    {
+      "character": "bodoque",
+      "text": "31minutos.tulio.d11",  
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/13"
+        }
+      ]	  
+    },
+    {
+      "character": "tulio",
+      "text": "31minutos.tulio.d12",
+      "background": "tulontrivino/4",	    
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/14"
+        }
+      ]
+    },	
+    {
+      "character": "juanin",
+      "text": "31minutos.tulio.d13",	  
+      "background": "tulontrivino/6",	  
+      "sounds": [
+        {
+          "audio": "31minutos/desgracia/15",
+		     "priority": true	  
+        },
+		{
+          "audio": "general_sfx/cortina_minutos",
+		  "priority": true,
+		  "group": 2		  		  
+        }
+      ]
+    }	
+  ]
+}

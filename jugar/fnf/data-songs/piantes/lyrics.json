@@ -1,0 +1,393 @@
+{
+  "subtitles": [
+    {
+      "time": 127,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 135,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 143,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 150,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 159,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 167,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 175,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 182,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 195,
+      "id": "piantes.lyrics.walala"
+    },
+    {
+      "time": 210,
+      "id": "piantes.lyrics.elegante"
+    },
+    {
+      "time": 223,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 231,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 239,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 246,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 254,
+      "id": "piantes.lyrics.verso1"
+    },
+    {
+      "time": 263,
+      "id": "piantes.lyrics.verso2"
+    },
+    {
+      "time": 271,
+      "id": "piantes.lyrics.verso3"
+    },
+    {
+      "time": 279,
+      "id": "piantes.lyrics.verso4"
+    },
+    {
+      "time": 287,
+      "id": "piantes.lyrics.verso5"
+    },
+    {
+      "time": 295,
+      "id": "piantes.lyrics.verso6"
+    },
+    {
+      "time": 303,
+      "id": "piantes.lyrics.verso7"
+    },
+    {
+      "time": 310,
+      "id": "piantes.lyrics.verso8"
+    },
+    {
+      "time": 319,
+      "id": "piantes.lyrics.verso9"
+    },
+    {
+      "time": 327,
+      "id": "piantes.lyrics.verso10"
+    },
+    {
+      "time": 334,
+      "id": "piantes.lyrics.verso11"
+    },
+    {
+      "time": 343,
+      "id": "piantes.lyrics.verso12"
+    },
+    {
+      "time": 351,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 359,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 367,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 374,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 383,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 391,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 399,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 406,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 421,
+      "id": "piantes.lyrics.walala"
+    },
+    {
+      "time": 434,
+      "id": "piantes.lyrics.elegante"
+    },
+    {
+      "time": 447,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 455,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 463,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 470,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 478,
+      "id": "piantes.lyrics.verso13"
+    },
+        {
+      "time": 487,
+      "id": "piantes.lyrics.verso14"
+    },
+        {
+      "time": 494,
+      "id": "piantes.lyrics.verso15"
+    },
+        {
+      "time": 502,
+      "id": "piantes.lyrics.verso16"
+    },
+        {
+      "time": 509,
+      "id": "piantes.lyrics.verso17"
+    },
+        {
+      "time": 519,
+      "id": "piantes.lyrics.verso18"
+    },
+        {
+      "time": 526,
+      "id": "piantes.lyrics.verso19"
+    },
+        {
+      "time": 534,
+      "id": "piantes.lyrics.verso20"
+    },
+        {
+      "time": 542,
+      "id": "piantes.lyrics.verso21"
+    },
+        {
+      "time": 552,
+      "id": "piantes.lyrics.verso22"
+    },
+        {
+      "time": 559,
+      "id": "piantes.lyrics.verso23"
+    },
+        {
+      "time": 565,
+      "id": "piantes.lyrics.verso24"
+    },
+        {
+      "time": 573,
+      "id": "piantes.lyrics.verso25"
+    },
+        {
+      "time": 582,
+      "id": "piantes.lyrics.verso26"
+    },
+        {
+      "time": 590,
+      "id": "piantes.lyrics.verso27"
+    },
+        {
+      "time": 597,
+      "id": "piantes.lyrics.verso28"
+    },
+    {
+      "time": 607,
+      "id": "piantes.lyrics.somos"
+    },
+        {
+      "time": 614,
+      "id": "piantes.lyrics.cabros"
+    },
+        {
+      "time": 622,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 629,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 639,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 646,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 654,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 661,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 676,
+      "id": "piantes.lyrics.walala"
+    },
+    {
+      "time": 690,
+      "id": "piantes.lyrics.elegante"
+    },
+    {
+      "time": 703,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 710,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 718,
+      "id": "piantes.lyrics.chicos"
+    },
+        {
+      "time": 725,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 735,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 742,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 750,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 757,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 767,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 774,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 782,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 789,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 798,
+      "id": "piantes.lyrics.hardcore"
+    },
+    {
+      "time": 821,
+      "id": ""
+    },
+    {
+      "time": 830,
+      "id": "piantes.lyrics.hardcore"
+    },
+    {
+      "time": 849,
+      "id": ""
+    },
+    {
+      "time": 861,
+      "id": "piantes.lyrics.hardcore"
+    },
+    {
+      "time": 884,
+      "id": ""
+    },
+    {
+      "time": 893,
+      "id": "piantes.lyrics.hardcore"
+    },
+    {
+      "time": 917,
+      "id": "piantes.lyrics.walala"
+    }, 
+    {
+      "time": 926,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 934,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 941,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 949,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 958,
+      "id": "piantes.lyrics.somos"
+    },
+    {
+      "time": 966,
+      "id": "piantes.lyrics.cabros"
+    },
+    {
+      "time": 974,
+      "id": "piantes.lyrics.chicos"
+    },
+    {
+      "time": 980,
+      "id": "piantes.lyrics.pulentos"
+    },
+    {
+      "time": 996,
+      "id": "piantes.lyrics.walala"
+    },
+    {
+      "time": 1009,
+      "id": "piantes.lyrics.elegante"
+    },
+    { 
+      "time": 1025,
+      "id": ""
+    }
+  ]
+}
+

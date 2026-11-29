@@ -1,0 +1,25 @@
+{
+  "name": "En Tendencia",
+  "location": "Plaza de Armas, Santiago",
+  "render": "santiago",
+  "achievement": "W_tendencia",
+  "songs": [
+    {
+      "name": "waton",
+      "icon": "sharkie",
+      "loading": "watoniando",		  
+      "color": "#8BCDE1"
+    },
+    {
+      "name": "revilover",
+      "icon": "revilover",
+      "loading": "revilover",	
+      "color": "#B93018"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Capital del Funk"
+  }
+}

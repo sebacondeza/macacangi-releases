@@ -1,0 +1,119 @@
+{
+	"events": [
+		{
+			"time": 0,
+			"events": [
+				{
+					"value1": "monologomaritza",
+					"type": "Play Sound",
+					"value2": "0.7"
+				},
+				{
+					"value1": "2000",
+					"type": "Camera Follow Pos",
+					"value2": "600"
+				},
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1",
+					"value2": ""
+				},
+				{
+					"value1": "10",
+					"type": "Set Camera Speed",
+					"value2": ""
+				},
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				},
+				{
+					"type": "Empty Event",
+					"value1": "pichula",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Speed",
+					"value1": "0.02",
+					"value2": ""
+				},
+				{
+					"type": "Camera Follow Pos",
+					"value1": "",
+					"value2": ""
+				},
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.5,sinein,21"
+				}
+			],
+			"time": 166.666666666667
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "BLACK",
+					"value2": "10"
+				}
+			],
+			"time": 2666.66666666667
+		},
+		{
+			"time": 20815.9942626953,
+			"events": [
+				{
+					"value1": "",
+					"type": "Set Camera Speed",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "poronga",
+					"value2": ""
+				}
+			],
+			"time": 21000
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": ".8,SineInOut,10"
+				},
+				{
+					"type": "Camera Follow Pos",
+					"value1": "810",
+					"value2": "550"
+				},
+				{
+					"type": "Empty Event",
+					"value1": "conchetumare",
+					"value2": ""
+				}
+			],
+			"time": 181282.446438984
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "#000000",
+					"value2": "9999999"
+				}
+			],
+			"time": 191963.095206836
+		}
+	]
+}

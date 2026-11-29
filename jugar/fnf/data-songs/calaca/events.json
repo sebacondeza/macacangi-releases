@@ -1,0 +1,134 @@
+{
+	"events": [
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "2",
+					"value2": ""
+				}
+			],
+			"time": 0
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.9,sineinout,1"
+				}
+			],
+			"time": 20715.5056179775
+		},
+		{
+			"time": 21573.0337078652,
+			"events": [
+				{
+					"value1": "60",
+					"type": "3D Camera FOV",
+					"value2": "false"
+				},
+				{
+					"type": "Set Bop Frequency",
+					"value1": "9",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.6,sinein,0.4"
+				},
+				{
+					"type": "3D Camera FOV",
+					"value1": "42",
+					"value2": "false"
+				}
+			],
+			"time": 22588
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 22921.3483146067
+		},
+		{
+			"time": 43146.0674157303,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sineout,1"
+				}
+			]
+		},
+		{
+			"time": 65741.6000000003,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.6,sinein,0.3"
+				}
+			]
+		},
+		{
+			"time": 66067.4157303371,
+			"events": [
+				{
+					"value1": "2",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.7",
+					"value2": ""
+				}
+			],
+			"time": 87640.4494382024
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.6,sineout,2"
+				}
+			],
+			"time": 109163.783146068
+		},
+		{
+			"time": 109213.483146068,
+			"events": [
+				{
+					"value1": "",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				},
+				{
+					"type": "Set Bop Frequency",
+					"value1": "0",
+					"value2": ""
+				},
+				{
+					"type": "3D Camera FOV",
+					"value1": "40",
+					"value2": ""
+				}
+			]
+		}
+	]
+}

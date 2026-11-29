@@ -1,0 +1,19 @@
+{
+  "name": "Hatsune Miku!",
+  "location": "Unimarc del Iquique",
+  "render": "unimarc",
+  "songs": [
+    {
+      "name": "asereje",
+      "loading": "asereje",
+      "copyright": true,
+      "icon": "miku",
+      "color": "#F91890"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Unimarc"
+  }
+}

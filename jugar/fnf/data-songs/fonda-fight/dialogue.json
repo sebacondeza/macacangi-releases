@@ -1,0 +1,135 @@
+{
+  "dialogues": [
+    {
+      "character": "scooby",
+      "text": "fondafight.d1",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "background": "fonda fight/1",
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/1"
+        }
+      ],
+      "music": "unimarc_ambiente"
+	  },
+    {
+      "character": "shaggy",
+      "text": "fondafight.d2",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "background": "fonda fight/1",
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/2"
+        }
+      ]
+    },
+    {
+      "character": "matt",
+      "background": "fonda fight/2",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },          
+      "text": "fondafight.d3",
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/3"
+        },
+		    {
+          "audio": "general_sfx/cloth2",
+		      "group": 2		  		  
+        }
+      ]
+    },
+    {
+      "character": "scooby",
+      "background": "fonda fight/3",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "text": "fondafight.d4",
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/4"
+        }
+      ]
+    },
+    {
+      "character": "shaggy",
+      "background": "fonda fight/4",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "text": "fondafight.d5",
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/5"
+        }
+      ]
+    },
+    {
+      "character": "matt",
+      "background": "fonda fight/5",
+      "text": "fondafight.d6",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },          
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/6"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "fondafight.d7",
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/7"
+        }
+      ]
+    },
+    {
+      "character": "gf",
+      "background": "fonda fight/6",
+      "text": "fondafight.d8",
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/8"
+        },
+	      {
+          "audio": "general_sfx/cloth1",
+		      "group": 2		  
+        }
+      ]
+    },
+    {
+      "character": "maavo",
+      "text": "fondafight.d9",
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/9",
+          "loop": true
+        }
+      ]
+    },
+    {
+      "character": "matt",
+      "background": "fonda fight/7",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },          
+      "text": "fondafight.d10",
+      "sounds": [
+        {
+          "audio": "unimarc/fondaFight/10",
+		      "priority": true,
+	    	  "group": 2 		  
+        }
+      ]
+    }
+  ]
+}

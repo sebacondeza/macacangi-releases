@@ -1,0 +1,60 @@
+{
+  "dialogues": [
+    {
+      "character": "screwy",
+      "text": "screwy.d1",
+      "usePortraits": true,
+	    "charAnim": "normal",	  	  
+      "direction": "left",
+      "background": "#FFFFFF",
+      "sounds": [
+        {
+          "audio": "fondaDia/screwy/1"
+        }
+      ],
+      "music": "dialogueMusic"
+    },
+    {
+      "character": "screwy",
+      "text": "screwy.d2",
+      "usePortraits": true,
+	    "charAnim": "normal",	  	  
+      "direction": "left",
+      "sounds": [
+        {
+          "audio": "fondaDia/screwy/2"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "screwy.d3",
+      "sounds": [
+        {
+          "audio": "fondaDia/screwy/3"
+        }
+      ]
+    },
+        {
+      "character": "screwy",
+      "text": "screwy.d4",
+      "usePortraits": true,
+	    "charAnim": "normal",	  	  
+      "direction": "left",
+      "sounds": [
+        {
+          "audio": "fondaDia/screwy/4"
+        }
+      ]
+    },
+        {
+      "character": "bf",
+      "text": "screwy.d5",
+      "sounds": [
+        {
+          "audio": "fondaDia/screwy/5"
+        }
+      ]
+    }
+  ]
+}

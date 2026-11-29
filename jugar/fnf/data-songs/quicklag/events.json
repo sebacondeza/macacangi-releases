@@ -1,0 +1,819 @@
+{
+	"events": [
+		{
+			"time": 0,
+			"events": [
+				{
+					"value1": "intro_ultima",
+					"type": "Play Cutscene",
+					"value2": ""
+				},
+				{
+					"type": "Play Animation",
+					"value1": "cmurio",
+					"value2": "dad"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.63",
+					"value2": ""
+				},
+				{
+					"value1": "8",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			],
+			"time": 1490.68322981366
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "hudon",
+					"value2": "0.6"
+				}
+			],
+			"time": 3540.37267080745
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.55",
+					"value2": ""
+				}
+			],
+			"time": 4472.04968944099
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.7,sineinout,3"
+				},
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			],
+			"time": 7453.41614906832
+		},
+		{
+			"time": 8012.42236024845,
+			"events": [
+				{
+					"value1": "33",
+					"type": "Camera Follow Pos",
+					"value2": "500"
+				},
+				{
+					"type": "Empty Event",
+					"value1": "poketext",
+					"value2": "poketext.1"
+				}
+			]
+		},
+		{
+			"time": 8944.09937888199,
+			"events": [
+				{
+					"value1": "singLEFT",
+					"type": "Play Animation",
+					"value2": "BF"
+				}
+			]
+		},
+		{
+			"time": 10434.7826086957,
+			"events": [
+				{
+					"value1": "",
+					"type": "Camera Follow Pos",
+					"value2": ""
+				},
+				{
+					"value1": "2",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				},
+				{
+					"type": "Empty Event",
+					"value1": "poketextOFF",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.45,sinein,0.5"
+				}
+			],
+			"time": 13043.4782608696
+		},
+		{
+			"time": 13416.149068323,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 17888.198757764,
+			"events": [
+				{
+					"value1": "79",
+					"type": "Camera Follow Pos",
+					"value2": "240"
+				}
+			]
+		},
+		{
+			"time": 19378.8819875776,
+			"events": [
+				{
+					"value1": "poketext",
+					"type": "Empty Event",
+					"value2": "poketext.2"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "poketext",
+					"value2": "poketext.efectivo"
+				}
+			],
+			"time": 21987.5776397516
+		},
+		{
+			"time": 22360.248447205,
+			"events": [
+				{
+					"value1": "",
+					"type": "Camera Follow Pos",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "poketextOFF",
+					"value2": ""
+				}
+			],
+			"time": 24968.9440993789
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.6,sinein,1.4"
+				},
+				{
+					"type": "Set Bop Frequency",
+					"value1": "4",
+					"value2": ""
+				}
+			],
+			"time": 46211.1801242236
+		},
+		{
+			"events": [
+				{
+					"type": "Move Camera to Character",
+					"value1": "dad",
+					"value2": "0.5,expoin"
+				}
+			],
+			"time": 47142.8571428571
+		},
+		{
+			"time": 47701.8633540373,
+			"events": [
+				{
+					"value1": "2",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 71552.7950310559,
+			"events": [
+				{
+					"value1": "0.52",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 74534.1614906832,
+			"events": [
+				{
+					"value1": "79",
+					"type": "Camera Follow Pos",
+					"value2": "240"
+				},
+				{
+					"type": "Play Animation",
+					"value1": "singLEFT",
+					"value2": "BF"
+				},
+				{
+					"type": "Empty Event",
+					"value1": "poketext",
+					"value2": "poketext.3"
+				}
+			]
+		},
+		{
+			"time": 77515.5279503105,
+			"events": [
+				{
+					"value1": "",
+					"type": "Camera Follow Pos",
+					"value2": ""
+				},
+				{
+					"type": "Empty Event",
+					"value1": "poketextOFF",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 83478.2608695651,
+			"events": [
+				{
+					"value1": "79",
+					"type": "Camera Follow Pos",
+					"value2": "240"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "poketext",
+					"value2": "poketext.4"
+				}
+			],
+			"time": 84968.9440993788
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "poketext",
+					"value2": "poketext.efectivo"
+				}
+			],
+			"time": 87484.4720496894
+		},
+		{
+			"time": 89440.9937888198,
+			"events": [
+				{
+					"value1": "",
+					"type": "Camera Follow Pos",
+					"value2": ""
+				},
+				{
+					"type": "Empty Event",
+					"value1": "poketextOFF",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 94658.3850931677,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.6,sinein,0.7"
+				}
+			]
+		},
+		{
+			"time": 95403.7267080744,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Offset Changer",
+					"value1": "dad",
+					"value2": "50, 0"
+				},
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sineinout,22"
+				}
+			],
+			"time": 119032.989501953
+		},
+		{
+			"time": 119254.658385093,
+			"events": [
+				{
+					"value1": "4",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 140463.989257812,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Camera Offset Changer",
+					"value2": "300,0"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "hudoff",
+					"value2": "0.2"
+				}
+			],
+			"time": 142919.254658385
+		},
+		{
+			"time": 143093.699304414,
+			"events": [
+				{
+					"value1": "hypno",
+					"type": "Play Cutscene",
+					"value2": ""
+				},
+				{
+					"type": "Empty Event",
+					"value1": "poketext",
+					"value2": "poketext.lodijo"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Shaggy Trail Alpha",
+					"value1": "hypno",
+					"value2": ""
+				}
+			],
+			"time": 146086.956521739
+		},
+		{
+			"time": 147577.639751553,
+			"events": [
+				{
+					"value1": "0.5",
+					"type": "Camera Rotate On",
+					"value2": "5"
+				},
+				{
+					"value1": "true",
+					"type": "Hand Cam",
+					"value2": ""
+				},
+				{
+					"value1": "poketext",
+					"type": "Empty Event",
+					"value2": "poketext.8"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.5",
+					"value2": ""
+				},
+				{
+					"value1": "2",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				},
+				{
+					"value1": "0.024",
+					"type": "Set Bop Intensity",
+					"value2": ""
+				},
+				{
+					"value1": "poketextOFF",
+					"type": "Empty Event",
+					"value2": ""
+				}
+			],
+			"time": 149068.322981366
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "hudon",
+					"value2": "0.4"
+				}
+			],
+			"time": 160623.941930925
+		},
+		{
+			"time": 160993.788819876,
+			"events": [
+				{
+					"value1": "",
+					"type": "Camera Rotate Off",
+					"value2": ""
+				},
+				{
+					"value1": "0.6",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				},
+				{
+					"type": "Shaggy Trail Alpha",
+					"value1": "off",
+					"value2": ""
+				},
+				{
+					"value1": "poketext",
+					"type": "Empty Event",
+					"value2": "poketext.dead1"
+				}
+			]
+		},
+		{
+			"time": 163229.813664596,
+			"events": [
+				{
+					"value1": "poketextOFF",
+					"type": "Empty Event",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 172919.254658385,
+			"events": [
+				{
+					"value1": "0.5",
+					"type": "Camera Rotate On",
+					"value2": "5"
+				},
+				{
+					"value1": "0.6",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				},
+				{
+					"type": "Shaggy Trail Alpha",
+					"value1": "hypno",
+					"value2": ""
+				},
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				},
+				{
+					"value1": "poketext",
+					"type": "Empty Event",
+					"value2": "poketext.8"
+				}
+			]
+		},
+		{
+			"time": 175900.621118012,
+			"events": [
+				{
+					"value1": "poketextOFF",
+					"type": "Empty Event",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 184099.378881988
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "",
+					"value2": "0"
+				}
+			],
+			"time": 184239.130434783
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 184378.881987578
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "",
+					"value2": "0"
+				}
+			],
+			"time": 184518.633540373
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 184658.385093168
+		},
+		{
+			"time": 184844.720496894,
+			"events": [
+				{
+					"value1": "",
+					"type": "Camera Rotate Off",
+					"value2": ""
+				},
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "",
+					"value2": "0"
+				},
+				{
+					"type": "Shaggy Trail Alpha",
+					"value1": "off",
+					"value2": ""
+				},
+				{
+					"value1": "poketext",
+					"type": "Empty Event",
+					"value2": "poketext.dead2"
+				}
+			]
+		},
+		{
+			"time": 187267.080745342,
+			"events": [
+				{
+					"value1": "poketextOFF",
+					"type": "Empty Event",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "poketext",
+					"value2": "poketext.5"
+				}
+			],
+			"time": 194534.161490683
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "poketextOFF",
+					"value2": ""
+				}
+			],
+			"time": 198260.869565217
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "poketext",
+					"value2": "poketext.6"
+				}
+			],
+			"time": 214099.378881988
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.47",
+					"value2": ""
+				},
+				{
+					"type": "Play Animation",
+					"value1": "cmurio",
+					"value2": "dad"
+				},
+				{
+					"type": "Alt Idle Animation",
+					"value1": "dad",
+					"value2": "-alt"
+				},
+				{
+					"value1": "hypnoDEATH",
+					"type": "Play Sound",
+					"value2": ""
+				},
+				{
+					"value1": "dad",
+					"type": "Camera Offset Changer",
+					"value2": "0,0"
+				}
+			],
+			"time": 214658.385093168
+		},
+		{
+			"time": 215776.397515528,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Camera Offset Changer",
+					"value2": "0, 150"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "poketext",
+					"value2": "poketext.7"
+				}
+			],
+			"time": 216894.409937888
+		},
+		{
+			"time": 220621.118012423,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.75,sineinout,11"
+				},
+				{
+					"type": "Empty Event",
+					"value1": "poketextOFF",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "ending",
+					"value2": "dad"
+				},
+				{
+					"type": "Empty Event",
+					"value1": "hudoff",
+					"value2": "2"
+				},
+				{
+					"value1": "ending",
+					"type": "Play Sound",
+					"value2": "0.6"
+				},
+				{
+					"value1": "0.76",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				},
+				{
+					"type": "Camera Follow Pos",
+					"value1": "700",
+					"value2": "450"
+				},
+				{
+					"type": "Set Bop Intensity",
+					"value1": "0.00000001",
+					"value2": ""
+				}
+			],
+			"time": 232546.583850932
+		},
+		{
+			"time": 236645.962732919,
+			"events": [
+				{
+					"value1": "poketext",
+					"type": "Empty Event",
+					"value2": "poketext.ending1"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sineinout,7.9"
+				},
+				{
+					"type": "Camera Follow Pos",
+					"value1": "700",
+					"value2": "420"
+				}
+			],
+			"time": 237018.633540373
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Follow Pos",
+					"value1": "700",
+					"value2": "530"
+				},
+				{
+					"value1": "poketextOFF",
+					"type": "Empty Event",
+					"value2": ""
+				}
+			],
+			"time": 238877.358102851
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.9,sineinout,3.733"
+				}
+			],
+			"time": 240376.212954492
+		},
+		{
+			"time": 243540.372670807,
+			"events": [
+				{
+					"value1": "poketext",
+					"type": "Empty Event",
+					"value2": "poketext.ending2"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "endingimage",
+					"value2": ""
+				},
+				{
+					"value1": "poketextOFF",
+					"type": "Empty Event",
+					"value2": ""
+				}
+			],
+			"time": 244472.049689441
+		}
+	]
+}

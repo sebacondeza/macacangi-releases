@@ -1,0 +1,12 @@
+{
+  "preload": [
+    {
+      "type": "intro",
+      "path": "roberto_intro"
+    },
+    {
+      "type": "outro",
+      "path": "roberto_ending"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+	"events": [
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 0
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "2",
+					"value2": ""
+				},
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sineinout,4"
+				}
+			],
+			"time": 19200
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.9,sinein,3.8"
+				}
+			],
+			"time": 24525
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 26400
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.6,sinein,0.35"
+				}
+			],
+			"time": 28509.1
+		},
+		{
+			"time": 28775.8,
+			"events": [
+				{
+					"value1": "",
+					"type": "Palta Screamer",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color Flash",
+					"value1": "WHITE",
+					"value2": "0.1"
+				}
+			],
+			"time": 28849.8
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.7,sinein,0.3"
+				}
+			],
+			"time": 38100
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sineout,0.2"
+				}
+			],
+			"time": 40200.1000000001
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.7,sinein,0.3"
+				}
+			],
+			"time": 40507
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sineout,0.2"
+				}
+			],
+			"time": 42596
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.7,sinein,0.3"
+				}
+			],
+			"time": 42904.1
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sineout,0.2"
+				}
+			],
+			"time": 45000.6999999999
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.7,sinein,0.3"
+				}
+			],
+			"time": 45310.0999999999
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.85,sineout,0.2"
+				}
+			],
+			"time": 47400.3
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.6,sinein,0.3"
+				}
+			],
+			"time": 47699
+		},
+		{
+			"time": 66603,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sineout,0.5"
+				}
+			]
+		},
+		{
+			"time": 67199.4,
+			"events": [
+				{
+					"value1": "0.7",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				},
+				{
+					"value1": "2",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 76504.9000000001,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.6,sinein,0.25"
+				}
+			]
+		},
+		{
+			"time": 76800,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 95399,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sineout,0.2"
+				}
+			]
+		},
+		{
+			"time": 95707.4,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.6,sinein,0.3"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sineinout,1.5"
+				}
+			],
+			"time": 112800
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.6,sinein,0.3"
+				}
+			],
+			"time": 114902.3
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.9,sineinout,5"
+				}
+			],
+			"time": 129600
+		},
+		{
+			"events": [
+				{
+					"type": "Palta Screamer",
+					"value1": "6",
+					"value2": ""
+				},
+				{
+					"type": "Toggle Camera Effects",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 134400
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color Flash",
+					"value1": "WHITE",
+					"value2": "0.1"
+				}
+			],
+			"time": 134443.4
+		}
+	]
+}

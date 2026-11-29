@@ -1,0 +1,52 @@
+{
+  "subtitles": [
+    {
+      "time": 17,
+      "id": "metal.aro"
+    },
+    {
+      "time": 31.5,
+      "id": "metal.pasao"
+    },
+    {
+      "time": 48,
+      "id": "metal.asao"
+    },
+    {
+      "time": 63.5,
+      "id": "metal.ano"
+    },
+    {
+      "time": 81,
+      "id": "metal.pelea"
+    },
+    {
+      "time": 96,
+      "id": "metal.adar"
+    },
+    {
+      "time": 112,
+      "id": "metal.enano"
+    },
+    {
+      "time": 128,
+      "id": "metal.chucha"
+    },
+    {
+      "time": 144,
+      "id": ""
+    },
+     {
+      "time": 782,
+      "id": "metal.fuiste"
+    },
+    {
+      "time": 804,
+      "id": ""
+    },
+    {
+      "time": 1076,
+      "id": "metal.peor"
+    }
+  ]
+}

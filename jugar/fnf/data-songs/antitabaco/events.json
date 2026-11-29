@@ -1,0 +1,64 @@
+{
+	"events": [
+		{
+			"time": 37981.6513761468,
+			"events": [
+				{
+					"value1": "bailecin",
+					"type": "Play Animation",
+					"value2": "dad"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "helicopter",
+					"value2": "dad"
+				}
+			],
+			"time": 48440.3669724771
+		},
+		{
+			"time": 52844.0366972477,
+			"events": [
+				{
+					"value1": "opan",
+					"type": "Play Animation",
+					"value2": "dad"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1.2,sineinout,18"
+				}
+			],
+			"time": 74862.385321101
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.85",
+					"value2": ""
+				}
+			],
+			"time": 92477.0642201835
+		},
+		{
+			"time": 114495.412844037,
+			"events": [
+				{
+					"value1": "bailecin",
+					"type": "Play Animation",
+					"value2": "dad"
+				}
+			]
+		}
+	]
+}

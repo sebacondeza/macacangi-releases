@@ -1,0 +1,17 @@
+{
+  "name": "Cahuín",
+  "location": "???",
+  "songs": [
+    {
+      "name": "gossip",
+      "icon": "nene",
+      "loading": "yelpico",		  
+      "color": "#FFFFFF"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true,
+    "condition": "Capital del Funk"
+  }
+}

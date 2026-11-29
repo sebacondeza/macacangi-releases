@@ -1,0 +1,19 @@
+{
+  "name": "...",
+  "location": "...",
+  "render": "minnie",
+  "achievement": "W_minnie",
+  "songs": [
+    {
+      "name": "puta-kulia",
+      "loading": "putakulia",
+      "icon": "putakulia",
+      "color": "#FF00FF"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "HolaEstoEsUnFlagPorfavorNoTocar"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "dialogues": [
+    {
+      "character": "shaggy",
+      "text": "chupeteao.d1",
+	  "music": "ambiente_noche",		  
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	 	  
+      "background": "chupeteao/1",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chupeteao/1"
+        }
+      ]
+    },
+    {
+      "character": "scooby",
+      "background": "chupeteao/2",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	 	  
+      "text": "chupeteao.d2",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chupeteao/2"
+        }
+      ]
+    },
+    {
+      "character": "shaggy",
+      "background": "chupeteao/3",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	 	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/chupeteao/3"
+        }
+      ],
+      "text": "chupeteao.d3"
+    },
+    {
+      "character": "bf",
+      "background": "chupeteao/4",
+      "text": "chupeteao.d4",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chupeteao/7"
+        }
+      ]
+    },
+    {
+      "character": "matt",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },	 	  
+      "background": "chupeteao/5",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chupeteao/4"
+        }
+      ],
+      "text": "chupeteao.d5"
+    },
+    {
+      "character": "matt",
+      "background": "chupeteao/6",
+      "boxAlpha": 0,	  
+	  "automaticPass": true,	 	  
+      "boxSounds": {
+        "writeVolume": 0
+      },	    
+      "speed": 0.4,
+      "text": "golazo.d3"
+    },
+    {
+      "character": "matt",
+      "boxAlpha": 0,	  
+      "background": "chupeteao/7",
+      "speed": 0.1,
+      "sounds": [
+        {
+          "audio": "general_sfx/matt_desnudo_buscar_google"
+        }
+      ],	  
+      "text": "golazo.d3",
+      "boxSounds": {
+        "writeVolume": 0
+      }	  
+    },
+    {
+      "character": "gf",
+      "background": "chupeteao/8",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chupeteao/5"
+        }
+      ],
+      "text": "chupeteao.d6"
+    },
+    {
+      "character": "matt",
+      "background": "chupeteao/9",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chupeteao/6",
+	      "priority": true,	  
+	      "group": 2			  
+        }
+      ],
+      "text": "chupeteao.d7"
+    }
+  ]
+}

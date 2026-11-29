@@ -1,0 +1,104 @@
+{
+	"events": [
+		{
+			"time": 0,
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.75",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 387.096774193548,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "intro",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 5032.25806451613,
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.63",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 18580.6451612903,
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.57",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 55741.935483871,
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.75",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 68129.0322580646,
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.86",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 80513.7096774195,
+			"events": [
+				{
+					"type": "Add Camera Zoom",
+					"value1": "0.1",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 80516.1290322582,
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.63",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 105290.322580645,
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.73",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 130064.516129032,
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Semilla Pasada",
+  "location": "Fonda Semilla Pasada en el Día",
+  "render": "semillaDia",
+  "achievement": "W_semillaPasada",
+  "songs": [
+    {
+      "name": "screwy",
+      "loading": "fonda",
+      "icon": "screwy",
+      "color": "#009FB4"
+    },
+    {
+      "name": "vipper",
+      "loading": "fonda",
+      "icon": "vipper",
+      "color": "#60FF00"
+    },
+    {
+      "name": "metal-sonic",
+      "loading": "fonda",
+      "icon": "metal",
+      "color": "#FB0400"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Unimarc"
+  }
+}

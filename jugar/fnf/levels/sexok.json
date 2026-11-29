@@ -1,0 +1,15 @@
+{
+  "name": "Sexok",
+  "location": "???",
+  "songs": [
+    {
+      "name": "sexok",
+      "icon": "pedrok",
+      "color": "#86DDE0"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true
+  }
+}

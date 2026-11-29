@@ -1,0 +1,8 @@
+{
+  "preload": [
+    {
+      "type": "video",
+      "path": "PROJECTGHOST"
+    }
+  ]
+}

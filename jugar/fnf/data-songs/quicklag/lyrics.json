@@ -1,0 +1,161 @@
+{
+  "subtitles": [
+    {
+      "time": 2,
+      "id": "quicklag.lyrics.d1",
+      "offsetY": -60
+    },
+    {
+      "time": 15,
+      "id": "",
+      "offsetY": -60
+    },
+    {
+      "time": 192,
+      "id": "quicklag.lyrics.d2",
+      "offsetY": -60
+    },
+    {
+      "time": 212,
+      "id": "",
+      "offsetY": -60
+    },
+    {
+      "time": 304,
+      "id": "quicklag.lyrics.d3",
+      "offsetY": -60
+    },
+    {
+      "time": 318,
+      "id": "",
+      "offsetY": -60
+    },
+        {
+      "time": 495,
+      "id": "quicklag.lyrics.d4",
+      "offsetY": -60
+    },
+    {
+      "time": 512,
+      "id": "",
+      "offsetY": -60
+    },
+        {
+      "time": 811,
+      "id": "quicklag.lyrics.d5",
+      "offsetY": -60
+    },
+    {
+      "time": 830,
+      "id": "",
+      "offsetY": -60
+    },
+        {
+      "time": 895,
+      "id": "quicklag.lyrics.d6",
+      "offsetY": -60
+    },
+    {
+      "time": 925,
+      "id": "",
+      "offsetY": -60
+    },
+        {
+      "time": 1555,
+      "id": "quicklag.lyrics.d7",
+      "offsetY": -60
+    },
+    {
+      "time": 1566,
+      "id": "",
+      "offsetY": -60
+    },
+        {
+      "time": 1583,
+      "id": "quicklag.lyrics.d8",
+      "offsetY": -60
+    },
+    {
+      "time": 1594,
+      "id": "",
+      "offsetY": -60
+    },
+    {
+      "time": 1600,
+      "id": "hypno.lyrics.d1",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": -60	  
+    },	
+    {
+      "time": 1664,
+      "id": "hypno.lyrics.d2",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": -60	  
+    },		
+    {
+      "time": 1728,
+      "id": "quicklag.lyrics.d9",
+      "offsetY": -60
+    },
+    {
+      "time": 1748,
+      "id": "",
+      "offsetY": -60
+    },
+    {
+      "time": 1856,
+      "id": "hypno.lyrics.d3",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": -60	  
+    },		
+    {
+      "time": 1920,
+      "id": "hypno.lyrics.d4",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": -60	  
+    },	
+    {
+      "time": 1984,
+      "id": "",
+      "offsetY": -60
+    },	
+    {
+      "time": 2089,
+      "id": "quicklag.lyrics.d10",
+      "offsetY": -60
+    },
+    {
+      "time": 2112,
+      "id": "",
+      "offsetY": -60
+    },
+        {
+      "time": 2175,
+      "id": "quicklag.lyrics.d11",
+      "offsetY": -60
+    },
+    {
+      "time": 2201,
+      "id": "",
+      "offsetY": -60
+    },
+        {
+      "time": 2607,
+      "id": "quicklag.lyrics.d12",
+      "offsetY": -60
+    },
+    {
+      "time": 2624,
+      "id": "",
+      "offsetY": -60
+    }
+  ]
+}

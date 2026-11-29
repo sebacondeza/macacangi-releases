@@ -1,0 +1,18 @@
+{
+  "name": "Tutorial",
+  "location": "Unimarc del Iquique",
+  "render": "unimarc",
+  "achievement": "W_tutorial",
+  "songs": [
+    {
+      "name": "tutorial",
+      "loading": "unimarc",
+      "icon": "gf",
+      "color": "#FF59EC"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": false
+  }
+}

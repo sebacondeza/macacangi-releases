@@ -1,0 +1,31 @@
+{
+  "name": "Canal 13",
+  "location": "Instalaciones de Canal 13",
+  "render": "13",
+  "achievement": "W_canal13",
+  "songs": [
+    {
+      "name": "dulce",
+      "loading": "dulce",
+      "icon": "jerson",
+      "color": "#55B5EB"
+    },
+    {
+      "name": "kiltro",
+      "loading": "glot",
+      "icon": "diego",
+      "color": "#2A6F32"
+    },
+    {
+      "name": "piantes",
+      "loading": "pulentos",
+      "icon": "barry",
+      "color": "#76E6AE"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "31 Minutos"
+  }
+}

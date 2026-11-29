@@ -1,0 +1,18 @@
+{
+  "name": "Ruta Maldita",
+  "location": "Cementerio Central de Santiago",
+  "render": "cementerio",
+  "songs": [
+    {
+      "name": "quicklag",
+      "loading": "hypno",
+      "icon": "quicklag",
+      "color": "#DDBF28"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Crónica Online"
+  }
+}

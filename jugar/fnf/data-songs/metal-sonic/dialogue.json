@@ -1,0 +1,213 @@
+{
+  "dialogues": [
+    {
+      "character": "gf",
+      "text": "purometal.d1",
+      "background": "purometal/1",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/1"
+        }
+      ],
+      "music": "dialogueMusic"
+    },
+    {
+      "character": "gf",
+      "background": "purometal/2",
+      "text": "purometal.d2",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/2"
+        }
+      ]
+    },
+    {
+      "character": "gf",
+      "background": "purometal/3",
+      "text": "purometal.d3",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/3"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "background": "purometal/4",
+      "text": "purometal.d4",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/4"
+        }
+      ]
+    },
+    {
+    "character": "bf",
+    "text": "fondafight.d9",
+    "boxAlpha": 0,         
+	"automaticPass": true,
+    "speed": 0.5,
+	  "background": "purometal/5",	
+      "boxSounds": {
+        "writeVolume": 0
+      }
+    },
+    {
+    "character": "bf",
+    "text": "fondafight.d9",
+    "boxAlpha": 0,         
+	"automaticPass": true,
+    "speed": 0.5,
+	  "background": "purometal/6",	
+      "boxSounds": {
+        "writeVolume": 0
+      }
+    },
+    {
+    "character": "bf",
+    "text": "fondafight.d9",
+    "boxAlpha": 0,         
+	"automaticPass": true,
+    "speed": 0.5,
+	  "background": "purometal/7",	
+      "sounds": [
+        {
+          "audio": "general_sfx/metal_stop"
+        }
+      ]
+    },  
+    {
+      "character": "bf",
+      "background": "purometal/9",
+      "text": "purometal.d5",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/5"
+        }
+      ]
+    },
+    {
+    "character": "metal",
+    "text": "fondafight.d9",
+    "boxAlpha": 0,         
+	  "background": "purometal/13",	
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/boom"
+        }
+      ]
+    },
+    {
+      "character": "metal",
+      "background": "purometal/10",
+      "text": "purometal.d6",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/6"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "background": "purometal/11",
+      "text": "purometal.d7",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/7"
+        }
+      ]
+    },
+    {
+      "character": "metal",
+      "background": "purometal/14",
+      "text": "purometal.d8",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/8"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "purometal.d9",
+      "background": "purometal/12",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/9"
+        }
+      ]
+    },
+    {
+      "character": "metal",
+      "text": "purometal.d10",
+      "background": "purometal/15",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/10"
+        }
+      ]
+    },
+    {
+      "character": "metal",
+      "background": "purometal/16",
+      "text": "purometal.d11",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/11"
+        }
+      ]
+    },
+    {
+      "character": "metal",
+      "background": "purometal/8",
+      "text": "purometal.d12",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/12"
+        }
+      ]
+    },
+    {
+      "character": "metal",
+      "text": "purometal.d13",
+      "background": "purometal/17",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/13"
+        },
+        {
+          "audio": "general_sfx/metal_talk1",
+		  "group": 2		  		  
+        }
+      ]
+    },
+    {
+    "character": "metal",
+    "text": "fondafight.d9",
+    "boxAlpha": 0,         
+	  "automaticPass": true,
+    "speed": 0.5,
+	  "background": "purometal/18",	
+      "boxSounds": {
+        "writeVolume": 0
+      }
+    },
+    {
+      "character": "llon",
+      "usePortraits": true,
+	    "charAnim": "enojao",	  	  
+      "direction": "left",
+      "sounds": [
+        {
+          "audio": "fondaDia/puroMetal/14"
+        },
+		    {
+          "audio": "general_sfx/cloth1",
+		  "group": 2		  		  
+        }
+      ],
+      "text": "purometal.d14",
+      "background": "purometal/19"
+    }
+  ]
+}

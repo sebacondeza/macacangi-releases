@@ -1,0 +1,16 @@
+{
+  "name": "Hola Buenas",
+  "location": "???",
+  "songs": [
+    {
+      "name": "hola",
+      "icon": "willy",
+      "loading": "willyXD",
+      "color": "#FFFFFF"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true
+  }
+}

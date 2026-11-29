@@ -1,0 +1,168 @@
+{
+  "dialogues": [
+    {
+      "character": "maritza",
+      "text": "golazo.d1",
+      "background": "golazo/1",
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/1"
+        },
+		{
+          "audio": "general_sfx/cloth3",
+		       "group": 2		  		  
+        }
+      ],
+      "music": "unimarc_ambiente"
+    },
+    {
+      "character": "ivette",
+      "text": "golazo.d2",
+      "background": "golazo/XD",
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/2"
+        }
+      ]
+    },
+    {
+      "character": "scooby",
+      "text": "golazo.d4",
+      "background": "golazo/2",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/3"
+        }
+      ]
+    },
+    {
+      "character": "shaggy",
+      "text": "golazo.d5",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "background": "golazo/3",
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/4"
+        },
+		    {
+          "audio": "general_sfx/agacharse",
+		      "group": 2
+        }
+      ]
+    },
+    {
+      "character": "maavo",
+      "text": "golazo.d6",     
+      "background": "golazo/4",
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/5"
+        }
+      ]
+    },
+    {
+      "character": "shaggy",
+      "text": "golazo.d7",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "background": "golazo/5",
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/6"
+        }
+      ]
+    },
+    {
+      "character": "scooby",
+      "text": "golazo.d8",
+      "background": "golazo/scubi",	  
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/7"
+        }
+      ]
+    },
+    {
+      "character": "shaggy",
+      "text": "golazo.d9",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/8"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "golazo.d10",
+      "background": "golazo/guh",	  
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/9"
+        }
+      ]
+    },
+    {
+      "character": "shaggy",
+      "text": "golazo.d11",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "background": "golazo/6",
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/10"
+        },
+		{
+          "audio": "general_sfx/cloth1",
+	    	  "group": 2		  		  
+        }
+      ]
+    },
+    {
+      "character": "gf",
+      "text": "golazo.d12",
+      "background": "golazo/pog",	  
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/11"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "golazo.d13",
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/12"
+        }
+      ]
+    },
+    {
+      "character": "shaggy",
+      "text": "golazo.d14",
+      "background": "golazo/6",		  
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },          
+      "sounds": [
+        {
+          "audio": "unimarc/golazo/13",
+	        "priority": true,	  
+	    	  "group": 2		  		  
+        }
+      ]
+    }
+  ]
+}

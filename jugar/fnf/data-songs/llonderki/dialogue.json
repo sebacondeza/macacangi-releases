@@ -1,0 +1,210 @@
+{
+  "dialogues": [
+    {
+      "character": "llon",
+      "direction": "left",
+      "usePortraits": true,
+	  "charAnim": "serio",	  
+      "text": "ratatin.malo.d1",
+      "background": "maloporquepierdo/1",
+      "music": "dialogueMusic",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/1"
+        }
+      ]
+    },
+    {
+      "character": "derki",
+      "direction": "right",
+      "usePortraits": true,
+      "text": "ratatin.malo.d2",
+      "background": "maloporquepierdo/2",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/2"
+        }
+      ]
+    },
+    {
+      "character": "llon",
+      "direction": "left",
+	  "charAnim": "enojao",	  	  
+      "usePortraits": true,
+      "text": "ratatin.malo.d3",
+      "background": "maloporquepierdo/3",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/3"
+        }
+      ]	  
+    },
+    {
+      "character": "bf",
+      "text": "ratatin.malo.d4",
+      "background": "maloporquepierdo/4",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/4"
+        }
+      ]
+    },
+    {
+      "character": "llon",
+      "direction": "left",
+	  "charAnim": "enojao",	  	  
+      "usePortraits": true,
+      "text": "ratatin.malo.d5",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/5"
+        }
+      ]
+    },
+    {
+      "character": "derki",
+      "direction": "right",
+      "usePortraits": true,
+      "text": "ratatin.malo.d6",
+      "background": "maloporquepierdo/5",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/6"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "ratatin.malo.d7",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/7"
+        }
+      ]
+    },
+    {
+      "character": "derki",
+      "direction": "right",
+	  "charAnim": "decidido",	  	  
+      "usePortraits": true,
+      "text": "ratatin.malo.d8",
+      "background": "maloporquepierdo/6",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/8"
+        }
+      ]
+    },
+    {
+      "character": "llon",
+      "usePortraits": false,
+      "text": "ratatin.malo.d9",
+      "background": "maloporquepierdo/7",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/9"
+        }
+      ]
+    },
+    {
+      "character": "derki",
+      "usePortraits": false,
+      "text": "ratatin.malo.d10",
+      "background": "maloporquepierdo/8",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/10"
+        }
+      ]
+    },
+    {
+      "character": "llon",
+      "usePortraits": false,
+      "text": "ratatin.malo.d11",
+      "background": "maloporquepierdo/9",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/11"
+        }
+      ]
+    },
+    {
+      "character": "derki",
+      "direction": "right",
+	  "charAnim": "panic",	  
+      "usePortraits": true,
+      "text": "ratatin.malo.d12",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/12"
+        }
+      ]
+    },
+    {
+      "character": "llon",
+      "direction": "left",
+	  "charAnim": "feli",		  
+      "usePortraits": true,
+      "text": "ratatin.malo.d13",
+      "background": "maloporquepierdo/10",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/13"
+        }
+      ]
+    },
+    {
+      "character": "derki",
+      "usePortraits": false,
+      "text": "ratatin.malo.d14",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/14"
+        }
+      ]
+    },
+	  {
+      "character": "llon",
+      "usePortraits": false,
+      "text": "ratatin.malo.d15",
+      "background": "maloporquepierdo/11",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/15"
+        }
+      ]
+    },
+	  {
+      "character": "llon",
+      "usePortraits": false,
+      "text": "ratatin.malo.d16",
+      "background": "maloporquepierdo/12",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/16"
+        }
+      ]
+    },	
+	  {
+      "character": "derki",
+      "direction": "right",
+	  "charAnim": "decidido",	  
+      "usePortraits": true,
+      "text": "ratatin.malo.d17",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/17"
+        }
+      ]
+    },
+	  {
+      "character": "bf",
+      "text": "ratatin.malo.d18",
+      "sounds": [
+        {
+          "audio": "ratatin/maloPorquePierdo/plop"
+        }
+      ]
+    }
+  ]
+}

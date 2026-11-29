@@ -1,0 +1,17 @@
+{
+  "name": "Chile!Mania",
+  "location": "Fonda en la Mansión Dearest en el Día",
+  "render": "mansionDia",
+  "songs": [
+    {
+      "name": "compotandere",
+      "icon": "compota",
+      "color": "#77E595"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Ruta Maldita"
+  }
+}

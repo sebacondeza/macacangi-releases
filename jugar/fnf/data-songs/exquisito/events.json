@@ -1,0 +1,744 @@
+{
+	"events": [
+		{
+			"time": 0,
+			"events": [
+				{
+					"value1": "340",
+					"type": "Camera Follow Pos",
+					"value2": "-25"
+				},
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1.3,sineout,0.01"
+				},
+				{
+					"value1": "14",
+					"type": "Set Camera Speed",
+					"value2": ""
+				},
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 1104.6,
+			"events": [
+				{
+					"value1": "0.2",
+					"type": "Set Camera Speed",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 1411.76470588235,
+			"events": [
+				{
+					"type": "Camera Follow Pos",
+					"value1": "340",
+					"value2": "170"
+				},
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1,sineinout,6"
+				},
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "",
+					"value2": "6"
+				},
+				{
+					"value1": "intro",
+					"type": "Play Animation",
+					"value2": "dad"
+				}
+			]
+		},
+		{
+			"time": 4764.70588235294,
+			"events": [
+				{
+					"value1": "intro",
+					"type": "Play Animation",
+					"value2": "bf"
+				}
+			]
+		},
+		{
+			"time": 6708.62352941177,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sineout,0.5"
+				},
+				{
+					"value1": "",
+					"type": "Camera Follow Pos",
+					"value2": ""
+				},
+				{
+					"value1": "",
+					"type": "Set Camera Speed",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Move Camera to Character",
+					"value1": "dad",
+					"value2": "0.6,sineout,0,0"
+				}
+			],
+			"time": 6768.9
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1,sineinout,15"
+				}
+			],
+			"time": 7058.82352941176
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sinein,0.6"
+				}
+			],
+			"time": 23646.3588235294
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 24000
+		},
+		{
+			"time": 35264.0176470588,
+			"events": [
+				{
+					"value1": "2",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 35294.1176470588,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "1,sineinout,10"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.3",
+					"value2": ""
+				}
+			],
+			"time": 45709.3588235294
+		},
+		{
+			"time": 46245.4,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,elastisin,0.4"
+				}
+			]
+		},
+		{
+			"time": 46588.2352941176,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 47160.6,
+			"events": [
+				{
+					"value1": "bf",
+					"type": "Alt Idle Animation",
+					"value2": "-alt"
+				}
+			]
+		},
+		{
+			"time": 47423.8,
+			"events": [
+				{
+					"value1": "in",
+					"type": "Toggle Tramoyas",
+					"value2": "1"
+				}
+			]
+		},
+		{
+			"time": 50084.6,
+			"events": [
+				{
+					"value1": "out",
+					"type": "Toggle Tramoyas",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 53087.4999999999,
+			"events": [
+				{
+					"value1": "in",
+					"type": "Toggle Tramoyas",
+					"value2": "1"
+				}
+			]
+		},
+		{
+			"time": 55365.1705882353,
+			"events": [
+				{
+					"value1": "out",
+					"type": "Toggle Tramoyas",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 58752.1,
+			"events": [
+				{
+					"value1": "in",
+					"type": "Toggle Tramoyas",
+					"value2": "1"
+				}
+			]
+		},
+		{
+			"time": 61297.7,
+			"events": [
+				{
+					"value1": "out",
+					"type": "Toggle Tramoyas",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 64395.2,
+			"events": [
+				{
+					"value1": "in",
+					"type": "Toggle Tramoyas",
+					"value2": "1"
+				}
+			]
+		},
+		{
+			"time": 68237.1,
+			"events": [
+				{
+					"value1": "out",
+					"type": "Toggle Tramoyas",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 69112.7705882352,
+			"events": [
+				{
+					"value1": "2",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 69176.4705882352,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "1,sineout,1"
+				}
+			]
+		},
+		{
+			"time": 80809.0117647059,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "1.2,sineinout,10"
+				}
+			]
+		},
+		{
+			"time": 91412.7000000002,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.9,sinein,0.6"
+				}
+			]
+		},
+		{
+			"time": 91761.5529411765,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 94588.2352941176,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 95294.1176470588,
+			"events": [
+				{
+					"value1": "1.1",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 95823.5294117647,
+			"events": [
+				{
+					"value1": "1.2",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 96722.8,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sineinout,1"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.9",
+					"value2": ""
+				}
+			],
+			"time": 103058.823529412
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "2",
+					"value2": ""
+				}
+			],
+			"time": 105818.652941176
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 105882.352941176
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.1",
+					"value2": ""
+				}
+			],
+			"time": 106588.235294118
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.2",
+					"value2": ""
+				}
+			],
+			"time": 107294.117647059
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.2",
+					"value2": ""
+				}
+			],
+			"time": 107823.529411765
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sinein,0.6"
+				}
+			],
+			"time": 108358
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 108705.882352941
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1,elasticinout,0.7"
+				}
+			],
+			"time": 111000.6
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sineout,1.5"
+				}
+			],
+			"time": 112770.4
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.9,sineinout,3"
+				}
+			],
+			"time": 114352.94117647
+		},
+		{
+			"time": 136795.1,
+			"events": [
+				{
+					"value1": "0.7",
+					"type": "Set Camera Speed",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 136875.8,
+			"events": [
+				{
+					"value1": "",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 136941.176470588,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "1.3,sineinout,20"
+				}
+			]
+		},
+		{
+			"time": 157847.1,
+			"events": [
+				{
+					"value1": "5",
+					"type": "Set Camera Speed",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 158384,
+			"events": [
+				{
+					"value1": "2",
+					"type": "Set Camera Speed",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Move Camera to Character",
+					"value1": "bf",
+					"value2": "0.35,elasticinout,-650,-85"
+				},
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.7,sineout,0.35"
+				}
+			],
+			"time": 158785
+		},
+		{
+			"time": 158824.4,
+			"events": [
+				{
+					"value1": "mesa",
+					"type": "Play Animation",
+					"value2": "bf"
+				}
+			]
+		},
+		{
+			"time": 159478.8,
+			"events": [
+				{
+					"value1": "bf",
+					"type": "Change Character",
+					"value2": "BodoquePLAYABLE"
+				}
+			]
+		},
+		{
+			"time": 159529.411764706,
+			"events": [
+				{
+					"value1": "0.9",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				},
+				{
+					"value1": "3",
+					"type": "Set Camera Speed",
+					"value2": ""
+				},
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "quechucha",
+					"value2": "dad"
+				}
+			],
+			"time": 162352.94117647
+		},
+		{
+			"time": 181762.6,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "1,sinein,0.6"
+				}
+			]
+		},
+		{
+			"time": 182117.647058823,
+			"events": [
+				{
+					"value1": "2",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 190590.264705882,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "1.2,sineinout,1"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Move Camera to Character",
+					"value1": "dad",
+					"value2": "0.5,sineinout,0,0"
+				},
+				{
+					"type": "Play Animation",
+					"value1": "atencion",
+					"value2": "dad"
+				}
+			],
+			"time": 192008.3
+		},
+		{
+			"time": 193063.4,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sinein,0.6"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color Flash",
+					"value1": "#ffffff",
+					"value2": "0.5"
+				},
+				{
+					"type": "Play Sound",
+					"value1": "minutosLight",
+					"value2": ""
+				}
+			],
+			"time": 193386
+		},
+		{
+			"time": 193411.764705882,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 216000,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "1,sineinout,7"
+				}
+			]
+		},
+		{
+			"time": 216848.2,
+			"events": [
+				{
+					"value1": "in",
+					"type": "Toggle Tramoyas",
+					"value2": "1"
+				}
+			]
+		},
+		{
+			"time": 219295.7,
+			"events": [
+				{
+					"value1": "out",
+					"type": "Toggle Tramoyas",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 222517.4,
+			"events": [
+				{
+					"value1": "in",
+					"type": "Toggle Tramoyas",
+					"value2": "1"
+				}
+			]
+		},
+		{
+			"time": 226549,
+			"events": [
+				{
+					"value1": "out",
+					"type": "Toggle Tramoyas",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 227294.117647058,
+			"events": [
+				{
+					"value1": "",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				},
+				{
+					"value1": "1.1",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 249882.352941176,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		}
+	]
+}

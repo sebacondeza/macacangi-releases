@@ -1,0 +1,136 @@
+{
+  "dialogues": [
+    {
+      "character": "bf",
+      "text": "senornoche.d1",
+      "background": "senordelanoche/1",
+	  "music": "ambiente_noche",
+      "boxAlpha": 0,      
+      "boxSounds": {
+        "writeVolume": 0
+      },  	  
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/1"
+        },
+		{
+          "audio": "general_sfx/pain",
+		  "group": 2		  		  
+        }
+      ]
+    },
+    {
+      "character": "maritza",
+      "text": "senornoche.d2",
+	  "automaticPass": true,
+	  "speed": 0.3,
+      "boxSounds": {
+        "writeVolume": 0
+      },          	  
+      "boxAlpha": 0,  	  
+      "background": "senordelanoche/2",
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/2"
+        }
+      ]
+    },
+    {
+      "character": "maritza",
+      "text": "senornoche.d22",
+      "background": "senordelanoche/3",
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/22"
+        }
+      ]
+    },
+    {
+      "character": "maavo",
+      "background": "senordelanoche/4",
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/3"
+        }
+      ],
+      "text": "senornoche.d3"
+    },
+    {
+      "character": "bf",
+      "background": "senordelanoche/5",
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/4"
+        }
+      ],
+      "text": "senornoche.d4"
+    },
+    {
+      "character": "gf",
+      "background": "senordelanoche/6",
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/5"
+        }
+      ],
+      "text": "senornoche.d5"
+    },
+    {
+      "character": "shaggy",
+      "background": "senordelanoche/7",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	  
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/6"
+        }
+      ],
+      "text": "senornoche.d6"
+    },
+    {
+      "character": "shaggy",
+      "background": "senordelanoche/8",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	  
+	  "boxAlpha": 0,
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/quechucha",
+		  "loop": true,
+		  "group": 2
+        }
+      ],
+      "text": "venaqui.d23"
+    },
+    {
+      "character": "ivette",
+      "background": "senordelanoche/9",
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/7"
+        }
+      ],
+      "text": "senornoche.d7"
+    },
+    {
+      "character": "shaggy",
+      "background": "senordelanoche/10",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	  
+      "sounds": [
+        {
+          "audio": "lastfonda/senorNoche/8"
+        },
+		{
+          "audio": "general_sfx/charge",
+		  "group": 2,
+		  "loop": true		  
+        }
+      ],
+      "text": "senornoche.d8"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+	"events": [
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "2",
+					"value2": ""
+				}
+			],
+			"time": 0
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 46993.006993007
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.1",
+					"value2": ""
+				}
+			],
+			"time": 50349.6503496503
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.2",
+					"value2": ""
+				}
+			],
+			"time": 53706.2937062937
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.3",
+					"value2": ""
+				}
+			],
+			"time": 57062.937062937
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.9",
+					"value2": ""
+				}
+			],
+			"time": 59579.7839160839
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.1",
+					"value2": ""
+				}
+			],
+			"time": 67132.8671328671
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.9",
+					"value2": ""
+				}
+			],
+			"time": 68811.1888111888
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1.2",
+					"value2": ""
+				}
+			],
+			"time": 86643.7
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.9",
+					"value2": ""
+				}
+			],
+			"time": 87272.7272727273
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 114125.874125874
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Intensity",
+					"value1": "0.000001",
+					"value2": ""
+				}
+			],
+			"time": 125874.125874126
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Intensity",
+					"value1": "",
+					"value2": ""
+				},
+				{
+					"type": "Set Bop Frequency",
+					"value1": "2",
+					"value2": ""
+				}
+			],
+			"time": 127552.447552448
+		},
+		{
+			"time": 140559.440559441,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				},
+				{
+					"type": "Set Bop Intensity",
+					"value1": "0.02",
+					"value2": ""
+				}
+			],
+			"time": 140979.020979021
+		},
+		{
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "look",
+					"value2": "dad"
+				},
+				{
+					"type": "Alt Idle Animation",
+					"value1": "dad",
+					"value2": "-alt"
+				},
+				{
+					"value1": "1.1",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			],
+			"time": 144333
+		},
+		{
+			"time": 153986.013986014,
+			"events": [
+				{
+					"value1": "1.2",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Intensity",
+					"value1": "0.025",
+					"value2": ""
+				}
+			],
+			"time": 154405.594405595
+		},
+		{
+			"time": 166153.846153846,
+			"events": [
+				{
+					"value1": "1.23",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 166573.426573427,
+			"events": [
+				{
+					"value1": "1.25",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 166993.006993007,
+			"events": [
+				{
+					"value1": "0.87",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 167619.551748252,
+			"events": [
+				{
+					"value1": "end",
+					"type": "Play Animation",
+					"value2": "bf"
+				}
+			]
+		},
+		{
+			"time": 167829.551748252,
+			"events": [
+				{
+					"value1": "bonk",
+					"type": "Play Animation",
+					"value2": "dad"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Intensity",
+					"value1": "0.0",
+					"value2": ""
+				},
+				{
+					"value1": "4",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			],
+			"time": 167938.807162168
+		},
+		{
+			"time": 168676.1,
+			"events": [
+				{
+					"value1": "1.1",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 169870.2,
+			"events": [
+				{
+					"value1": "000000",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		}
+	]
+}

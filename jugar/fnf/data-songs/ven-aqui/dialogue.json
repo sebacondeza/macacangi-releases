@@ -1,0 +1,390 @@
+{
+  "dialogues": [
+    {
+      "character": "bf",
+      "text": "venaqui.d1",
+	    "music": "ambiente_noche",	  
+      "background": "ven aqui/1",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/2"
+        }
+      ]
+    },
+    {
+      "character": "gf",
+      "text": "venaqui.d2",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/1"
+        }
+      ]
+    },
+    {
+      "character": "gf",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/3"
+        }
+      ],
+      "text": "venaqui.d3"
+    },
+    {
+      "character": "bf",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/4"
+        }
+      ],
+      "text": "venaqui.d4"
+    },
+    {
+      "character": "gf",
+      "background": "ven aqui/2",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/5"
+        }
+      ],
+      "text": "venaqui.d5"
+    },
+    {
+      "character": "bf",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/6"
+        }
+      ],
+      "text": "venaqui.d6"
+    },
+    {
+      "character": "gf",
+      "background": "ven aqui/3",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/7"
+        }
+      ],
+      "text": "venaqui.d7"
+    },
+    {
+      "character": "maritza",
+      "background": "ven aqui/4",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/8"
+        }
+      ],
+      "text": "venaqui.d9"
+    },
+    {
+      "character": "gf",
+	  "automaticPass": true,
+	  "speed": 0.054,	  
+      "background": "ven aqui/5",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/9"
+        },
+		{
+          "audio": "general_sfx/cloth2",
+		  "group": 2		  		  
+        }
+      ],
+      "text": "venaqui.d11"
+    },
+    {
+      "character": "gf",
+	  "speed": 0.08,		  
+      "background": "ven aqui/6",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/ola"
+        }
+      ],
+      "text": "venaqui.d12"
+    },
+    {
+      "character": "shaggy",
+      "background": "ven aqui/7",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	  
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/10"
+        }
+      ],
+      "text": "venaqui.d13"
+    },
+    {
+      "character": "gf",
+      "background": "ven aqui/8",
+      "boxAlpha": 0,      
+      "boxSounds": {
+        "writeVolume": 0
+      },   	  
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/conchetumare"
+        }
+      ],
+      "text": "venaqui.d14"
+    },
+    {
+      "character": "bf",
+      "background": "ven aqui/9",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/cloth"
+        }
+      ],
+      "text": "venaqui.d14"
+    },
+    {
+      "character": "bf",
+      "background": "ven aqui/10",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/11",
+		  "group": 2		  
+        }
+      ],
+      "text": "venaqui.d15"
+    },
+    {
+      "character": "shaggy",
+      "background": "ven aqui/11",
+      "boxAlpha": 0,      
+      "boxSounds": {
+        "writeVolume": 0
+      },  	 	 	  
+      "text": "venaqui.d14"
+    },
+    {
+      "character": "shaggy",
+      "boxAlpha": 0,      
+      "boxSounds": {
+        "writeVolume": 0
+      },  	 	 	  
+      "background": "ven aqui/12",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/12",
+		  "group": 2		  
+        }
+      ],
+      "text": "venaqui.d14"
+    },
+    {
+      "character": "matt",
+      "background": "ven aqui/13",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },	  
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/13"
+        }
+      ],
+      "text": "venaqui.d16"
+    },
+    {
+      "character": "bf",
+      "background": "ven aqui/14",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/14"
+        }
+      ],
+      "text": "venaqui.d17"
+    },
+    {
+      "character": "shaggy",
+      "background": "ven aqui/15",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	 	  
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/15"
+        },
+		{
+          "audio": "general_sfx/agacharse",
+		      "group": 2		  		  
+        }
+      ],
+      "text": "venaqui.d18"
+    },
+    {
+      "character": "matt",
+      "background": "ven aqui/16",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },	 	  
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/16"
+        }
+      ],
+      "text": "venaqui.d19"
+    },
+    {
+      "character": "shaggy",
+      "background": "ven aqui/17",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	  
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/17"
+        }
+      ],
+      "text": "venaqui.d20"
+    },
+    {
+      "character": "bf",
+      "background": "ven aqui/18",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/18"
+        }
+      ],
+      "text": "venaqui.d21"
+    },
+    {
+      "character": "shaggy",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	  
+      "background": "ven aqui/19",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/19"
+        }
+      ],
+      "text": "venaqui.d22"
+    },
+    {
+      "character": "shaggy",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	  
+      "background": "ven aqui/20",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/20"
+        }
+      ],
+      "text": "venaqui.d223"
+    },
+    {
+      "character": "maritza",
+      "background": "ven aqui/21",
+      "boxAlpha": 0,      
+      "boxSounds": {
+        "writeVolume": 0
+      },   	  	  
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/21"
+        }
+      ],
+      "text": "venaqui.d23"
+    },
+    {
+      "character": "maritza",
+      "background": "ven aqui/22",
+	  "boxAlpha": 0,      
+      "boxSounds": {
+        "writeVolume": 0
+      },   	  	  
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/22"
+        }
+      ],
+      "text": "venaqui.d24"
+    },
+    {
+      "character": "maritza",
+      "background": "ven aqui/23",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/23"
+        },
+		{
+          "audio": "general_sfx/surprise",
+		  "group": 2		  		  
+        }
+      ],
+      "text": "venaqui.d25"
+    },
+    {
+      "character": "maritza",
+      "background": "ven aqui/24",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/24"
+        },
+		    {
+          "audio": "general_sfx/bamboo",
+		      "group": 2		  		  
+        }
+      ],
+      "text": "venaqui.d26"
+    },
+    {
+      "character": "maritza",
+      "background": "ven aqui/25",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/25"
+        },
+        {
+          "audio": "general_sfx/cloth1",
+          "group": 2		  		  
+        }
+      ],
+      "text": "venaqui.d27"
+    },
+    {
+      "character": "maavo",
+      "background": "ven aqui/26",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/26"
+        }
+      ],
+      "text": "venaqui.d28"
+    },
+    {
+      "character": "ivette",
+      "background": "ven aqui/28",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/27"
+        },
+		    {
+          "audio": "general_sfx/cloth3",
+		      "group": 2		  		  
+        }
+      ],
+      "text": "venaqui.d29"
+    },
+    {
+      "character": "maritza",
+      "background": "ven aqui/29",
+      "sounds": [
+        {
+          "audio": "lastfonda/venAqui/28"
+        },
+		    {
+          "audio": "general_sfx/waos",
+		      "group": 2		  		  
+        }
+      ],
+      "text": "venaqui.d30"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "dialogues": [
+    {
+      "character": "bodoque",
+      "text": "31minutos.bodoque.d1",
+      "background": "bodoque/1",
+      "sounds": [
+        {
+          "audio": "31minutos/granApuesta/1"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "31minutos.bodoque.d2",
+      "background": "bodoque/2",
+      "sounds": [
+        {
+          "audio": "31minutos/granApuesta/2"
+        }
+      ]
+    },
+    {
+      "character": "bodoque",
+      "text": "31minutos.bodoque.d3",
+      "background": "bodoque/3",
+      "sounds": [
+        {
+          "audio": "31minutos/granApuesta/3"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "31minutos.bodoque.d4",
+      "background": "bodoque/2",
+      "sounds": [
+        {
+          "audio": "31minutos/granApuesta/4"
+        }
+      ]
+    },
+    {
+      "character": "bodoque",
+      "text": "31minutos.bodoque.d5",
+      "background": "bodoque/4",	  
+      "sounds": [
+        {
+          "audio": "31minutos/granApuesta/5"
+        }
+      ]
+    },
+    {
+      "character": "bodoque",
+      "text": "31minutos.bodoque.d6",
+      "background": "bodoque/5",	  
+      "sounds": [
+        {
+          "audio": "31minutos/granApuesta/6"
+        }
+      ]
+    }	
+  ]
+}

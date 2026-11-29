@@ -1,0 +1,31 @@
+{
+  "name": "31 Minutos",
+  "location": "Estudio de 31 Minutos",
+  "render": "31minutos",
+  "achievement": "W_31minutos",
+  "songs": [
+    {
+      "name": "bodoque",
+      "loading": "31-minutos",
+      "icon": "bodoque",
+      "color": "#FD1801"
+    },
+    {
+      "name": "tulio",
+      "loading": "31-minutos",
+      "icon": "tulio",
+      "color": "#FF8F23"
+    },
+    {
+      "name": "exquisito",
+      "loading": "31-minutos",
+      "icon": "tulio",
+      "color": "#FDE101"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "La Revancha"
+  }
+}

@@ -1,0 +1,4534 @@
+{
+	"songName": "Dulce",
+	"composer": "Derker Bluer",
+	"events": [
+		{
+			"time": 50526.3157894737,
+			"events": [
+				{
+					"value1": "0.9",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 51549.4,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.75,sinein,0.25"
+				}
+			]
+		},
+		{
+			"time": 51777.4270968942,
+			"events": [
+				{
+					"value1": "cutscene",
+					"type": "Play Animation",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 51788.3105263158,
+			"events": [
+				{
+					"value1": "cutscene",
+					"type": "Play Animation",
+					"value2": "bf"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.85,sineinout,6"
+				}
+			],
+			"time": 54315.7894736842
+		},
+		{
+			"time": 55578.947368421,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.75,sinein,0.25"
+				}
+			],
+			"time": 61026.0999999999
+		},
+		{
+			"time": 69589.5,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.9,sinein,0.25"
+				}
+			]
+		},
+		{
+			"time": 69864.6616541353,
+			"events": [
+				{
+					"value1": "",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 72721.8045112782,
+			"events": [
+				{
+					"value1": "0.75",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 72782.1999999997,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 81029.7999999999,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.9,sinein,0.25"
+				}
+			]
+		},
+		{
+			"time": 81293.2330827068,
+			"events": [
+				{
+					"value1": "",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.75",
+					"value2": ""
+				}
+			],
+			"time": 84107.1
+		},
+		{
+			"time": 84150.3759398497,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 95578.9473684212,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.85,sineinout,6"
+				}
+			]
+		},
+		{
+			"time": 107007.518796993,
+			"events": [
+				{
+					"value1": "0.75",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 115306.5,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sinein,0.25"
+				}
+			]
+		},
+		{
+			"time": 115578.947368421,
+			"events": [
+				{
+					"value1": "",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 118160.7,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.75,sineinout,0.5"
+				}
+			]
+		},
+		{
+			"time": 118436.090225564,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 127007.518796993,
+			"events": [
+				{
+					"value1": "",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "pene",
+					"value2": "0"
+				}
+			],
+			"time": 129609.582281676
+		}
+	],
+	"player": "bfDulce",
+	"girlfriend": "sonia",
+	"charter": "Mozaico",
+	"keys": 4,
+	"song": "dulce",
+	"opponent": "jerson",
+	"stage": "villadulce",
+	"sections": [
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 10105.2631578947
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 10578.947368421
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 10421.0526315789
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 10736.8421052632
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 11052.6315789474
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 11526.3157894737
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 12315.7894736842
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 11842.1052631579
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 12000
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 12157.8947368421
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 12631.5789473684
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 12947.3684210526
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 13105.2631578947
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 13263.1578947368
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 13421.0526315789
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 13578.947368421
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 13736.8421052632
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 14210.5263157895
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 14368.4210526316
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 15000
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 13894.7368421053
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 14052.6315789474
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 14526.3157894737
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 14684.2105263158
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 14842.1052631579
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 237,
+					"time": 15157.8947368421
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 16105.2631578947
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 15473.6842105263
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 15789.4736842105
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 15947.3684210526
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 16263.1578947368
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 16578.947368421
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 16736.8421052632
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 17052.6315789474
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 17210.5263157895
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 17368.4210526316
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 17526.3157894737
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 17684.2105263158
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 18315.7894736842
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 18473.6842105263
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 18631.5789473684
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 18000
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 18789.4736842105
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 19421.0526315789
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 19105.2631578947
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 19263.1578947368
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 19578.947368421
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 19736.8421052632
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 19894.7368421053
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 20052.6315789474
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 20210.5263157895
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 20526.3157894737
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 20684.2105263158
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 20842.1052631579
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 21157.8947368421
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 21315.7894736842
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 21631.5789473684
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 21789.4736842105
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 21947.3684210526
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 22105.2631578947
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 22421.0526315789
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 22736.8421052632
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 23052.6315789474
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 23368.4210526316
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 23684.2105263158
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 24000
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 23210.5263157895
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 24315.7894736842
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 24631.5789473684
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 25263.1578947368
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 24947.3684210526
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 7,
+					"time": 25578.9473684211
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 25736.8421052632
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 25894.7368421053
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 26210.5263157895
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 26368.4210526316
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 7,
+					"time": 26684.2105263158
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 26842.1052631579
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 27157.8947368421
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 27473.6842105263
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 27789.4736842105
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 28105.2631578947
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 28421.052631579
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 28578.9473684211
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 28736.8421052632
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 29210.5263157895
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 29526.3157894737
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 29842.1052631579
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 30000
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 30157.8947368421
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 30315.7894736842
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 30947.3684210526
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 30631.5789473684
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 30789.4736842105
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 31421.052631579
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 32052.6315789474
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 32210.5263157895
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 32684.2105263158
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 31736.8421052632
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 32368.4210526316
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 32842.1052631579
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 33473.6842105263
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 33789.4736842105
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 33157.8947368421
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 33315.7894736842
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 34105.2631578947
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 34263.1578947369
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 34736.8421052632
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 34421.052631579
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 34578.9473684211
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 35052.6315789474
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 1,
+					"time": 36473.6842105263
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 158,
+					"time": 35368.4210526316
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 35684.2105263158
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 35842.1052631579
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 36000
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 36315.7894736842
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 36789.4736842105
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 37421.052631579
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 37578.9473684211
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 37736.8421052632
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 36947.3684210526
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 37263.1578947368
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 37894.7368421053
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 38684.2105263158
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 38842.1052631579
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 38526.3157894737
+				},
+				{
+					"type": "",
+					"data": 1,
+					"length": 0,
+					"time": 38210.5263157895
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 39315.7894736842
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 39473.6842105263
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 40105.2631578947
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 39631.5789473684
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 39789.4736842105
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 40421.0526315789
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 40736.8421052632
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 40894.7368421053
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 41052.6315789474
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 41368.4210526316
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 5,
+					"time": 41842.1052631579
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 42000
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 42157.8947368421
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 42315.7894736842
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 42631.5789473684
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 42947.3684210526
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 5,
+					"time": 43263.1578947368
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 43421.0526315789
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 43578.947368421
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 43894.7368421053
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 44210.5263157895
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 44526.3157894737
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 44684.2105263158
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 44842.1052631579
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 45157.8947368421
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 45473.6842105263
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 5,
+					"time": 45789.4736842105
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 45947.3684210526
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 46105.2631578947
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 46263.1578947368
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 46421.0526315789
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 46894.7368421053
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 47052.6315789474
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 47210.5263157895
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 47368.4210526316
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 47684.2105263158
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 5,
+					"time": 48000
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 48157.8947368421
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 48315.7894736842
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 48631.5789473684
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 48947.3684210526
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 49105.2631578947
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 49421.0526315789
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 50052.6315789474
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 50210.5263157895
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 50368.4210526316
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 49736.8421052631
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 50526.3157894737
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 50842.1052631579
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 51000
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 51157.8947368421
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 51631.5789473684
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 51315.7894736842
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 51473.6842105263
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": true,
+			"bpm": 168
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 168
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 61293.2330827067
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 2,
+					"time": 61471.8045112782
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 61650.3759398496
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 61828.947368421
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 62007.5187969925
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 62186.0902255639
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 62364.6616541353
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 62543.2330827067
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 62721.8045112782
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 62900.3759398496
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 63078.947368421
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 63436.0902255639
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 63614.6616541353
+				},
+				{
+					"length": 90,
+					"data": 3,
+					"time": 63257.5187969924
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 63793.2330827067
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 63971.8045112782
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 7,
+					"time": 64150.3759398496
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 64328.947368421
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 64507.5187969924
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 64686.0902255639
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 64864.6616541353
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 65043.2330827067
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 65221.8045112782
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 65400.3759398496
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 65578.947368421
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 7,
+					"time": 65757.5187969925
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 65936.0902255639
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 66114.6616541353
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 66293.2330827067
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 66471.8045112782
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 66650.3759398496
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 66828.947368421
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 181,
+					"data": 0,
+					"time": 67007.5187969925
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 67364.6616541353
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 67543.2330827067
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 67721.8045112782
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 67900.3759398496
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 68078.947368421
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 68257.5187969925
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 68614.6616541353
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 68971.8045112782
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 69150.3759398496
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 69328.947368421
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 69507.5187969925
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 69686.0902255639
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 69864.6616541353
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 5,
+					"time": 70221.8045112782
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 70400.3759398496
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 70578.947368421
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 70757.5187969925
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 70936.0902255639
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 71114.6616541353
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 71471.8045112782
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 71828.9473684211
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 72186.0902255639
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 72364.6616541353
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 72543.2330827068
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 72721.8045112782
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 72007.5187969925
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 1,
+					"time": 72900.3759398496
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 73078.9473684211
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 73257.5187969925
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 73436.0902255639
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 73614.6616541353
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 73793.2330827068
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 73971.8045112782
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 74150.3759398496
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 74328.9473684211
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 74507.5187969925
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 74686.0902255639
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 74864.6616541353
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 75043.2330827068
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 75221.8045112782
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 75400.3759398496
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 75578.9473684211
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 75757.5187969925
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 75936.0902255639
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 76114.6616541354
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 76293.2330827068
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 76471.8045112782
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 76650.3759398496
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 76828.9473684211
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 77007.5187969925
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 77186.0902255639
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 77364.6616541354
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 77543.2330827068
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 77721.8045112782
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 77900.3759398496
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 78078.9473684211
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 78257.5187969925
+				},
+				{
+					"length": 183,
+					"data": 0,
+					"time": 78436.0902255639
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 1,
+					"time": 78793.2330827068
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 78971.8045112782
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 79150.3759398496
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 79328.9473684211
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 79507.5187969925
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 79686.0902255639
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 80043.2330827068
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 80400.3759398497
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 80578.9473684211
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 80757.5187969925
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 80936.0902255639
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 81114.6616541354
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 81293.2330827068
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 81650.3759398497
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 81828.9473684211
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 82007.5187969925
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 82186.090225564
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 82364.6616541354
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 82543.2330827068
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 82900.3759398497
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 83257.5187969925
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 83436.090225564
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 83614.6616541354
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 83793.2330827068
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 83971.8045112782
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 84150.3759398497
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 84507.5187969925
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 84686.090225564
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 84864.6616541354
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 85043.2330827068
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 85221.8045112782
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 85400.3759398497
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 85578.9473684211
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 84328.9473684211
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 2,
+					"time": 85757.5187969925
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 85936.090225564
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 86114.6616541354
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 86293.2330827068
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 86471.8045112783
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 86650.3759398497
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 86828.9473684211
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 87007.5187969925
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 1,
+					"time": 87186.090225564
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 87543.2330827068
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 87721.8045112783
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 87900.3759398497
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 88078.9473684211
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 88257.5187969925
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 87364.6616541354
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 2,
+					"time": 88436.090225564
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 88614.6616541354
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 88793.2330827068
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 88971.8045112783
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 89150.3759398497
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 89328.9473684211
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 89507.5187969925
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 89686.090225564
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 89864.6616541354
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 90221.8045112783
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 90400.3759398497
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 90578.9473684211
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 90757.5187969926
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 90936.090225564
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 90043.2330827069
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 91114.6616541354
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 5,
+					"time": 91293.2330827069
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 91471.8045112783
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 91650.3759398497
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 91828.9473684211
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 92007.5187969926
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 92186.090225564
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 92364.6616541354
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 92543.2330827069
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 5,
+					"time": 92721.8045112783
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 93078.9473684211
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 93257.5187969926
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 93436.090225564
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 93614.6616541354
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 93793.2330827069
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 93971.8045112783
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 94150.3759398497
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 92900.3759398497
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 94328.9473684212
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 94507.5187969926
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 94686.090225564
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 94864.6616541354
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 95043.2330827069
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 95221.8045112783
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 95400.3759398497
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 180,
+					"data": 0,
+					"time": 95578.9473684212
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 95936.090225564
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 96114.6616541354
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 96293.2330827069
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 96471.8045112783
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 96650.3759398497
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 96828.9473684212
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 97186.090225564
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 97721.8045112783
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 97900.3759398497
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 98078.9473684212
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 98257.5187969926
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 98436.090225564
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 97543.2330827069
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 98793.2330827069
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 99150.3759398497
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 99328.9473684212
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 99507.5187969926
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 99686.090225564
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 98614.6616541355
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 98971.8045112783
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 100043.233082707
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 100221.804511278
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 100400.37593985
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 100578.947368421
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 100757.518796993
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 100936.090225564
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 101114.661654135
+				},
+				{
+					"type": "",
+					"data": 2,
+					"length": 0,
+					"time": 99864.6616541355
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 101650.37593985
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 101828.947368421
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 102007.518796993
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 102186.090225564
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 102543.233082707
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 102364.661654135
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 102900.37593985
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 103257.518796993
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 103436.090225564
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 103614.661654135
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 103793.233082707
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 103971.804511278
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 4,
+					"time": 104150.37593985
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 104686.090225564
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 104864.661654135
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 105043.233082707
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 105221.804511278
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 105400.37593985
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 105578.947368421
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 104328.947368421
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 104507.518796993
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 5,
+					"time": 105757.518796993
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 105936.090225564
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 106114.661654135
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 106293.233082707
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 106471.804511278
+				},
+				{
+					"length": 0,
+					"data": 6,
+					"time": 106650.37593985
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 106828.947368421
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": true,
+			"notes": [
+				{
+					"length": 0,
+					"data": 2,
+					"time": 108078.947368421
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"time": 108257.518796993
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 107364.661654135
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 0,
+					"time": 107721.804511278
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 108436.090225564
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 168
+		},
+		{
+			"altSection": true,
+			"notes": [
+				{
+					"length": 270,
+					"data": 1,
+					"time": 108793.233082707
+				},
+				{
+					"type": "",
+					"data": 3,
+					"length": 0,
+					"time": 108614.661654135
+				},
+				{
+					"type": "",
+					"data": 0,
+					"length": 270,
+					"time": 109507.518796993
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": true,
+			"notes": [
+				{
+					"length": 632,
+					"data": 2,
+					"time": 109864.661654136
+				},
+				{
+					"length": 90,
+					"data": 0,
+					"time": 110578.947368421
+				},
+				{
+					"length": 902,
+					"data": 3,
+					"time": 110936.090225564
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": true,
+			"notes": [
+				{
+					"length": 270,
+					"data": 1,
+					"time": 112364.661654136
+				},
+				{
+					"length": 630,
+					"data": 2,
+					"time": 112721.804511278
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": true,
+			"notes": [
+				{
+					"length": 95,
+					"data": 1,
+					"time": 113436.090225564
+				},
+				{
+					"length": 992,
+					"data": 3,
+					"time": 113793.233082707
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": true,
+			"notes": [
+				{
+					"length": 270,
+					"data": 2,
+					"time": 114864.661654136
+				},
+				{
+					"length": 270,
+					"data": 0,
+					"time": 115221.804511278
+				},
+				{
+					"length": 270,
+					"data": 1,
+					"time": 115578.947368421
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": true,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"type": "",
+					"time": 118257.518796993
+				},
+				{
+					"length": 540,
+					"data": 1,
+					"type": "",
+					"time": 118436.090225564
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 3,
+					"time": 119596.804511278
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 118793.233082707
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 119150.37593985
+				},
+				{
+					"length": 0,
+					"data": 4,
+					"time": 119507.518796993
+				},
+				{
+					"length": 0,
+					"data": 7,
+					"time": 119686.090225564
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"type": "",
+					"time": 118971.804511278
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "",
+					"time": 119418.233082707
+				},
+				{
+					"length": 540,
+					"data": 0,
+					"type": "",
+					"time": 119775.37593985
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 119864.661654136
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 120043.233082707
+				},
+				{
+					"length": 272,
+					"data": 4,
+					"time": 120221.804511278
+				},
+				{
+					"length": 270,
+					"data": 7,
+					"time": 120936.090225564
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "",
+					"time": 121114.661654136
+				},
+				{
+					"length": 90,
+					"data": 2,
+					"type": "",
+					"time": 120400.37593985
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 630,
+					"data": 4,
+					"time": 121293.233082707
+				},
+				{
+					"length": 91,
+					"data": 6,
+					"time": 122007.518796993
+				},
+				{
+					"length": 632,
+					"data": 5,
+					"time": 122364.661654136
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"type": "",
+					"time": 121828.947368421
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "",
+					"time": 122364.661654136
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"type": "",
+					"time": 122543.233082707
+				},
+				{
+					"length": 540,
+					"data": 1,
+					"type": "",
+					"time": 121293.233082707
+				},
+				{
+					"length": 453,
+					"data": 0,
+					"time": 122721.804511278
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 270,
+					"data": 7,
+					"time": 123793.233082707
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"time": 123971.804511278
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"type": "",
+					"time": 123257.518796993
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 630,
+					"data": 4,
+					"time": 124150.37593985
+				},
+				{
+					"length": 0,
+					"data": 5,
+					"time": 124864.661654136
+				},
+				{
+					"length": 630,
+					"data": 7,
+					"time": 125221.804511278
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"time": 124686.090225564
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "",
+					"time": 125221.804511278
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"type": "",
+					"time": 125400.37593985
+				},
+				{
+					"length": 450,
+					"data": 1,
+					"type": "",
+					"time": 124150.37593985
+				},
+				{
+					"length": 450,
+					"data": 0,
+					"type": "",
+					"time": 125578.947368421
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 6,
+					"time": 126293.233082707
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"type": "",
+					"time": 126828.947368421
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"type": "",
+					"time": 126650.37593985
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"type": "",
+					"time": 126114.661654136
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 271,
+					"time": 126650.37593985
+				}
+			],
+			"beats": 4,
+			"focusPlayer": true,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 0,
+					"time": 127543.233082707
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"time": 127900.37593985
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "",
+					"time": 127007.518796993
+				},
+				{
+					"length": 0,
+					"data": 2,
+					"type": "",
+					"time": 127186.090225564
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"type": "",
+					"time": 127364.661654136
+				},
+				{
+					"length": 180,
+					"data": 1,
+					"type": "",
+					"time": 127721.804511278
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"type": "",
+					"time": 128257.518796993
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 127007.518796993
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 127364.661654136
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 127543.233082707
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 127721.804511278
+				},
+				{
+					"type": "",
+					"data": 6,
+					"length": 0,
+					"time": 128078.947368421
+				},
+				{
+					"length": 90,
+					"data": 0,
+					"time": 128436.090225564
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 128436.090225564
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [
+				{
+					"length": 0,
+					"data": 2,
+					"time": 128971.804511278
+				},
+				{
+					"length": 0,
+					"data": 3,
+					"type": "",
+					"time": 128614.661654136
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"type": "",
+					"time": 128793.233082707
+				},
+				{
+					"length": 0,
+					"data": 0,
+					"type": "",
+					"time": 129150.37593985
+				},
+				{
+					"length": 0,
+					"data": 1,
+					"type": "Hey!",
+					"time": 129328.947368421
+				},
+				{
+					"type": "",
+					"data": 4,
+					"length": 0,
+					"time": 128793.233082707
+				},
+				{
+					"type": "",
+					"data": 7,
+					"length": 0,
+					"time": 128971.804511278
+				},
+				{
+					"type": "",
+					"data": 5,
+					"length": 0,
+					"time": 129150.37593985
+				}
+			],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"notes": [],
+			"beats": 4,
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		},
+		{
+			"altSection": false,
+			"beats": 4,
+			"notes": [],
+			"focusPlayer": false,
+			"gfSection": false,
+			"changeBPM": false,
+			"bpm": 190
+		}
+	],
+	"noteSkin": "vanilla",
+	"bpm": 190,
+	"speed": 3
+}

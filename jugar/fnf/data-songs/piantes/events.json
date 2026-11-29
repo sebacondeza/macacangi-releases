@@ -1,0 +1,1009 @@
+{
+	"events": [
+		{
+			"time": 0,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 82.6,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.9,sineinout,18.5"
+				}
+			]
+		},
+		{
+			"time": 625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 1250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 1875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 2812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 5000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 5625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 6250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 6875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 7812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 10000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 10625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 11250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 11875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 12812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 15000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 15625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 16250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 16875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 17812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 19374.4,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.65,elasticin,0.65"
+				}
+			]
+		},
+		{
+			"time": 19956.6,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 20000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 20625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 21250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 21875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 22812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 25000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 25625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 26250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 26875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 27812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 30000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 30138.6,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.75,sineinout,2"
+				}
+			]
+		},
+		{
+			"time": 30625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "piante",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 32834.2,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.65,sineinout,2"
+				}
+			]
+		},
+		{
+			"time": 33125,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 35000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 35625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 36250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 36875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 37813.5,
+			"events": [
+				{
+					"value1": "WScott",
+					"type": "Play Animation",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.75,sinein,0.6"
+				}
+			],
+			"time": 39397.1
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.75,sineinout,12"
+				}
+			],
+			"time": 40666.8000000001
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.9,sineout,3.5"
+				}
+			],
+			"time": 54854.6999999999
+		},
+		{
+			"time": 55000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 55625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 56250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 56875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 57812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.65,sinein,0.6"
+				}
+			],
+			"time": 59381.6
+		},
+		{
+			"time": 60000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 60625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 61250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			],
+			"time": 61875
+		},
+		{
+			"time": 62812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 65000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.75,sineinout,2"
+				}
+			],
+			"time": 65138.2
+		},
+		{
+			"time": 65937.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "piante",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 67812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.65,sineinout,2"
+				}
+			],
+			"time": 68337
+		},
+		{
+			"time": 70000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 70625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 71250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 71875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 72812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 75000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 75625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 76250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 76875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 77812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 90000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 90625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 91250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 91875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 92812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 95000,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 95625,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 96250,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "warioriff",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 96875,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 97812.5,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "WScott",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 100000,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.75,sineinout,5"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Tween Pulentos",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 104987.3
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.65",
+					"value2": ""
+				}
+			],
+			"time": 105000
+		},
+		{
+			"time": 105491.2,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.65,sineinout,8"
+				}
+			]
+		},
+		{
+			"time": 105738.28125,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "piante",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 123131.3,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.75,sinein,0.6"
+				}
+			]
+		},
+		{
+			"time": 124843.75,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "LECHE",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 124969,
+			"events": [
+				{
+					"value1": "0.65",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 129843.75,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "LECHE",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 134843.75,
+			"events": [
+				{
+					"value1": "LECHE",
+					"type": "Play Animation",
+					"value2": "GF"
+				}
+			]
+		},
+		{
+			"time": 139843.75,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "LECHE",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 143281.25,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "piante",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"time": 144843.75,
+			"events": [
+				{
+					"type": "Change Character",
+					"value1": "1",
+					"value2": "barry"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.75,sineinout,2"
+				}
+			],
+			"time": 155000
+		},
+		{
+			"time": 155781.25,
+			"events": [
+				{
+					"type": "Play Animation",
+					"value1": "piante",
+					"value2": "2"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.65,sineinout,2"
+				}
+			],
+			"time": 157979
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.9,sineinout,7"
+				}
+			],
+			"time": 160378
+		},
+		{
+			"time": 165000,
+			"events": [
+				{
+					"value1": "0",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				},
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		}
+	]
+}

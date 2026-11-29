@@ -1,0 +1,32 @@
+{
+  "subtitles": [
+    {
+      "time": 1,
+      "id": "egg.intro.1"
+    },
+    {
+      "time": 7,
+      "id": "egg.intro.2"
+    },
+    {
+      "time": 21,
+      "id": "egg.intro.3"
+    },
+    {
+      "time": 32,
+      "id": "egg.intro.4"
+    },
+    {
+      "time": 68,
+      "id": ""
+    },
+    {
+      "time": 1608,
+      "id": "egg.outro"
+    },
+    {
+      "time": 1620,
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "dialogues": [
+    {
+      "character": "bf",
+      "text": "nochedefonda.d1",
+	  "music": "ambiente_noche",		  
+      "background": "nochedefonda/1",
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/1"
+        }
+      ]
+    },
+    {
+      "character": "gf",
+      "text": "nochedefonda.d2",
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/2"
+        }
+      ]
+    },
+    {
+      "character": "maritza",
+      "background": "nochedefonda/2",
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/3"
+        }
+      ],
+      "text": "nochedefonda.d3"
+    },
+    {
+      "character": "gf",
+      "background": "nochedefonda/3",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/4"
+        }
+      ],
+      "text": "nochedefonda.d4"
+    },
+    {
+      "character": "matt",
+      "background": "nochedefonda/4",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },	 	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/5"
+        }
+      ],
+      "text": "nochedefonda.d5"
+    },
+    {
+      "character": "shaggy",
+      "background": "nochedefonda/5",	  
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	 	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/6"
+        }
+      ],
+      "text": "nochedefonda.d6"
+    },
+    {
+      "character": "maavo",
+      "background": "nochedefonda/6",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/7"
+        }
+      ],
+      "text": "nochedefonda.d7"
+    },
+    {
+      "character": "maritza",
+      "background": "nochedefonda/7",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/8"
+        }
+      ],
+      "text": "nochedefonda.d8"
+    },
+    {
+      "character": "ivette",
+      "background": "nochedefonda/8",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/9"
+        }
+      ],
+      "text": "nochedefonda.d9"
+    },
+    {
+      "character": "maavo",
+      "background": "nochedefonda/9",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/10"
+        }
+      ],
+      "text": "nochedefonda.d10"
+    },
+    {
+      "character": "ivette",
+      "background": "nochedefonda/10",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/11"
+        }
+      ],
+      "text": "nochedefonda.d11"
+    },
+    {
+      "character": "matt",
+      "background": "nochedefonda/11_chupalo_entonce",	  
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },	 	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/12"
+        }
+      ],
+      "text": "nochedefonda.d12"
+    },
+    {
+      "character": "bf",
+      "background": "nochedefonda/12",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/13"
+        }
+      ],
+      "text": "nochedefonda.d13"
+    },
+    {
+      "character": "gf",
+      "background": "nochedefonda/13",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/14"
+        }
+      ],
+      "text": "nochedefonda.d14"
+    },
+    {
+      "character": "shaggy",
+      "background": "nochedefonda/14",	  
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	 	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/15"
+        }
+      ],
+      "text": "nochedefonda.d15"
+    },
+    {
+      "character": "matt",
+      "background": "nochedefonda/15",	  
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },	 	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/16"
+        }
+      ],
+      "text": "nochedefonda.d16"
+    },
+    {
+      "character": "maritza",
+      "background": "nochedefonda/16",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/17"
+        }
+      ],
+      "text": "nochedefonda.d17"
+    },
+    {
+      "character": "matt",
+      "background": "nochedefonda/17",	  
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },	 	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/18"
+        }
+      ],
+      "text": "nochedefonda.d18"
+    },
+    {
+      "character": "gf",
+      "background": "nochedefonda/18",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/19"
+        }
+      ],
+      "text": "nochedefonda.d19"
+    },
+    {
+      "character": "maritza",
+      "background": "nochedefonda/19",
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/20"
+        },          
+		    {
+          "audio": "general_sfx/waos",
+		  "group": 2		  		  
+        }
+      ],
+      "text": "nochedefonda.d20"
+    },
+    {
+      "character": "maavo",
+      "background": "nochedefonda/20",	  
+      "sounds": [
+        {
+          "audio": "fondaNoche/nocheDeFonda/21"
+        }
+      ],
+      "text": "nochedefonda.d21"
+    }
+  ]
+}

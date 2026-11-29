@@ -1,0 +1,233 @@
+{
+  "dialogues": [
+    {
+      "character": "shaggy",
+      "text": "funkelepariente.d1",
+	  "music": "ambiente_noche",	  
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },   	  
+      "background": "funkelepariente/1",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/1"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "funkelepariente.d2",
+      "background": "funkelepariente/yamchita",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/2"
+        }
+      ]
+    },
+    {
+      "character": "scooby",
+      "text": "funkelepariente.d3",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },   	  
+      "background": "funkelepariente/2",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/3"
+        }
+      ]
+    },
+    {
+      "character": "shaggy",
+      "background": "funkelepariente/2",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },   	  
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/4"
+        }
+      ],
+      "text": "funkelepariente.d4"
+    },
+    {
+      "character": "matt",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },   	  
+      "background": "funkelepariente/3",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/5"
+        }
+      ],
+      "text": "funkelepariente.d5"
+    },
+    {
+      "character": "maritza",
+      "background": "funkelepariente/4",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/6"
+        }
+      ],
+      "text": "funkelepariente.d6"
+    },
+    {
+      "character": "matt",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },   	  
+      "background": "funkelepariente/5",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/7"
+        }
+      ],
+      "text": "funkelepariente.d7"
+    },
+    {
+      "character": "maritza",
+      "background": "funkelepariente/6",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/8"
+        }
+      ],
+      "text": "funkelepariente.d8"
+    },
+    {
+      "character": "shaggy",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },   	  
+      "background": "funkelepariente/7",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/9"
+        }
+      ],
+      "text": "funkelepariente.d9"
+    },
+    {
+      "character": "matt",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },   	  
+      "background": "funkelepariente/7",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/10"
+        }
+      ],
+      "text": "funkelepariente.d10"
+    },
+    {
+      "character": "shaggy",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },   	  
+      "background": "funkelepariente/8",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/11"
+        }
+      ],
+      "text": "funkelepariente.d11"
+    },
+    {
+      "character": "matt",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },   	  
+      "background": "funkelepariente/8",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/12"
+        }
+      ],
+      "text": "funkelepariente.d12"
+    },
+    {
+      "character": "gf",
+      "background": "funkelepariente/9",
+      "boxAlpha": 0,      
+      "boxSounds": {
+        "writeVolume": 0
+      },  	 	  
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/opa"
+        }
+      ],
+      "text": "funkelepariente.d13"
+    },
+    {
+      "character": "matt",
+      "boxAlpha": 0,      
+      "boxSounds": {
+        "writeVolume": 0
+      },  	 	   	  
+      "background": "funkelepariente/10",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/13"
+        }
+      ],
+      "text": "venaqui.d23"
+    },
+    {
+      "character": "matt",	  
+      "background": "funkelepariente/11",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/ya"
+        }
+      ],
+      "text": "funkelepariente.d14"
+    },
+    {
+      "character": "matt",	 	   	  
+      "background": "funkelepariente/12",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/14"
+        }
+      ],
+      "text": "funkelepariente.d15"
+    },
+    {
+      "character": "gf",
+      "background": "funkelepariente/13",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/15"
+        }
+      ],
+      "text": "funkelepariente.d16"
+    },
+    {
+      "character": "bf",
+      "background": "funkelepariente/14",
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/16"
+        }
+      ],
+      "text": "funkelepariente.d17"
+    },
+    {
+      "character": "maritza",
+      "background": "funkelepariente/14",
+      "skipTransition": true,
+      "endInstantly": true,
+      "speed": 0.06,	  
+      "sounds": [
+        {
+          "audio": "lastfonda/funkele/17"
+        }
+      ],
+      "text": "funkelepariente.d18"
+    }
+  ]
+}

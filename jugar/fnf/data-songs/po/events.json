@@ -1,0 +1,379 @@
+{
+	"events": [
+		{
+			"events": [
+				{
+					"type": "Set Character Bop Speed",
+					"value1": "maavo",
+					"value2": "2"
+				},
+				{
+					"type": "Set Character Bop Speed",
+					"value1": "dad",
+					"value2": "2"
+				}
+			],
+			"time": 2.9084436363828
+		},
+		{
+			"time": 8318.18181818182,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Shaggy Transform",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 8727.27272727277,
+			"events": [
+				{
+					"value1": "2",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				},
+				{
+					"value1": "dad",
+					"type": "Change Character",
+					"value2": "pshaggy"
+				},
+				{
+					"value1": "2",
+					"type": "Shaggy Transform",
+					"value2": "0.6"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Focus to Extra Char",
+					"value1": "matt",
+					"value2": ""
+				},
+				{
+					"type": "Empty Event",
+					"value1": "ShowMATT",
+					"value2": ""
+				}
+			],
+			"time": 43620.0636363637
+		},
+		{
+			"events": [
+				{
+					"type": "Focus to Extra Char",
+					"value1": "player",
+					"value2": ""
+				}
+			],
+			"time": 47852.7272727273
+		},
+		{
+			"events": [
+				{
+					"type": "Focus to Extra Char",
+					"value1": "matt",
+					"value2": ""
+				}
+			],
+			"time": 50193.1272727273
+		},
+		{
+			"events": [
+				{
+					"type": "Focus to Extra Char",
+					"value1": "player",
+					"value2": ""
+				}
+			],
+			"time": 51796.4272727273
+		},
+		{
+			"events": [
+				{
+					"type": "Hey!",
+					"value1": "bf",
+					"value2": ""
+				}
+			],
+			"time": 52075.1272727273
+		},
+		{
+			"events": [
+				{
+					"type": "Focus to Extra Char",
+					"value1": "matt",
+					"value2": ""
+				}
+			],
+			"time": 52340.5272727273
+		},
+		{
+			"events": [
+				{
+					"type": "Focus to Extra Char",
+					"value1": "player",
+					"value2": ""
+				}
+			],
+			"time": 56990.5363636364
+		},
+		{
+			"time": 69594.0017700195,
+			"events": [
+				{
+					"value1": "matt",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 71898.9944458008,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 74116.3664547656,
+			"events": [
+				{
+					"value1": "matt",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Empty Event",
+					"value1": "ShowMAAVO",
+					"value2": ""
+				},
+				{
+					"value1": "maavo",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			],
+			"time": 78545.4545454545
+		},
+		{
+			"time": 82851.3273290908,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 87233.4922027272,
+			"events": [
+				{
+					"value1": "maavo",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 91598.8074761328,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 95945.074290371,
+			"events": [
+				{
+					"value1": "maavo",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 98098.991394043,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 100327.995300293,
+			"events": [
+				{
+					"value1": "maavo",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 102545.454545454,
+			"events": [
+				{
+					"value1": "0.63",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 103090.909090909,
+			"events": [
+				{
+					"value1": "0.66",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 103636.363636363,
+			"events": [
+				{
+					"value1": "0.69",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 104659.090909091,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 104727.272727273,
+			"events": [
+				{
+					"value1": "0.6",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 109048.231420909,
+			"events": [
+				{
+					"value1": "maavo",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 113454.545454545,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 115574.090928516,
+			"events": [
+				{
+					"value1": "matt",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 117761.461938182,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 119954.805865801,
+			"events": [
+				{
+					"value1": "matt",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 122108.595442637,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 124321.119574766,
+			"events": [
+				{
+					"value1": "matt",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 126499.722372598,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 128681.870997109,
+			"events": [
+				{
+					"value1": "matt",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 131940.7534,
+			"events": [
+				{
+					"value1": "",
+					"type": "Focus to Extra Char",
+					"value2": ""
+				}
+			]
+		}
+	]
+}

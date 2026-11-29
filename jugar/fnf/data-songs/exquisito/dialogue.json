@@ -1,0 +1,105 @@
+{
+  "dialogues": [
+    {
+      "character": "tulio",
+      "text": "31minutos.exquisito.d1",
+      "background": "exquisito/1",
+      "sounds": [
+        {
+          "audio": "31minutos/exquisito/1"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "31minutos.exquisito.d2",
+      "background": "exquisito/2",	  
+      "sounds": [
+        {
+          "audio": "31minutos/exquisito/2"
+        }
+      ]
+    },
+    {
+      "character": "tulio",
+      "text": "31minutos.exquisito.d3",
+      "background": "exquisito/1",
+      "sounds": [
+        {
+          "audio": "31minutos/exquisito/3"
+        }
+      ]
+    },
+    {
+      "character": "tulio",
+      "text": "31minutos.exquisito.d3",
+      "background": "exquisito/3",
+      "boxAlpha": 0,   
+      "boxSounds": {
+        "writeVolume": 0
+      },         
+      "sounds": [
+        {
+          "audio": "general_sfx/cortina_minutos",
+          "priority": true
+        }
+      ]
+    },	
+    {
+      "character": "bodoque",
+      "text": "31minutos.exquisito.d4",
+      "background": "exquisito/4",	  
+      "sounds": [
+        {
+          "audio": "31minutos/exquisito/4"
+        }
+      ]
+    },
+    {
+      "character": "tulio",
+      "text": "31minutos.exquisito.d5",
+      "background": "exquisito/5",	  
+      "sounds": [
+        {
+          "audio": "31minutos/exquisito/5"
+        }
+      ]
+    },	
+    {
+      "character": "bodoque",
+      "text": "31minutos.exquisito.d6",	  
+      "sounds": [
+        {
+          "audio": "31minutos/exquisito/6"
+        }
+      ]
+    },	
+    {
+    "character": "tulio",
+    "text": "fondafight.d9",
+    "boxAlpha": 0,         
+	"automaticPass": true,
+    "speed": 0.4,
+	  "background": "exquisito/6",	
+      "boxSounds": {
+        "writeVolume": 0
+      },    
+      "sounds": [
+        {
+          "audio": "31minutos/exquisito/7"
+        }
+      ]   
+    },
+    {
+      "character": "tulio",
+      "boxAlpha": 0,         
+      "endInstantly": true,
+      "speed": 0.8,		  
+      "text": "fondafight.d9",
+      "boxSounds": {
+        "writeVolume": 0
+      },          
+      "background": "exquisito/7"
+    }	
+  ]
+}

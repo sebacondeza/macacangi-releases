@@ -1,0 +1,31 @@
+{
+  "name": "Unimarc",
+  "location": "Unimarc del Iquique",
+  "render": "unimarc",
+  "achievement": "W_unimarc",
+  "songs": [
+    {
+      "name": "consentida",
+      "loading": "unimarc",
+      "icon": "maritza",
+      "color": "#FFD1FF"
+    },
+    {
+      "name": "golazo",
+      "loading": "unimarc",
+      "icon": "shaggy",
+      "color": "#1061FF"
+    },
+    {
+      "name": "fonda-fight",
+      "loading": "unimarc",
+      "icon": "matt",
+      "color": "#DFE397"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Tutorial"
+  }
+}

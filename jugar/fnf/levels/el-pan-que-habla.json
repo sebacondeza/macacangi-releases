@@ -1,0 +1,15 @@
+{
+  "name": "El Pan Que Habla",
+  "location": "???",
+  "songs": [
+    {
+      "name": "el-pan-que-habla",
+      "icon": "maritza2",
+      "color": "#E73FEA"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "La Revancha",
+  "location": "Fonda Semilla Pasada en la Noche",
+  "render": "semillaNoche",
+  "achievement": "W_revancha",
+  "songs": [
+    {
+      "name": "noche-de-fonda",
+      "loading": "revancha",
+      "icon": "maritza2",
+      "color": "#399C75"
+    },
+    {
+      "name": "chuncho",
+      "loading": "revancha",
+      "icon": "shaggy2",
+      "color": "#1061FF"
+    },
+    {
+      "name": "chupeteao",
+      "loading": "revancha",
+      "icon": "matt",
+      "color": "#FFF500"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "No Más Cueca"
+  }
+}

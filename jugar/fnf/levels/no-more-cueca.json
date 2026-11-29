@@ -1,0 +1,18 @@
+{
+  "name": "No Más Cueca",
+  "location": "Fonda Semilla Pasada en el Mundo Oscuro",
+  "render": "semillaCueca",
+  "songs": [
+    {
+      "name": "no-more-cueca",
+      "loading": "no-more-cueca",
+      "icon": "gf",
+      "color": "#31B0D1"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Condoriku!"
+  }
+}

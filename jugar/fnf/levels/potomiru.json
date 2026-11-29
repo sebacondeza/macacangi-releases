@@ -1,0 +1,18 @@
+{
+  "name": "Marepoto",
+  "location": "Potomiru",
+  "loading": "marepoto",
+  "songs": [
+    {
+      "name": "potomiru",
+      "loading": "marepoto",
+      "icon": "sebastian",
+      "color": "#FF9192"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true,
+    "condition": "El Cierre"
+  }
+}

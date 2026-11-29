@@ -1,0 +1,879 @@
+{
+	"events": [
+		{
+			"events": [
+				{
+					"type": "Play Cutscene",
+					"value1": "funkele",
+					"value2": ""
+				}
+			],
+			"time": 0
+		},
+		{
+			"time": 11.2,
+			"events": [
+				{
+					"value1": "14",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 17808.2631578947,
+			"events": [
+				{
+					"value1": "",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Add Camera Zoom",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 17946.3
+		},
+		{
+			"time": 18266.3,
+			"events": [
+				{
+					"value1": "WHITE",
+					"type": "Camera Color Flash",
+					"value2": "1"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Change Scroll Speed",
+					"value1": "1.1",
+					"value2": "0"
+				}
+			],
+			"time": 18358.7
+		},
+		{
+			"events": [
+				{
+					"type": "Add Camera Zoom",
+					"value1": "",
+					"value2": ""
+				},
+				{
+					"type": "Play Sound",
+					"value1": "powerup",
+					"value2": ""
+				}
+			],
+			"time": 18461.0421052632
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			],
+			"time": 19342.1052631579
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.7",
+					"value2": ""
+				}
+			],
+			"time": 19638.1578947368
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 20131.5789473684
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.5,backin,0.5"
+				}
+			],
+			"time": 20526.3157894737
+		},
+		{
+			"time": 20969.8,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 30394.7368421053,
+			"events": [
+				{
+					"value1": "0.6",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 33552.6315789474,
+			"events": [
+				{
+					"value1": "0.67",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 44209.5,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.75,backin,0.5"
+				}
+			]
+		},
+		{
+			"time": 46184.2105263158,
+			"events": [
+				{
+					"value1": "0.5",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 57180.8421052632,
+			"events": [
+				{
+					"value1": "0.7",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 57218.5105263158,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Change Character",
+					"value2": "matiasFINAL-Guitarra"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Do Matt Thunder",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 57248.9
+		},
+		{
+			"time": 61973.6842105263,
+			"events": [
+				{
+					"value1": "0.55",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,sineinout,23"
+				}
+			],
+			"time": 62071.6842105263
+		},
+		{
+			"time": 107866.1,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Change Character",
+					"value2": "matiasFINAL"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Do Matt Thunder",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 107896
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.9,sinein,0.5"
+				}
+			],
+			"time": 108952.7
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 109414.905263158
+		},
+		{
+			"events": [
+				{
+					"type": "Change Scroll Speed",
+					"value1": "1.2",
+					"value2": "0"
+				}
+			],
+			"time": 109932.2
+		},
+		{
+			"events": [
+				{
+					"type": "Play Sound",
+					"value1": "powerup",
+					"value2": ""
+				}
+			],
+			"time": 110039.7
+		},
+		{
+			"time": 110138.9,
+			"events": [
+				{
+					"value1": "",
+					"type": "Add Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.5,backin,0.5"
+				}
+			],
+			"time": 110524.4
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 110921.052631579
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.76",
+					"value2": ""
+				}
+			],
+			"time": 123552.631578947
+		},
+		{
+			"time": 126123.2,
+			"events": [
+				{
+					"value1": "1.25",
+					"type": "Change Scroll Speed",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Play Sound",
+					"value1": "powerup",
+					"value2": ""
+				},
+				{
+					"type": "Add Camera Zoom",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 126222.8
+		},
+		{
+			"time": 129374.6,
+			"events": [
+				{
+					"value1": "1.3",
+					"type": "Change Scroll Speed",
+					"value2": "0"
+				},
+				{
+					"type": "Play Sound",
+					"value1": "powerup",
+					"value2": ""
+				},
+				{
+					"value1": "",
+					"type": "Add Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 135487.057894737
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 136184.210526316
+		},
+		{
+			"time": 137168.6,
+			"events": [
+				{
+					"value1": "1.35",
+					"type": "Change Scroll Speed",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 137247.847368421,
+			"events": [
+				{
+					"value1": "powerup",
+					"type": "Play Sound",
+					"value2": ""
+				},
+				{
+					"value1": "",
+					"type": "Add Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 137369.3,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.6,backin,0.5"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 137763.157894737
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.7",
+					"value2": ""
+				}
+			],
+			"time": 150394.736842105
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 151184.210526316
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.9",
+					"value2": ""
+				}
+			],
+			"time": 151578.947368421
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.7",
+					"value2": ""
+				}
+			],
+			"time": 151973.684210526
+		},
+		{
+			"time": 168304.699999999,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Change Character",
+					"value2": "matiasFINAL-Teclao"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Do Matt Thunder",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 168316.352631579
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.75",
+					"value2": ""
+				}
+			],
+			"time": 169342.105263158
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.5",
+					"value2": ""
+				}
+			],
+			"time": 170921.052631579
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.49",
+					"value2": ""
+				}
+			],
+			"time": 185131.578947368
+		},
+		{
+			"time": 185180.621052632,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Change Character",
+					"value2": "matiasFINAL"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Do Matt Thunder",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 185211
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			],
+			"time": 204078.94736842
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.7",
+					"value2": ""
+				}
+			],
+			"time": 204868.421052632
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 205657.894736841
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.5",
+					"value2": ""
+				}
+			],
+			"time": 206447.368421053
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			],
+			"time": 207236.842105263
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 208026.315789474
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.9",
+					"value2": ""
+				}
+			],
+			"time": 208815.789473684
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 209605.263157895
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			],
+			"time": 210000
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.88,sineinout,0.8"
+				}
+			],
+			"time": 210394.736842105
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.55,backin,0.5"
+				}
+			],
+			"time": 211586
+		},
+		{
+			"time": 211970.805263158,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Change Character",
+					"value2": "matiasFINAL-Teclao"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Do Matt Thunder",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 211991.7
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "8",
+					"value2": ""
+				},
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.8",
+					"value2": ""
+				}
+			],
+			"time": 224605.263157894
+		},
+		{
+			"events": [
+				{
+					"type": "Do Matt Thunder",
+					"value1": "",
+					"value2": ""
+				},
+				{
+					"type": "Change Character",
+					"value1": "dad",
+					"value2": "matiasFINAL"
+				}
+			],
+			"time": 224787.5
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				},
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 226184.210526315
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.76",
+					"value2": ""
+				}
+			],
+			"time": 238815.789473683
+		},
+		{
+			"events": [
+				{
+					"type": "Do Matt Thunder",
+					"value1": "",
+					"value2": ""
+				},
+				{
+					"type": "Change Character",
+					"value1": "dad",
+					"value2": "matiasFINAL-Teclao"
+				}
+			],
+			"time": 238827.252631579
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.6,sinein,0.6"
+				}
+			],
+			"time": 252630.9
+		},
+		{
+			"time": 265921.947368421,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "1.2,sineinout,16.14"
+				}
+			]
+		},
+		{
+			"time": 265944.6,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Change Character",
+					"value2": "matiasFINAL"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Do Matt Thunder",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 265991
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 283015.3
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			],
+			"time": 284605.263157894
+		},
+		{
+			"time": 296846.5,
+			"events": [
+				{
+					"value1": "1.4",
+					"type": "Change Scroll Speed",
+					"value2": "0"
+				},
+				{
+					"type": "Add Camera Zoom",
+					"value1": "",
+					"value2": ""
+				},
+				{
+					"type": "Play Sound",
+					"value1": "powerup",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 311297.5
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.7",
+					"value2": ""
+				}
+			],
+			"time": 311402.568421052
+		},
+		{
+			"time": 311452,
+			"events": [
+				{
+					"value1": "1.6",
+					"type": "Change Scroll Speed",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Do Matt Thunder",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 311497.605263158
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			],
+			"time": 315971.015789473
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "2"
+				}
+			],
+			"time": 317920
+		}
+	]
+}

@@ -1,0 +1,999 @@
+{
+	"events": [
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 11783
+		},
+		{
+			"time": 11851.8518518519,
+			"events": [
+				{
+					"value1": "ffffff",
+					"type": "Camera Color Flash",
+					"value2": "0.5"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "4",
+					"value2": ""
+				}
+			],
+			"time": 35513
+		},
+		{
+			"time": 35555.5555555555,
+			"events": [
+				{
+					"value1": "0.8",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "2",
+					"value2": ""
+				}
+			],
+			"time": 41450
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 47323.9259259259
+		},
+		{
+			"time": 47407.4074074074,
+			"events": [
+				{
+					"value1": "0.6",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "4",
+					"value2": ""
+				}
+			],
+			"time": 59164
+		},
+		{
+			"time": 59259.2592592593,
+			"events": [
+				{
+					"value1": "0.7",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "2",
+					"value2": ""
+				}
+			],
+			"time": 62173
+		},
+		{
+			"time": 62222.2222222222,
+			"events": [
+				{
+					"value1": "0.6",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 73333.3333333333,
+			"events": [
+				{
+					"value1": "0.8",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 74074.0740740741,
+			"events": [
+				{
+					"value1": "0.6",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "4",
+					"value2": ""
+				}
+			],
+			"time": 81460
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 82915
+		},
+		{
+			"time": 82962.9629629629,
+			"events": [
+				{
+					"value1": "ffffff",
+					"type": "Camera Color Flash",
+					"value2": "0.7"
+				},
+				{
+					"value1": "0.8",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 88840
+		},
+		{
+			"time": 88888.8888888889,
+			"events": [
+				{
+					"value1": "0.6",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "4",
+					"value2": ""
+				}
+			],
+			"time": 96982
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 97728
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "4",
+					"value2": ""
+				}
+			],
+			"time": 106149
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color Flash",
+					"value1": "ffffff",
+					"value2": "1"
+				}
+			],
+			"time": 106667.2
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "4",
+					"value2": ""
+				}
+			],
+			"time": 107600
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "4",
+					"value2": ""
+				}
+			],
+			"time": 118333
+		},
+		{
+			"time": 118518.518518518,
+			"events": [
+				{
+					"value1": "0.7",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 121481.481481481,
+			"events": [
+				{
+					"value1": "0.8",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 124444.444444444,
+			"events": [
+				{
+					"value1": "0.7",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			],
+			"time": 130370.37037037
+		},
+		{
+			"time": 131851.851851852,
+			"events": [
+				{
+					"value1": "ffffff",
+					"type": "Camera Color Flash",
+					"value2": "0.7"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "2",
+					"value2": ""
+				}
+			],
+			"time": 137696
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.9",
+					"value2": ""
+				}
+			],
+			"time": 142962.962962963
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 143666
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "0"
+				},
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			],
+			"time": 143888.888888889
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 144074.074074074
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 144259.259259259
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 144444.444444444
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 144629.62962963
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 144814.814814815
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 145000
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeIn",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 145185.185185185
+		},
+		{
+			"events": [
+				{
+					"type": "Camera Color FadeOut",
+					"value1": "BLACK",
+					"value2": "0"
+				}
+			],
+			"time": 145370.37037037
+		},
+		{
+			"time": 145555.555555556,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 145740.740740741,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 145925.925925926,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 146111.111111111,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 146296.296296296,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 146481.481481481,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 146666.666666667,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 146851.851851852,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 147037.037037037,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 147222.222222222,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 147407.407407407,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 147592.592592593,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 147777.777777778,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 147962.962962963,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 148148.148148148,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 148333.333333333,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 148518.518518519,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 148703.703703704,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 148888.888888889,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 149074.074074074,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 149259.259259259,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 149444.444444444,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 149629.62962963,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 149814.814814815,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 150000,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 150185.185185185,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 150370.37037037,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 150555.555555556,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 150740.740740741,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 150925.925925926,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 151111.111111111,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 151296.296296296,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 151481.481481481,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 151666.666666667,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 151851.851851852,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 152037.037037037,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 152222.222222222,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 152407.407407407,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 152592.592592593,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 152777.777777778,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 152962.962962963,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 153148.148148148,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 153333.333333333,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 153518.518518519,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 153703.703703704,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 153888.888888889,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 154074.074074074,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 154259.259259259,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 154444.444444444,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 154629.62962963,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 154814.814814815,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 155000,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 155185.185185185,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"time": 155370.37037037,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeOut",
+					"value2": "0"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "4",
+					"value2": ""
+				}
+			],
+			"time": 155464.925925926
+		},
+		{
+			"time": 155555.555555556,
+			"events": [
+				{
+					"value1": "BLACK",
+					"type": "Camera Color FadeIn",
+					"value2": "0"
+				},
+				{
+					"type": "Camera Color Flash",
+					"value1": "ffffff",
+					"value2": "1"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "0",
+					"value2": ""
+				}
+			],
+			"time": 168092
+		}
+	]
+}

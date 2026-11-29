@@ -1,0 +1,29 @@
+{
+  "name": "Represalia Cultural",
+  "location": "Plaza de Armas, Santiago",
+  "render": "represalia",
+  "achievement": "W_reCultural",
+  "songs": [
+    {
+      "name": "projectghost",
+      "icon": "cristian",
+      "color": "#000000"
+    },
+    {
+      "name": "murdoc",
+      "icon": "murdock",
+      "loading": "murdock",
+      "color": "#FFBB60"
+    },
+    {
+      "name": "egg-king-lives",
+      "icon": "huevin",
+      "color": "#A55918"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "En Tendencia"
+  }
+}

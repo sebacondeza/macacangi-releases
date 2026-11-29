@@ -1,0 +1,25 @@
+{
+  "name": "Ratatin Chronicles",
+  "location": "Fonda en la Mansión Dearest en la Noche",
+  "render": "mansionNoche",
+  "achievement": "W_ratatin",
+  "songs": [
+    {
+      "name": "llonderki",
+      "loading": "ratatin",
+      "icon": "llon",
+      "color": "#0770F9"
+    },
+    {
+      "name": "ola-llon",
+      "loading": "ratatin",
+      "icon": "ratatin",
+      "color": "#56A106"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Ruta Maldita"
+  }
+}

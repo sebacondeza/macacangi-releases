@@ -1,0 +1,16 @@
+{
+  "name": "Chilean Destination",
+  "location": "???",
+  "songs": [
+    {
+      "name": "chilean-destination",
+      "icon": "chilemari-classic",
+  "loading": "ultima-fonda",
+      "color": "#E73FEA"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true
+  }
+}

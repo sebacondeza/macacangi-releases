@@ -1,0 +1,112 @@
+{
+  "preload": [
+    {
+      "type": "image",
+      "path": "putakulia/cordi"
+    },
+    {
+      "type": "image",
+      "path": "putakulia/edificiosatras"
+    },
+    {
+      "type": "image",
+      "path": "putakulia/edificiosfrente"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/tinyrock1"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/tinyrock2"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/tinyrock3"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/tinyrock4"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/wood1"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/wood2"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/wood3"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/metalpipe1"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/metalpipe2"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/Book 1"
+    },
+    {
+      "type": "image",
+      "path": "shaggy/Book 2"
+    },
+    {
+      "type": "image",
+      "path": "dejaloasinoma/putakulia1"
+    },
+    {
+      "type": "image",
+      "path": "dejaloasinoma/putakulia2"
+    },
+    {
+      "type": "image",
+      "path": "dejaloasinoma/putakulia3"
+    },
+    {
+      "type": "image",
+      "path": "dejaloasinoma/putakulia4"
+    },
+    {
+      "type": "image",
+      "path": "dejaloasinoma/putakulia5"
+    },
+    {
+      "type": "image",
+      "path": "dejaloasinoma/putakulia6"
+    },
+    {
+      "type": "character",
+      "path": "supershaggy-playable"
+    },
+    {
+      "type": "character",
+      "path": "mattFINAL-Playable"
+    },
+    {
+      "type": "character",
+      "path": "pshaggy-playable"
+    },
+    {
+      "type": "character",
+      "path": "pshaggy-classic"
+    },
+    {
+      "type": "character",
+      "path": "LastMaritza-Playable"
+    },
+    {
+      "type": "intro",
+      "path": "putakulia_intro"
+    },
+    {
+      "type": "outro",
+      "path": "putakulia_ending"
+    }	
+  ]
+}

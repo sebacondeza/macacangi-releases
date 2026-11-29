@@ -1,0 +1,12 @@
+{
+  "preload": [
+    {
+      "type": "intro",
+      "path": "piantes"
+    },
+    {
+      "type": "outro",
+      "path": "piantes_ending"
+    }
+  ]
+}

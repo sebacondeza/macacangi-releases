@@ -1,0 +1,154 @@
+{
+	"events": [
+		{
+			"time": 7304.34782608696,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,expoin,0.5"
+				}
+			]
+		},
+		{
+			"time": 8347.82608695652,
+			"events": [
+				{
+					"value1": "0.5",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 24937.0695652174,
+			"events": [
+				{
+					"value1": "8",
+					"type": "Set Camera Speed",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 25006.7,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Change Character",
+					"value2": "ratatin-gaming-2"
+				},
+				{
+					"value1": "llontransicion",
+					"type": "Play Cutscene",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.76",
+					"value2": ""
+				}
+			],
+			"time": 25367.1
+		},
+		{
+			"time": 25503.3,
+			"events": [
+				{
+					"value1": "3",
+					"type": "Set Camera Speed",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 25565.2173913043,
+			"events": [
+				{
+					"value1": "0.1",
+					"type": "Add Camera Zoom",
+					"value2": ""
+				},
+				{
+					"value1": "WHITE",
+					"type": "Camera Color Flash",
+					"value2": "0.7"
+				}
+			]
+		},
+		{
+			"time": 41739.1304347826,
+			"events": [
+				{
+					"value1": "ratatindance",
+					"type": "Play Cutscene",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 42318,
+			"events": [
+				{
+					"value1": "dad",
+					"type": "Change Character",
+					"value2": "ratatin-gaming"
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.55",
+					"value2": ""
+				}
+			],
+			"time": 46452
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.8,elasticin,0.5"
+				}
+			],
+			"time": 61565.2173913043
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			],
+			"time": 62608.6956521739
+		},
+		{
+			"time": 79304.347826087,
+			"events": [
+				{
+					"value1": "ratatindance",
+					"type": "Play Cutscene",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 95952.4000000001,
+			"events": [
+				{
+					"value1": "WHITE",
+					"type": "Camera Color Flash",
+					"value2": "1"
+				}
+			]
+		}
+	]
+}

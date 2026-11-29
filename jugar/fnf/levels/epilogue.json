@@ -1,0 +1,16 @@
+{
+  "name": "Epilogo",
+  "location": "???",
+  "songs": [
+    {
+      "name": "wake-up",
+      "icon": "ivette",
+      "color": "#E73FEA"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true,
+    "condition": "..."
+  }
+}

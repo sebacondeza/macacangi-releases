@@ -1,0 +1,8 @@
+{
+  "preload": [
+    {
+      "type": "intro",
+      "path": "vipper"
+    }
+  ]
+}

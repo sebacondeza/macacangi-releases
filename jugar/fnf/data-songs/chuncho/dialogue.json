@@ -1,0 +1,120 @@
+{
+  "dialogues": [
+    {
+      "character": "maritza",
+      "text": "chuncho.d1",
+      "background": "chuncho/1",
+	  "music": "ambiente_noche",		  
+      "sounds": [
+        {
+          "audio": "fondaNoche/chuncho/1"
+        },
+		{
+          "audio": "general_sfx/surprise",
+		  "group": 2		  		  
+        }
+      ]
+    },
+    {
+      "character": "matt",
+      "text": "chuncho.d2",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },	 	  
+      "background": "chuncho/2",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chuncho/2"
+        },
+		{
+          "audio": "general_sfx/pain",
+		  "group": 2		  		  
+        }
+      ]
+    },
+    {
+      "character": "ivette",
+      "background": "chuncho/3",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chuncho/3"
+        }
+      ],
+      "text": "chuncho.d3"
+    },
+    {
+      "character": "maavo",
+      "background": "chuncho/4",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chuncho/4"
+        }
+      ],
+      "text": "chuncho.d4"
+    },
+    {
+      "character": "matt",
+      "boxSounds": {
+        "textWrite": "matt_text"
+      },	 	  
+      "background": "chuncho/5",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chuncho/5"
+        }
+      ],
+      "text": "chuncho.d5"
+    },
+    {
+      "character": "shaggy",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	 	  
+      "background": "chuncho/6",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chuncho/6"
+        }
+      ],
+      "text": "chuncho.d6"
+    },
+    {
+      "character": "shaggy",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	 	  
+      "background": "chuncho/7",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chuncho/7"
+        }
+      ],
+      "text": "chuncho.d7"
+    },
+    {
+      "character": "bf",
+      "background": "chuncho/8",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chuncho/8"
+        }
+      ],
+      "text": "chuncho.d8"
+    },
+    {
+      "character": "shaggy",
+      "boxSounds": {
+        "textWrite": "shaggy_text"
+      },	 	  
+      "background": "chuncho/9",
+      "sounds": [
+        {
+          "audio": "fondaNoche/chuncho/9",
+	      "priority": true,	  
+	      "group": 2			  
+        }
+      ],
+      "text": "chuncho.d9"
+    }
+  ]
+}

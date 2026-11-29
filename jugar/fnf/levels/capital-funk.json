@@ -1,0 +1,31 @@
+{
+  "name": "Capital del Funk",
+  "location": "Región Metropolitana",
+  "render": "capital",
+  "achievement": "W_capital",
+  "songs": [
+    {
+      "name": "michile",
+      "icon": "nene",
+      "loading": "yelpico",		  
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "antitabaco",
+      "icon": "minamicro",
+      "loading": "minamicro",		  
+      "color": "#001EC9"
+    },
+    {
+      "name": "pointycancion",
+      "icon": "pointy",
+      "loading": "diana",		  
+      "color": "#40E1FE"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Canal 13"
+  }
+}

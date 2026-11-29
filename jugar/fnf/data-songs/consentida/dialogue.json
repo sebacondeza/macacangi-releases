@@ -1,0 +1,164 @@
+{
+  "dialogues": [
+    {
+      "character": "dad",
+      "text": "consentida.d1",
+      "background": "consentida/0",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/1"
+        },
+		{
+          "audio": "general_sfx/cloth1",
+		      "group": 2		  
+        }
+      ]    
+	},
+    {
+      "character": "bf",
+      "background": "consentida/1",
+      "text": "consentida.d2",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/2"
+        }
+      ]
+    },
+    {
+      "character": "dad",
+      "background": "consentida/2",
+      "text": "consentida.d3",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/3"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "background": "consentida/3",
+      "text": "consentida.d4",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/4"
+        }
+      ]
+    },
+    {
+      "character": "gf",
+      "background": "consentida/4",
+      "text": "consentida.d5",
+      "music": "unimarc_ambiente",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/5"
+        },
+		{
+          "audio": "general_sfx/cloth3",
+		  "group": 2
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/6"
+        }
+      ],
+      "text": "consentida.d6"
+    },
+    {
+      "character": "gf",
+      "background": "consentida/5",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/7"
+        }
+      ],
+      "text": "consentida.d7"
+    },
+    {
+      "character": "bf",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/8"
+        }
+      ],
+      "text": "consentida.d8"
+    },
+    {
+      "character": "ivette",
+      "background": "consentida/6",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/9"
+        },
+		{
+          "audio": "general_sfx/cloth3",
+		  "group": 2		  		  
+        }
+      ],
+      "text": "consentida.d9"
+    },
+    {
+      "character": "maavo",
+      "background": "consentida/7",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/10"
+        }
+      ],
+      "text": "consentida.d10"
+    },
+    {
+      "character": "bf",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/11"
+        }
+      ],
+      "text": "consentida.d11"
+    },
+    {
+      "character": "maritza",
+      "background": "consentida/8",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/12"
+        }
+      ],
+      "text": "consentida.d12"
+    },
+    {
+      "character": "bf",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/13"
+        }
+      ],
+      "text": "consentida.d13"
+    },
+    {
+      "character": "maritza",
+      "background": "consentida/9",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/14"
+        }
+      ],
+      "text": "consentida.d14"
+    },
+    {
+      "character": "gf",
+      "background": "consentida/10",
+      "sounds": [
+        {
+          "audio": "unimarc/consentida/15",
+		      "priority": true		  
+        }
+      ],
+      "text": "consentida.d15"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "dialogues": [
+    {
+      "character": "gf",
+      "text": "michile.d1",
+      "background": "nenewatonarica/1",
+      "sounds": [
+        {
+          "audio": "santiago/michile/1"
+        } 
+      ]	  
+	},
+    {
+      "character": "bf",
+      "text": "michile.d2",
+      "background": "nenewatonarica/2",	
+      "sounds": [
+        {
+          "audio": "santiago/michile/2"
+        } 
+      ]
+    },
+    {
+      "character": "gf",
+      "background": "nenewatonarica/3",
+      "text": "michile.d3",
+      "sounds": [
+        {
+          "audio": "santiago/michile/3"
+        } 
+      ]	  
+    },
+    {
+      "character": "bf",
+      "background": "nenewatonarica/3",
+      "text": "michile.d4",
+      "sounds": [
+        {
+          "audio": "santiago/michile/4"
+        } 
+      ]
+    },
+    {
+      "character": "gf",
+      "background": "nenewatonarica/5",
+      "text": "michile.d5"
+    },
+    {
+      "character": "bf",
+      "background": "nenewatonarica/4",
+      "text": "michile.d5"
+    },
+    {
+      "character": "bf",
+      "background": "nenewatonarica/6",
+      "text": "venaqui.d23",
+      "sounds": [
+        {
+          "audio": "santiago/michile/5"
+        } 
+      ]
+    },
+    {
+      "character": "pico",
+      "background": "nenewatonarica/7",
+      "text": "michile.d6",
+      "sounds": [
+        {
+          "audio": "santiago/michile/mish"
+        } 
+      ]	  
+    }
+  ]
+}

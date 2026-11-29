@@ -1,0 +1,132 @@
+{
+  "subtitles": [
+    {
+      "time": 1766,
+      "id": "llonderki.lyrics.1",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1773,
+      "id": "llonderki.lyrics.2",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1800,
+      "id": "llonderki.lyrics.3",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1808,
+      "id": "llonderki.lyrics.4",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1830,
+      "id": "llonderki.lyrics.5",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1846,
+      "id": "llonderki.lyrics.6",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1862,
+      "id": "llonderki.lyrics.7",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1894,
+      "id": "llonderki.lyrics.8",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1902,
+      "id": "llonderki.lyrics.9",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1926,
+      "id": "llonderki.lyrics.10",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1936,
+      "id": "llonderki.lyrics.11",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1948,
+      "id": "llonderki.lyrics.12",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1958,
+      "id": "llonderki.lyrics.13",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1973,
+      "id": "llonderki.lyrics.14",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 1990,
+      "id": "llonderki.lyrics.15",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    },
+    {
+      "time": 2020,
+      "id": "",
+      "font": "lyric-type2",
+      "easing": false,
+      "size": 54,
+      "offsetY": 30
+    }
+  ]
+}

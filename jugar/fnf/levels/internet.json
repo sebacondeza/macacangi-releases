@@ -1,0 +1,31 @@
+{
+  "name": "Crónica Online",
+  "location": "Ehh... Internet?",
+  "render": "cronica",
+  "achievement": "W_cronicaOnline",
+  "songs": [
+    {
+      "name": "calaca",
+      "loading": "calaca",
+      "icon": "calaca",
+      "color": "#8CFFFD"
+    },
+    {
+      "name": "migraine",
+      "loading": "migraine",
+      "icon": "migrana",
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "roberto",
+      "loading": "roberto",
+      "icon": "roberto",
+      "color": "#013068"
+    }
+  ],
+  "freeplayOnly": false,
+  "unlockData": {
+    "locked": true,
+    "condition": "Represalia Cultural"
+  }
+}

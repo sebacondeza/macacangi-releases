@@ -1,0 +1,164 @@
+{
+	"events": [
+		{
+			"events": [
+				{
+					"type": "Add Camera Zoom",
+					"value1": "",
+					"value2": "0"
+				}
+			],
+			"time": 0
+		},
+		{
+			"events": [
+				{
+					"type": "Add Camera Zoom",
+					"value1": "",
+					"value2": "0"
+				}
+			],
+			"time": 375
+		},
+		{
+			"events": [
+				{
+					"type": "Add Camera Zoom",
+					"value1": "",
+					"value2": "0"
+				}
+			],
+			"time": 750
+		},
+		{
+			"events": [
+				{
+					"type": "Add Camera Zoom",
+					"value1": "",
+					"value2": "0"
+				}
+			],
+			"time": 1125
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "0.75,quadout,1"
+				},
+				{
+					"type": "Move Camera to Character",
+					"value1": "dad",
+					"value2": "1,quadout,0,0"
+				}
+			],
+			"time": 1500
+		},
+		{
+			"time": 12750,
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "0.6",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 13500,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 24750,
+			"events": [
+				{
+					"value1": "0.68",
+					"type": "Set Camera Zoom",
+					"value2": ""
+				},
+				{
+					"value1": "",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"time": 25218.75,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.6,sinein,0.25"
+				}
+			]
+		},
+		{
+			"time": 25500,
+			"events": [
+				{
+					"value1": "1",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 49500
+		},
+		{
+			"events": [
+				{
+					"type": "Set Bop Frequency",
+					"value1": "1",
+					"value2": ""
+				}
+			],
+			"time": 61500
+		},
+		{
+			"time": 72000,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.8,sineinout,2.4"
+				}
+			]
+		},
+		{
+			"time": 74633.7209302326,
+			"events": [
+				{
+					"value1": "tween",
+					"type": "Set Camera Zoom",
+					"value2": "0.6,sinein,0.25"
+				}
+			]
+		},
+		{
+			"time": 97333.630232558,
+			"events": [
+				{
+					"value1": "0",
+					"type": "Set Bop Frequency",
+					"value2": ""
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Ola Bob",
+  "location": "???",
+  "songs": [
+    {
+      "name": "ola-bob",
+      "icon": "bob",
+  "loading": "olabob",		  
+      "color": "#2BB7C7"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true
+  }
+}

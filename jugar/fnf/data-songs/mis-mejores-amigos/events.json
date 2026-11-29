@@ -1,0 +1,74 @@
+{
+	"events": [
+		{
+			"time": 0,
+			"events": [
+				{
+					"value1": "",
+					"type": "",
+					"value2": ""
+				}
+			]
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1,linear,0.2"
+				}
+			],
+			"time": 42592.8802903516
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1.1,linear,0.2"
+				}
+			],
+			"time": 42740.2129303516
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1.2,linear,0.3"
+				}
+			],
+			"time": 42889.9517503515
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1.3,linear,0.2"
+				}
+			],
+			"time": 43039.7011403515
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "tween",
+					"value2": "1.4,linear,0.2"
+				}
+			],
+			"time": 43187.8867103515
+		},
+		{
+			"events": [
+				{
+					"type": "Set Camera Zoom",
+					"value1": "",
+					"value2": ""
+				}
+			],
+			"time": 43492.4282081153
+		}
+	]
+}

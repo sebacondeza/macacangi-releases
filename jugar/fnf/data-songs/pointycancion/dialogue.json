@@ -1,0 +1,78 @@
+{
+  "dialogues": [
+    {
+      "character": "pointy",
+      "text": "diana.d2",
+      "boxAlpha": 0,		  
+      "background": "diana/ekisde",
+      "sounds": [
+        {
+          "audio": "santiago/diana/a"
+        }
+      ]
+    },  
+    {
+      "character": "bf",
+      "text": "diana.d1",
+      "background": "diana/1",
+      "sounds": [
+        {
+          "audio": "santiago/diana/1"
+        }
+      ]
+    },
+    {
+      "character": "pointy",
+      "text": "diana.d2",
+      "background": "diana/2",
+      "sounds": [
+        {
+          "audio": "santiago/diana/2"
+        }
+      ]
+    },
+    {
+      "character": "bf",
+      "text": "diana.d3",
+      "background": "diana/1",	  
+      "sounds": [
+        {
+          "audio": "santiago/diana/3"
+        }
+      ]
+    },
+    {
+      "character": "pointy",
+      "background": "diana/3",	  
+      "sounds": [
+        {
+          "audio": "santiago/diana/4"
+        }
+      ],
+      "text": "diana.d4"
+    },
+    {
+      "character": "bf",
+      "background": "diana/1",	  
+      "sounds": [
+        {
+          "audio": "santiago/diana/5"
+        }
+      ],
+      "text": "diana.d5"
+    },
+    {
+      "character": "pointy",
+      "background": "diana/4",	  
+      "sounds": [
+        {
+          "audio": "santiago/diana/6"
+        }
+      ],
+      "text": "diana.d6",
+      "skipTransition": true,
+      "endInstantly": true,
+      "speed": 0.04
+    }
+  ]
+}

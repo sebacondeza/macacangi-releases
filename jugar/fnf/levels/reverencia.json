@@ -1,0 +1,16 @@
+{
+  "name": "Reverencia",
+  "location": "Windows Live Messenger",
+  "songs": [
+    {
+      "name": "zumbao",
+      "loading": "zumbao",
+      "icon": "reverencia",
+      "color": "#71C8EC"
+    }
+  ],
+  "freeplayOnly": true,
+  "unlockData": {
+    "locked": true
+  }
+}
