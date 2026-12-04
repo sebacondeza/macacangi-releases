@@ -1,0 +1,4 @@
+Canción del minijuego "El Chacal de la Trompeta": mienteme-una-vez.mid (Miénteme una vez, Los Vásquez).
+Ese MIDI no trae la voz, así que la melodía a seguir es la trompeta de arriba (canal 6) y el acordeón (canal 4),
+desde el riff de trompetas del segundo 94; el resto suena de acompañamiento (36 segundos). Se configura en
+CHACAL_MIDI (src/minigames/mini/ChacalShow.jsx). Si el archivo no está, se usan melodías de dominio público.
