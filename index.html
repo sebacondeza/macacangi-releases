@@ -44,7 +44,7 @@
     <link rel="icon" href="icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Cinzel+Decorative:wght@900&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet" />
     <style>
       /* tema "consola" (igual que el juego): vidrio oscuro azulado, texto claro, líneas blancas finas */
       :root {
@@ -200,7 +200,7 @@
       .epic-sub { display: flex; align-items: center; gap: calc(var(--fs) * 0.14); margin-top: calc(var(--fs) * 0.1); }
       .epic-sub i { display: block; width: calc(var(--fs) * 0.9); height: calc(var(--fs) * 0.06); border-radius: 2px; background: linear-gradient(90deg, transparent, #d50000 30%, #ff5252 70%, #ffd54f); box-shadow: 0 0 10px #ff1744aa; }
       .epic-sub i:last-child { transform: scaleX(-1); }
-      .epic-logo .epic-sub span {
+      .epic-logo .epic-sub span, .mode .epic-sub span {
         font-family: Anton, Impact, sans-serif; font-size: calc(var(--fs) * 0.32); letter-spacing: 0.32em; margin-right: -0.32em; white-space: nowrap;
         color: transparent; -webkit-background-clip: text; background-clip: text;
         background-image: linear-gradient(180deg, #ffffff 0%, #ffc4c4 40%, #e10600 52%, #ff5a4a 100%);
@@ -209,6 +209,27 @@
       .epic-logo.sm .epic-sub { margin-top: 2px; }
       .epic-logo.sm .epic-sub i { display: none; }
       .epic-logo.sm .epic-main { transform: none; }
+      /* Logos de los modos (iguales que en el juego) */
+      .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 0 18px; }
+      @media (max-width: 640px) { .modes { grid-template-columns: 1fr; } }
+      .mode { --fs: 58px; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 12px; border-radius: 16px; background: #0003; border: 2px solid #fff2; text-align: center; }
+      .mode p { margin: 0; font-size: 14px; opacity: 0.85; }
+      .mode .epic-sub { margin-top: 0; }
+      .mode .epic-sub i { width: 36px; }
+      .legend-logo { --ls: calc(var(--fs) * 0.42); display: flex; align-items: center; justify-content: center; gap: calc(var(--ls) * 0.35); }
+      .legend-logo span {
+        font-family: 'Cinzel Decorative', Georgia, serif; font-weight: 900; font-size: var(--ls); letter-spacing: 0.08em; line-height: 1.1; white-space: nowrap;
+        color: transparent; -webkit-background-clip: text; background-clip: text;
+        background-image: linear-gradient(180deg, #fffbe6 0%, #ffe082 30%, #ffb300 52%, #a86400 60%, #ffd54f 82%, #fff3c4 100%), linear-gradient(105deg, transparent 40%, #fff 50%, transparent 60%);
+        background-size: 100% 100%, 300% 100%; background-blend-mode: screen;
+        -webkit-text-stroke: calc(var(--ls) * 0.025) #5a3300;
+        animation: legend-glow 2.6s ease-in-out infinite, legend-shine 4s 0.5s ease-in-out infinite;
+      }
+      .legend-logo i { font-style: normal; color: #fff3b0; font-size: calc(var(--ls) * 0.55); text-shadow: 0 0 6px #ffd54f, 0 0 14px #ff9800; animation: legend-twinkle 1.6s ease-in-out infinite; }
+      .legend-logo i:last-child { animation-delay: 0.8s; }
+      @keyframes legend-glow { 0%, 100% { filter: drop-shadow(0 2px 0 #3a1d00) drop-shadow(0 0 6px #ffb30088); } 50% { filter: drop-shadow(0 2px 0 #3a1d00) drop-shadow(0 0 16px #ffd54f) drop-shadow(0 0 30px #ff8f00aa); } }
+      @keyframes legend-shine { 0% { background-position: 0 0, 130% 0; } 40%, 100% { background-position: 0 0, -40% 0; } }
+      @keyframes legend-twinkle { 0%, 100% { opacity: 0.5; transform: scale(0.8) rotate(0deg); } 50% { opacity: 1; transform: scale(1.15) rotate(45deg); } }
     </style>
   </head>
   <body>
@@ -219,7 +240,7 @@
           <a class="brand" href="./">
             <img src="icon.png" alt="" />
             <div>
-              <h1 class="epic-h1"><div class="epic-logo" role="img" aria-label="Chilean Party"><div class="epic-main" aria-hidden="true"><span class="epic-back">CHILEAN PARTY</span><span class="epic-front">CHILEAN PARTY</span><span class="epic-shine">CHILEAN PARTY</span></div><div class="epic-sub" aria-hidden="true"><i></i><span>COPETEVERSE</span><i></i></div></div></h1>
+              <h1 class="epic-h1"><div class="epic-logo" role="img" aria-label="Chilean Party"><div class="epic-main" aria-hidden="true"><span class="epic-back">CHILEAN PARTY</span><span class="epic-front">CHILEAN PARTY</span><span class="epic-shine">CHILEAN PARTY</span></div></div></h1>
               <p>El juego de tablero gratis para armar la previa con tus amigos: dados, minijuegos y puras risas.</p>
             </div>
           </a>
@@ -270,6 +291,10 @@
 
         <section>
           <h2>¿Qué trae?</h2>
+          <div class="modes">
+            <div class="mode"><div class="epic-sub" role="img" aria-label="Copeteverse"><i></i><span>COPETEVERSE</span><i></i></div><p>🍻 Juego de tragos: tablero hasta el final, casillas de castigo y minijuegos entre rondas.</p></div>
+            <div class="mode"><div class="legend-logo" role="img" aria-label="Leyendas"><i>✦</i><span>LEYENDAS</span><i>✦</i></div><p>👑 Modo tablero: chauchas, zonas, cofre y batalla final contra el jefe.</p></div>
+          </div>
           <div class="features">
             <div class="feature"><div class="ico">🎲</div><h3>Tablero 3D a la chilena</h3><p>Entre 50 y 100 casillas y dado a elección (con cero, D8, D10, D12 o D20): Yo nunca, Karaoke, Cultura chupística, Ejercicio, VS, Bombal, Desastre natural y más. El orden se decide con un dado. Personalízalas con tus propias imágenes.</p></div>
             <div class="feature"><div class="ico">👑</div><h3>Modo Leyendas</h3><p>Tablero de La Fonda con chauchas, zonas, cofre y gaviotas de oro. Elige al jefe (Claudio Baile, King Egg o Don Francisco), úsale objetos a tus amigos (Chicha del Diablo, Mano de lanza, Guitarra de payador…) y gánale la batalla final.</p></div>
