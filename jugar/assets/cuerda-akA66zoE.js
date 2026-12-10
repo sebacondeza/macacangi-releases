@@ -1,0 +1,1 @@
+const e=""+new URL("cocina-DoBvJ7YH.glb",import.meta.url).href,o=""+new URL("completo-Jug26C8K.glb",import.meta.url).href,a=""+new URL("cuerda-VflaAMY2.glb",import.meta.url).href;export{o as a,a as b,e as c};

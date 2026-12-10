@@ -9,7 +9,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Chilean Party: party game gratis chileno para carretear</title>
-    <meta name="description" content="Juega Chilean Party: un party game gratis con tablero 3D chileno, 38 minijuegos, modo Leyendas configurable y partidas online P2P. Descarga para Windows y Linux." />
+    <meta name="description" content="Juega Chilean Party: un party game gratis con tablero 3D chileno, 40 minijuegos, modo Leyendas configurable y partidas online P2P. Descarga para Windows y Linux." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://sebacondeza.github.io/macacangi-releases/" />
     <meta name="google-site-verification" content="C3hAZkJav9RDWLQu-9aS6Bcg-3XktcgtZqG92izZudA" />
@@ -18,18 +18,18 @@
     <meta property="og:site_name" content="Chilean Party" />
     <meta property="og:url" content="https://sebacondeza.github.io/macacangi-releases/" />
     <meta property="og:title" content="Chilean Party: party game gratis chileno para carretear" />
-    <meta property="og:description" content="Party game gratis con tablero 3D chileno, 38 minijuegos, modo Leyendas configurable y partidas online P2P. Descarga para Windows y Linux." />
+    <meta property="og:description" content="Party game gratis con tablero 3D chileno, 40 minijuegos, modo Leyendas configurable y partidas online P2P. Descarga para Windows y Linux." />
     <meta property="og:image" content="https://sebacondeza.github.io/macacangi-releases/img/tablero.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Chilean Party: party game gratis chileno para carretear" />
-    <meta name="twitter:description" content="Party game gratis con tablero 3D chileno, 38 minijuegos, modo Leyendas configurable y partidas online P2P. Descarga para Windows y Linux." />
+    <meta name="twitter:description" content="Party game gratis con tablero 3D chileno, 40 minijuegos, modo Leyendas configurable y partidas online P2P. Descarga para Windows y Linux." />
     <meta name="twitter:image" content="https://sebacondeza.github.io/macacangi-releases/img/tablero.jpg" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Chilean Party",
-        "description": "Party game gratis para jugar con amigos: tablero 3D chileno, 38 minijuegos, modo Leyendas configurable y partidas online P2P.",
+        "description": "Party game gratis para jugar con amigos: tablero 3D chileno, 40 minijuegos, modo Leyendas configurable y partidas online P2P.",
         "url": "https://sebacondeza.github.io/macacangi-releases/",
         "applicationCategory": "GameApplication",
         "operatingSystem": ["Windows 10", "Windows 11", "Linux", "Web browser"],
@@ -210,8 +210,10 @@
       .epic-logo.sm .epic-sub i { display: none; }
       .epic-logo.sm .epic-main { transform: none; }
       /* Logos de los modos (iguales que en el juego) */
-      .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 0 18px; }
-      @media (max-width: 640px) { .modes { grid-template-columns: 1fr; } }
+      .modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 18px; }
+      @media (max-width: 760px) { .modes { grid-template-columns: 1fr; } }
+      .mode .epic-sub.minis i { background: linear-gradient(90deg, transparent, #7c4dff 30%, #00e5ff 70%, #b2ff59); box-shadow: 0 0 10px #00e5ffaa; }
+      .mode .epic-sub.minis span { background-image: linear-gradient(180deg, #ffffff 0%, #c9f7ff 40%, #00b8d4 52%, #7c4dff 100%); filter: drop-shadow(0 2px 0 #1a0a4a) drop-shadow(0 0 8px #00e5ff88); }
       .mode { --fs: 58px; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 12px; border-radius: 16px; background: #0003; border: 2px solid #fff2; text-align: center; }
       .mode p { margin: 0; font-size: 14px; opacity: 0.85; }
       .mode .epic-sub { margin-top: 0; }
@@ -254,11 +256,11 @@
           <img class="shot" src="img/tablero.jpg" alt="El tablero 3D de Chilean Party con las fichas, las casillas y el mapa de Chile" />
           <div class="pitch">
             <h2 class="bangers">El tablero 3D del carrete, con cartas bien chilenas</h2>
-            <p>Un <b>party game gratis de temática chilena</b> para jugar con amigos: lanza el dado, cae en <b>Yo nunca</b>, <b>Karaoke</b> o <b>Cultura chupística</b>, y compitan en 38 minijuegos. Jueguen online por P2P, en un solo PC o desde el celular.</p>
+            <p>Un <b>party game gratis de temática chilena</b> para jugar con amigos: lanza el dado, cae en <b>Yo nunca</b>, <b>Karaoke</b> o <b>Cultura chupística</b>, y compitan en 40 minijuegos. Jueguen online por P2P, en un solo PC o desde el celular.</p>
             <div class="tags">
-              <span class="tag">🎮 38 minijuegos</span>
+              <span class="tag">🎮 40 minijuegos</span>
               <span class="tag">👥 2 a 8 jugadores</span>
-              <span class="tag">🎭 36 personajes</span>
+              <span class="tag">🎭 37 personajes</span>
               <span class="tag">🌐 Online sin servidor</span>
               <span class="tag">📱 También en el celular</span>
               <span class="tag">🕹️ Control de Xbox</span>
@@ -294,14 +296,15 @@
           <div class="modes">
             <div class="mode"><div class="epic-sub" role="img" aria-label="Copeteverse"><i></i><span>COPETEVERSE</span><i></i></div><p>🍻 Juego de tragos: tablero hasta el final, casillas de castigo y minijuegos entre rondas.</p></div>
             <div class="mode"><div class="legend-logo" role="img" aria-label="Leyendas"><i>✦</i><span>LEYENDAS</span><i>✦</i></div><p>👑 Modo tablero: chauchas, zonas, cofre y batalla final contra el jefe. Configura qué objetos estarán disponibles, también en salas P2P.</p></div>
+            <div class="mode"><div class="epic-sub minis" role="img" aria-label="Minijuegos"><i></i><span>MINIJUEGOS</span><i></i></div><p>🎡 Sin tablero: la ruleta elige el minijuego y cada victoria te sube en tu pedestal. Partidas de 5, 10 o 15 minijuegos.</p></div>
           </div>
           <div class="features">
             <div class="feature"><div class="ico">🎲</div><h3>Tablero 3D a la chilena</h3><p>Entre 50 y 100 casillas y dado a elección (con cero, D8, D10, D12 o D20): Yo nunca, Karaoke, Cultura chupística, Ejercicio, VS, Bombal, Desastre natural y más. El orden se decide con un dado. Personalízalas con tus propias imágenes.</p></div>
-            <div class="feature"><div class="ico">👑</div><h3>Modo Leyendas configurable</h3><p>Tablero de La Fonda con chauchas, zonas, cofre y gaviotas de oro. Elige al jefe (Claudio Baile, King Egg o Don Francisco) y habilita solo los objetos que quieras en la tienda, los regalos y los premios. En online P2P lo configura el anfitrión para todos.</p></div>
-            <div class="feature"><div class="ico">🎮</div><h3>38 minijuegos</h3><p>Batalla de gallos en el escenario, batalla de aura, baile con Los Prisioneros y La Ley, Pictionary en la sala de clases, karts por Santiago y Concepción, haciendo la cimarra, tejo en la fonda, balaceras, La Pulenta, Black Jack con naipes chilenos… y se suman más.</p></div>
+            <div class="feature"><div class="ico">👑</div><h3>Modo Leyendas configurable</h3><p>Tablero de La Fonda con chauchas, zonas, cofre y gaviotas de oro, que parte con su propia cinemática de presentación. Elige el rango del dado, el jefe (Claudio Baile, King Egg o Don Francisco) y habilita solo los objetos que quieras en la tienda, los regalos y los premios. En online P2P lo configura el anfitrión para todos.</p></div>
+            <div class="feature"><div class="ico">🎮</div><h3>40 minijuegos</h3><p>Batalla de gallos en el escenario, batalla de aura, baile con Los Prisioneros y La Ley, Pictionary en la sala de clases, karts por Santiago y Concepción, haciendo la cimarra, tejo en la fonda, balaceras, La Pulenta, Black Jack con naipes chilenos… y se suman más.</p></div>
             <div class="feature"><div class="ico">🌐</div><h3>Online P2P sin servidor</h3><p>Crea una sala y tus amigos entran con un código de 4 letras, cada uno desde su casa. Conexión directa entre jugadores, sin abrir puertos. Contraseña opcional.</p></div>
             <div class="feature"><div class="ico">🖥️</div><h3>O en un solo PC</h3><p>Pónganlo en la tele y se pasan el turno. Funciona sin internet.</p></div>
-            <div class="feature"><div class="ico">🤖</div><h3>Juega contra la CPU</h3><p>¿Faltan amigos? Agrega CPUs en Fácil, Medio, Difícil o Imposible, en Copeteverse y Leyendas, en un PC u online. Tiran el dado, usan objetos y juegan de verdad 20 minijuegos.</p></div>
+            <div class="feature"><div class="ico">🤖</div><h3>Juega contra la CPU</h3><p>¿Faltan amigos? Agrega CPUs en Fácil, Medio, Difícil o Imposible, en Copeteverse, Leyendas y Minijuegos, en un PC u online, y también en Probar minijuegos. Tiran el dado, usan objetos y juegan de verdad 20 minijuegos.</p></div>
             <div class="feature"><div class="ico">🕹️</div><h3>Con control de Xbox</h3><p>Minijuegos a pantalla completa con sala de espera, reglas y controles a la vista. Enchufa tus controles: en un PC, cada control maneja a su jugador.</p></div>
             <div class="feature"><div class="ico">📱</div><h3>Desde el celular</h3><p>Entra a una sala desde el navegador del teléfono: joysticks y botones táctiles en cada minijuego, pensados para jugar con la mano derecha.</p></div>
             <div class="feature"><div class="ico">🎵</div><h3>Música por partida y minijuego</h3><p>Elige la música del tablero y escucha temas propios durante los minijuegos. Ajusta por separado el volumen de la música, los efectos y las casillas.</p></div>
@@ -316,9 +319,12 @@
           <h2>Los minijuegos</h2>
           <div class="gallery games">
             <figure><a href="img/kingegg.jpg" target="_blank"><img src="img/kingegg.jpg" alt="Batalla contra King Egg" loading="lazy" width="1280" height="720" /></a><figcaption><b>🥚 Batalla contra King Egg</b>Jefe final estilo souls: rómpele la cáscara entre todos esquivando sus rodadas, saltos y la corona.</figcaption></figure>
-            <figure><a href="img/millonario.jpg" target="_blank"><img src="img/millonario.jpg" alt="¿Quién quiere ser millonario?" loading="lazy" width="1280" height="720" /></a><figcaption><b>💰 ¿Quién quiere ser millonario?</b>Don Francisco te hace 12 preguntas con 50:50, llamada a un amigo y el público.</figcaption></figure>
+            <figure><a href="img/huevo.jpg" target="_blank"><img src="img/huevo.jpg" alt="Rompe el huevo" loading="lazy" width="1280" height="720" /></a><figcaption><b>🥚 Rompe el huevo</b>Duelo contra King Egg en su casilla: 60 segundos para romperle toda la cáscara esquivando sus rodadas y saltos.</figcaption></figure>
+            <figure><a href="img/claudio.jpg" target="_blank"><img src="img/claudio.jpg" alt="Batalla contra Claudio Baile" loading="lazy" width="1280" height="720" /></a><figcaption><b>👑 Batalla contra Claudio Baile</b>Jefe final en la disco: todos bailan contra él con flechas y la barra muestra quién va ganando.</figcaption></figure>
+            <figure><a href="img/millonario.jpg" target="_blank"><img src="img/millonario.jpg" alt="¿Quién quiere ser millonario?" loading="lazy" width="1280" height="720" /></a><figcaption><b>💰 ¿Quién quiere ser millonario?</b>Un set renovado donde Don Francisco, ahora en HD, te hace 12 preguntas con 50:50, llamada a un amigo y el público.</figcaption></figure>
+            <figure><a href="img/pichulomon.jpg" target="_blank"><img src="img/pichulomon.jpg" alt="Pichulomon" loading="lazy" width="1280" height="720" /></a><figcaption><b>🥊 Pichulomon</b>Torneo de criaturas por turnos: el Profesor Salmón te da tus 2 criaturas chilenas y, con Quelte Quelte de réferi, luchas, usas la mochila o cambias desde un menú al estilo de los juegos antiguos.</figcaption></figure>
             <figure><a href="img/chacal.jpg" target="_blank"><img src="img/chacal.jpg" alt="El Chacal de la Trompeta" loading="lazy" width="1280" height="720" /></a><figcaption><b>🎺 El Chacal de la Trompeta</b>Concurso de canto: sigue la melodía o el Chacal toca la trompeta y ¡FUERAAA!</figcaption></figure>
-            <figure><a href="img/canto.jpg" target="_blank"><img src="img/canto.jpg" alt="Batalla de gallos" loading="lazy" width="1280" height="720" /></a><figcaption><b>🎤 Batalla de gallos</b>Duelo de canto por turnos en el escenario, con Sonia arriba de los parlantes. La barra se va hacia el que canta mejor.</figcaption></figure>
+            <figure><a href="img/canto.jpg" target="_blank"><img src="img/canto.jpg" alt="Batalla de gallos" loading="lazy" width="1280" height="720" /></a><figcaption><b>🎤 Batalla de gallos</b>Duelo de canto por turnos en el escenario, con las chicas Yeye bailando arriba de los parlantes. La barra se va hacia el que canta mejor.</figcaption></figure>
             <figure><a href="img/aura.jpg" target="_blank"><img src="img/aura.jpg" alt="Batalla de aura" loading="lazy" width="1280" height="720" /></a><figcaption><b>⚡ Batalla de aura</b>Carga un aura de fuego estilo anime y choca rayos en el desierto de Atacama.</figcaption></figure>
             <figure><a href="img/baile.jpg" target="_blank"><img src="img/baile.jpg" alt="Baile en la disco" loading="lazy" width="1280" height="720" /></a><figcaption><b>💃 Baile en la disco</b>Flechas al ritmo de la canción (corta o completa) con DJ, láseres y público que celebra o abuchea según cómo bailes.</figcaption></figure>
             <figure><a href="img/cimarra.jpg" target="_blank"><img src="img/cimarra.jpg" alt="Haciendo la cimarra" loading="lazy" width="1280" height="720" /></a><figcaption><b>🎒 Haciendo la cimarra</b>1 contra todos: escápate del colegio por una de las 3 salidas sin que te pille el inspector.</figcaption></figure>
@@ -349,13 +355,17 @@
             <figure><a href="img/palomas.jpg" target="_blank"><img src="img/palomas.jpg" alt="Alimentar palomas" loading="lazy" width="1280" height="720" /></a><figcaption><b>🕊️ Alimentar palomas</b>3 palomas por jugador, y una puede volverse dorada (3 puntos).</figcaption></figure>
             <figure><a href="img/platanos.jpg" target="_blank"><img src="img/platanos.jpg" alt="Chauchas en el lote" loading="lazy" width="1280" height="720" /></a><figcaption><b>🪙 Chauchas en el lote</b>En el lote baldío: salta por llantas y tubos de cemento, junta chauchas y aturde a los demás para que boten las suyas.</figcaption></figure>
             <figure><a href="img/golf.jpg" target="_blank"><img src="img/golf.jpg" alt="Mini golf chileno" loading="lazy" width="1280" height="720" /></a><figcaption><b>⛳ Mini golf chileno</b>De La Moneda a Rapa Nui, esquivando moais.</figcaption></figure>
+            <figure><a href="img/cronometro.jpg" target="_blank"><img src="img/cronometro.jpg" alt="Cronómetro ciego" loading="lazy" width="1280" height="720" /></a><figcaption><b>⏱️ Cronómetro ciego</b>Detén el reloj justo en 10 segundos… pero a los 1.5 s se esconde y quedas a pura fe.</figcaption></figure>
+            <figure><a href="img/dactilografo.jpg" target="_blank"><img src="img/dactilografo.jpg" alt="Dactilógrafo" loading="lazy" width="1280" height="720" /></a><figcaption><b>⌨️ Dactilógrafo</b>Escribe el texto lo más rápido que puedas en la oficina, sin faltas que la profe está mirando.</figcaption></figure>
+            <figure><a href="img/dibujo.jpg" target="_blank"><img src="img/dibujo.jpg" alt="Copia el dibujo" loading="lazy" width="1280" height="720" /></a><figcaption><b>✏️ Copia el dibujo</b>En la galería: copia el dibujo chileno lo más parecido posible en 25 segundos.</figcaption></figure>
+            <figure><a href="img/saltar.jpg" target="_blank"><img src="img/saltar.jpg" alt="Saltar la cuerda" loading="lazy" width="1280" height="720" /></a><figcaption><b>🪢 Saltar la cuerda</b>Salta justo cuando pase la cuerda, como en el recreo. Cada vez va más rápido.</figcaption></figure>
           </div>
         </section>
 
         <section>
-          <h2>36 personajes animados y sorpresas en cada turno</h2>
+          <h2>37 personajes animados y sorpresas en cada turno</h2>
           <div class="gallery">
-            <figure class="wide"><a href="img/personajes.jpg" target="_blank"><img src="img/personajes.jpg" alt="Los personajes del juego en grupo: Chocman, Moai, Mote con huesillo, Empanada, Completo, Huaso, Terremoto, Ají, gatos, Don Graf, Nalcaman, Vampiro de Talca, Doctor Parecido, Chilectrín, Popín, Jurelsín, Cóndor, Copihue, Humita, O'Higgins, Arturo Prat y más" loading="lazy" width="1520" height="320" /></a><figcaption><b>🎭 Elige tu personaje</b>36 personajes 3D que caminan, bailan, celebran, lloran y se caen: Sonia, Niku y Nea en el nuevo estilo HD, Chocman, el Moai, el mote con huesillo, la empanada, el completo, el huaso, el terremoto, el ají, los gatos, Don Graf, Nalcaman, el Vampiro de Talca, el Doctor Parecido, el minero, Chilectrín, la gotita de gas, Renacín, Teletín, los bichitos del banco, Popín, Jurelsín, Prontín, el cóndor, El Epidemia, el indio pícaro, el copihue, la humita, O'Higgins, Arturo Prat, Piñera y Lindorfo. Sonia, Nea, Piñera, el copihue, los gatos y el Doctor Parecido ya vienen remodelados en HD. Al elegirlo lo ves en grande, se tiñe con tu color y los que nadie elige aparecen de público en los minijuegos.</figcaption></figure>
+            <figure class="wide"><a href="img/personajes.jpg" target="_blank"><img src="img/personajes.jpg" alt="Los personajes del juego en grupo: Chocman, Moai, Mote con huesillo, Empanada, Completo, Huaso, Terremoto, Ají, gatos, Don Graf, Nalcaman, Vampiro de Talca, Doctor Parecido, Chilectrín, Popín, Jurelsín, Cóndor, Copihue, Humita, O'Higgins, Arturo Prat y más" loading="lazy" width="1516" height="382" /></a><figcaption><b>🎭 Elige tu personaje</b>37 personajes 3D que caminan, bailan, celebran, lloran y se caen: Sonia, Niku, Nea y la nueva Violeta en el estilo HD, Chocman, el Moai, el mote con huesillo, la empanada, el completo, el huaso, el terremoto, el ají, los gatos, Don Graf, Nalcaman, el Vampiro de Talca, el Doctor Parecido, el minero, Chilectrín, la gotita de gas, Renacín, Teletín, los bichitos del banco, Popín, Jurelsín, Prontín, el cóndor, El Epidemia, el indio pícaro, el copihue, la humita, O'Higgins, Arturo Prat, Piñera y Lindorfo. Sonia, Nea, Piñera, el copihue, los gatos y el Doctor Parecido ya vienen remodelados en HD. Se eligen desde una grilla con la cara de cada uno: al tocarlo aparece de cuerpo entero con su frase, se tiñe con tu color y los que nadie elige aparecen de público en los minijuegos.</figcaption></figure>
             <figure><a href="img/evento.jpg" target="_blank"><img src="img/evento.jpg" alt="El Pudú del Destino entrega un cohete" loading="lazy" /></a><figcaption><b>🦌 Eventos al inicio del turno</b>El Pudú del Destino te regala un cohete, te cae un meteoro, te funan, pasa el viejo del saco…</figcaption></figure>
             <figure><a href="img/desastre.jpg" target="_blank"><img src="img/desastre.jpg" alt="Un tornado cruza el tablero y levanta a los jugadores" loading="lazy" /></a><figcaption><b>🌪️ Desastres naturales</b>Un tornado cruza el tablero y cambia a todos de lugar. También hay terremoto grado 8, diluvio y manifestación.</figcaption></figure>
           </div>
