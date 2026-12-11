@@ -1,0 +1,893 @@
+{
+ "amb_lluvia": {
+  "grupo": "amb_lluvia",
+  "loop": true,
+  "canales": 2,
+  "dur": 12.0,
+  "pico_db": -6.0,
+  "rms_db": -27.4,
+  "bytes": 169467
+ },
+ "amb_techo": {
+  "grupo": "amb_techo",
+  "loop": true,
+  "canales": 2,
+  "dur": 12.0,
+  "pico_db": -7.0,
+  "rms_db": -24.5,
+  "bytes": 203661
+ },
+ "amb_viento": {
+  "grupo": "amb_viento",
+  "loop": true,
+  "canales": 2,
+  "dur": 16.0,
+  "pico_db": -6.0,
+  "rms_db": -24.7,
+  "bytes": 204475
+ },
+ "amb_sotano": {
+  "grupo": "amb_sotano",
+  "loop": true,
+  "canales": 2,
+  "dur": 14.0,
+  "pico_db": -8.0,
+  "rms_db": -22.2,
+  "bytes": 172025
+ },
+ "fiura_respiro": {
+  "grupo": "fiura_respiro",
+  "loop": true,
+  "canales": 1,
+  "dur": 7.4,
+  "pico_db": -3.0,
+  "rms_db": -25.5,
+  "bytes": 73062
+ },
+ "fiura_susurro": {
+  "grupo": "fiura_susurro",
+  "loop": true,
+  "canales": 1,
+  "dur": 9.0,
+  "pico_db": -4.0,
+  "rms_db": -22.7,
+  "bytes": 75831
+ },
+ "paso_madera_1": {
+  "grupo": "paso_madera",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.062,
+  "pico_db": -4.0,
+  "rms_db": -32.9,
+  "bytes": 9344
+ },
+ "paso_madera_2": {
+  "grupo": "paso_madera",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.062,
+  "pico_db": -4.0,
+  "rms_db": -33.5,
+  "bytes": 9910
+ },
+ "paso_madera_3": {
+  "grupo": "paso_madera",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.062,
+  "pico_db": -4.0,
+  "rms_db": -32.7,
+  "bytes": 9454
+ },
+ "paso_madera_4": {
+  "grupo": "paso_madera",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.062,
+  "pico_db": -4.0,
+  "rms_db": -31.5,
+  "bytes": 10197
+ },
+ "paso_madera_5": {
+  "grupo": "paso_madera",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.679,
+  "pico_db": -4.0,
+  "rms_db": -32.6,
+  "bytes": 8680
+ },
+ "paso_pasto_1": {
+  "grupo": "paso_pasto",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.45,
+  "pico_db": -5.0,
+  "rms_db": -27.9,
+  "bytes": 7115
+ },
+ "paso_pasto_2": {
+  "grupo": "paso_pasto",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.45,
+  "pico_db": -5.0,
+  "rms_db": -26.2,
+  "bytes": 6928
+ },
+ "paso_pasto_3": {
+  "grupo": "paso_pasto",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.45,
+  "pico_db": -5.0,
+  "rms_db": -25.8,
+  "bytes": 7253
+ },
+ "paso_pasto_4": {
+  "grupo": "paso_pasto",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.45,
+  "pico_db": -5.0,
+  "rms_db": -26.6,
+  "bytes": 7056
+ },
+ "paso_pasto_5": {
+  "grupo": "paso_pasto",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.45,
+  "pico_db": -5.0,
+  "rms_db": -26.0,
+  "bytes": 7040
+ },
+ "paso_piedra_1": {
+  "grupo": "paso_piedra",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.1,
+  "pico_db": -4.0,
+  "rms_db": -33.9,
+  "bytes": 13584
+ },
+ "paso_piedra_2": {
+  "grupo": "paso_piedra",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.1,
+  "pico_db": -4.0,
+  "rms_db": -34.0,
+  "bytes": 13151
+ },
+ "paso_piedra_3": {
+  "grupo": "paso_piedra",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.1,
+  "pico_db": -4.0,
+  "rms_db": -34.3,
+  "bytes": 12787
+ },
+ "paso_piedra_4": {
+  "grupo": "paso_piedra",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.1,
+  "pico_db": -4.0,
+  "rms_db": -33.7,
+  "bytes": 12920
+ },
+ "paso_piedra_5": {
+  "grupo": "paso_piedra",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.1,
+  "pico_db": -4.0,
+  "rms_db": -33.1,
+  "bytes": 13451
+ },
+ "paso_barro_1": {
+  "grupo": "paso_barro",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.55,
+  "pico_db": -4.0,
+  "rms_db": -22.5,
+  "bytes": 7340
+ },
+ "paso_barro_2": {
+  "grupo": "paso_barro",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.55,
+  "pico_db": -4.0,
+  "rms_db": -21.5,
+  "bytes": 7433
+ },
+ "paso_barro_3": {
+  "grupo": "paso_barro",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.55,
+  "pico_db": -4.0,
+  "rms_db": -23.1,
+  "bytes": 7255
+ },
+ "paso_barro_4": {
+  "grupo": "paso_barro",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.55,
+  "pico_db": -4.0,
+  "rms_db": -22.3,
+  "bytes": 7725
+ },
+ "paso_barro_5": {
+  "grupo": "paso_barro",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.55,
+  "pico_db": -4.0,
+  "rms_db": -23.0,
+  "bytes": 7838
+ },
+ "paso_trauco_1": {
+  "grupo": "paso_trauco",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.3,
+  "pico_db": -3.0,
+  "rms_db": -26.2,
+  "bytes": 14592
+ },
+ "paso_trauco_2": {
+  "grupo": "paso_trauco",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.3,
+  "pico_db": -3.0,
+  "rms_db": -26.2,
+  "bytes": 14162
+ },
+ "paso_trauco_3": {
+  "grupo": "paso_trauco",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.3,
+  "pico_db": -3.0,
+  "rms_db": -25.5,
+  "bytes": 14343
+ },
+ "paso_trauco_4": {
+  "grupo": "paso_trauco",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.3,
+  "pico_db": -3.0,
+  "rms_db": -25.7,
+  "bytes": 14463
+ },
+ "puerta_abrir_1": {
+  "grupo": "puerta_abrir",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.962,
+  "pico_db": -3.0,
+  "rms_db": -25.6,
+  "bytes": 22328
+ },
+ "puerta_abrir_2": {
+  "grupo": "puerta_abrir",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.962,
+  "pico_db": -3.0,
+  "rms_db": -26.6,
+  "bytes": 21977
+ },
+ "puerta_cerrar_1": {
+  "grupo": "puerta_cerrar",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.931,
+  "pico_db": -2.0,
+  "rms_db": -29.2,
+  "bytes": 13052
+ },
+ "puerta_cerrar_2": {
+  "grupo": "puerta_cerrar",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.562,
+  "pico_db": -2.0,
+  "rms_db": -30.8,
+  "bytes": 14428
+ },
+ "portazo_1": {
+  "grupo": "portazo",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.362,
+  "pico_db": -1.5,
+  "rms_db": -26.6,
+  "bytes": 10058
+ },
+ "portazo_2": {
+  "grupo": "portazo",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.362,
+  "pico_db": -1.5,
+  "rms_db": -30.5,
+  "bytes": 9995
+ },
+ "portazo_3": {
+  "grupo": "portazo",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.362,
+  "pico_db": -1.5,
+  "rms_db": -24.8,
+  "bytes": 10131
+ },
+ "toc_1": {
+  "grupo": "toc",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.705,
+  "pico_db": -3.0,
+  "rms_db": -28.7,
+  "bytes": 8437
+ },
+ "toc_2": {
+  "grupo": "toc",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.705,
+  "pico_db": -3.0,
+  "rms_db": -31.0,
+  "bytes": 8577
+ },
+ "toc_3": {
+  "grupo": "toc",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.705,
+  "pico_db": -3.0,
+  "rms_db": -29.2,
+  "bytes": 8394
+ },
+ "crujido_1": {
+  "grupo": "crujido",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.795,
+  "pico_db": -4.0,
+  "rms_db": -24.6,
+  "bytes": 21248
+ },
+ "crujido_2": {
+  "grupo": "crujido",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.282,
+  "pico_db": -4.0,
+  "rms_db": -25.4,
+  "bytes": 24509
+ },
+ "crujido_3": {
+  "grupo": "crujido",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.382,
+  "pico_db": -4.0,
+  "rms_db": -25.4,
+  "bytes": 16894
+ },
+ "crujido_4": {
+  "grupo": "crujido",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.582,
+  "pico_db": -4.0,
+  "rms_db": -26.1,
+  "bytes": 28215
+ },
+ "crujido_5": {
+  "grupo": "crujido",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.982,
+  "pico_db": -4.0,
+  "rms_db": -24.9,
+  "bytes": 23939
+ },
+ "hacha_1": {
+  "grupo": "hacha",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.023,
+  "pico_db": -1.5,
+  "rms_db": -32.4,
+  "bytes": 20270
+ },
+ "hacha_2": {
+  "grupo": "hacha",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.103,
+  "pico_db": -1.5,
+  "rms_db": -31.6,
+  "bytes": 20722
+ },
+ "hacha_3": {
+  "grupo": "hacha",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.4,
+  "pico_db": -1.5,
+  "rms_db": -31.1,
+  "bytes": 22981
+ },
+ "hacha_4": {
+  "grupo": "hacha",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.4,
+  "pico_db": -1.5,
+  "rms_db": -32.1,
+  "bytes": 22396
+ },
+ "rama_1": {
+  "grupo": "rama",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.319,
+  "pico_db": -4.0,
+  "rms_db": -35.9,
+  "bytes": 14826
+ },
+ "rama_2": {
+  "grupo": "rama",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.6,
+  "pico_db": -4.0,
+  "rms_db": -32.7,
+  "bytes": 16628
+ },
+ "rama_3": {
+  "grupo": "rama",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.546,
+  "pico_db": -4.0,
+  "rms_db": -33.5,
+  "bytes": 17097
+ },
+ "silbido_1": {
+  "grupo": "silbido",
+  "loop": false,
+  "canales": 1,
+  "dur": 3.316,
+  "pico_db": -3.0,
+  "rms_db": -14.1,
+  "bytes": 32739
+ },
+ "silbido_2": {
+  "grupo": "silbido",
+  "loop": false,
+  "canales": 1,
+  "dur": 3.718,
+  "pico_db": -3.0,
+  "rms_db": -15.0,
+  "bytes": 36419
+ },
+ "silbido_3": {
+  "grupo": "silbido",
+  "loop": false,
+  "canales": 1,
+  "dur": 3.041,
+  "pico_db": -3.0,
+  "rms_db": -15.7,
+  "bytes": 29974
+ },
+ "canto_1": {
+  "grupo": "canto",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.812,
+  "pico_db": -2.5,
+  "rms_db": -19.6,
+  "bytes": 19485
+ },
+ "canto_2": {
+  "grupo": "canto",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.909,
+  "pico_db": -2.5,
+  "rms_db": -19.8,
+  "bytes": 20275
+ },
+ "canto_3": {
+  "grupo": "canto",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.977,
+  "pico_db": -2.5,
+  "rms_db": -20.8,
+  "bytes": 21204
+ },
+ "tuetue_chillido": {
+  "grupo": "tuetue_chillido",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.812,
+  "pico_db": -3.5,
+  "rms_db": -16.6,
+  "bytes": 19499
+ },
+ "tuetue_aleteo": {
+  "grupo": "tuetue_aleteo",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.662,
+  "pico_db": -3.0,
+  "rms_db": -22.5,
+  "bytes": 16017
+ },
+ "tuetue_marca": {
+  "grupo": "tuetue_marca",
+  "loop": false,
+  "canales": 1,
+  "dur": 4.686,
+  "pico_db": -3.0,
+  "rms_db": -21.1,
+  "bytes": 35946
+ },
+ "trauco_respira_1": {
+  "grupo": "trauco_respira",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.8,
+  "pico_db": -4.0,
+  "rms_db": -25.2,
+  "bytes": 27358
+ },
+ "trauco_respira_2": {
+  "grupo": "trauco_respira",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.8,
+  "pico_db": -4.0,
+  "rms_db": -24.2,
+  "bytes": 27472
+ },
+ "trauco_respira_3": {
+  "grupo": "trauco_respira",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.8,
+  "pico_db": -4.0,
+  "rms_db": -23.7,
+  "bytes": 27350
+ },
+ "trauco_grunido_1": {
+  "grupo": "trauco_grunido",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.3,
+  "pico_db": -2.0,
+  "rms_db": -18.2,
+  "bytes": 23296
+ },
+ "trauco_grunido_2": {
+  "grupo": "trauco_grunido",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.0,
+  "pico_db": -2.0,
+  "rms_db": -17.2,
+  "bytes": 20106
+ },
+ "trauco_esfuma": {
+  "grupo": "trauco_esfuma",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.946,
+  "pico_db": -3.0,
+  "rms_db": -27.4,
+  "bytes": 28398
+ },
+ "golpe_1": {
+  "grupo": "golpe",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.981,
+  "pico_db": -1.0,
+  "rms_db": -26.8,
+  "bytes": 20585
+ },
+ "golpe_2": {
+  "grupo": "golpe",
+  "loop": false,
+  "canales": 1,
+  "dur": 3.037,
+  "pico_db": -1.0,
+  "rms_db": -25.2,
+  "bytes": 20141
+ },
+ "dormir": {
+  "grupo": "dormir",
+  "loop": false,
+  "canales": 1,
+  "dur": 4.2,
+  "pico_db": -3.0,
+  "rms_db": -18.5,
+  "bytes": 31978
+ },
+ "rescate": {
+  "grupo": "rescate",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.874,
+  "pico_db": -4.0,
+  "rms_db": -21.0,
+  "bytes": 11757
+ },
+ "trueno_1": {
+  "grupo": "trueno",
+  "loop": false,
+  "canales": 2,
+  "dur": 7.065,
+  "pico_db": -2.5,
+  "rms_db": -27.2,
+  "bytes": 80179
+ },
+ "trueno_2": {
+  "grupo": "trueno",
+  "loop": false,
+  "canales": 2,
+  "dur": 6.966,
+  "pico_db": -2.5,
+  "rms_db": -23.8,
+  "bytes": 80787
+ },
+ "trueno_3": {
+  "grupo": "trueno",
+  "loop": false,
+  "canales": 2,
+  "dur": 6.621,
+  "pico_db": -2.5,
+  "rms_db": -24.4,
+  "bytes": 75945
+ },
+ "trueno_lejos_1": {
+  "grupo": "trueno_lejos",
+  "loop": false,
+  "canales": 2,
+  "dur": 5.96,
+  "pico_db": -4.0,
+  "rms_db": -19.6,
+  "bytes": 70354
+ },
+ "trueno_lejos_2": {
+  "grupo": "trueno_lejos",
+  "loop": false,
+  "canales": 2,
+  "dur": 5.92,
+  "pico_db": -4.0,
+  "rms_db": -18.4,
+  "bytes": 68820
+ },
+ "cuerno": {
+  "grupo": "cuerno",
+  "loop": false,
+  "canales": 1,
+  "dur": 8.5,
+  "pico_db": -1.5,
+  "rms_db": -16.7,
+  "bytes": 70945
+ },
+ "campana_1": {
+  "grupo": "campana",
+  "loop": false,
+  "canales": 1,
+  "dur": 5.296,
+  "pico_db": -5.0,
+  "rms_db": -30.1,
+  "bytes": 38755
+ },
+ "campana_2": {
+  "grupo": "campana",
+  "loop": false,
+  "canales": 1,
+  "dur": 5.882,
+  "pico_db": -5.0,
+  "rms_db": -27.5,
+  "bytes": 38962
+ },
+ "linterna_on": {
+  "grupo": "linterna_on",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.15,
+  "pico_db": -8.0,
+  "rms_db": -35.9,
+  "bytes": 4811
+ },
+ "linterna_off": {
+  "grupo": "linterna_off",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.15,
+  "pico_db": -9.0,
+  "rms_db": -35.1,
+  "bytes": 4691
+ },
+ "linterna_falla_1": {
+  "grupo": "linterna_falla",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.55,
+  "pico_db": -9.0,
+  "rms_db": -33.6,
+  "bytes": 10419
+ },
+ "linterna_falla_2": {
+  "grupo": "linterna_falla",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.541,
+  "pico_db": -9.0,
+  "rms_db": -36.0,
+  "bytes": 9915
+ },
+ "apagon": {
+  "grupo": "apagon",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.598,
+  "pico_db": -5.0,
+  "rms_db": -18.3,
+  "bytes": 8425
+ },
+ "recoger_1": {
+  "grupo": "recoger",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.4,
+  "pico_db": -8.0,
+  "rms_db": -29.2,
+  "bytes": 7672
+ },
+ "recoger_2": {
+  "grupo": "recoger",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.4,
+  "pico_db": -8.0,
+  "rms_db": -30.6,
+  "bytes": 7051
+ },
+ "llave": {
+  "grupo": "llave",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.574,
+  "pico_db": -8.0,
+  "rms_db": -28.8,
+  "bytes": 8151
+ },
+ "papel_1": {
+  "grupo": "papel",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.875,
+  "pico_db": -9.0,
+  "rms_db": -35.8,
+  "bytes": 13108
+ },
+ "papel_2": {
+  "grupo": "papel",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.603,
+  "pico_db": -9.0,
+  "rms_db": -35.4,
+  "bytes": 10934
+ },
+ "candado": {
+  "grupo": "candado",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.461,
+  "pico_db": -4.0,
+  "rms_db": -34.2,
+  "bytes": 18878
+ },
+ "pilas": {
+  "grupo": "pilas",
+  "loop": false,
+  "canales": 1,
+  "dur": 1.075,
+  "pico_db": -8.0,
+  "rms_db": -34.0,
+  "bytes": 10632
+ },
+ "brillo": {
+  "grupo": "brillo",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.4,
+  "pico_db": -10.0,
+  "rms_db": -24.1,
+  "bytes": 12758
+ },
+ "fusible": {
+  "grupo": "fusible",
+  "loop": false,
+  "canales": 1,
+  "dur": 2.176,
+  "pico_db": -2.0,
+  "rms_db": -27.4,
+  "bytes": 19100
+ },
+ "fusible_chispa_1": {
+  "grupo": "fusible_chispa",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.662,
+  "pico_db": -3.0,
+  "rms_db": -30.0,
+  "bytes": 11809
+ },
+ "fusible_chispa_2": {
+  "grupo": "fusible_chispa",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.541,
+  "pico_db": -3.0,
+  "rms_db": -27.6,
+  "bytes": 9717
+ },
+ "auto_puerta_abrir": {
+  "grupo": "auto_puerta_abrir",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.9,
+  "pico_db": -4.0,
+  "rms_db": -29.9,
+  "bytes": 10204
+ },
+ "auto_puerta_cerrar": {
+  "grupo": "auto_puerta_cerrar",
+  "loop": false,
+  "canales": 1,
+  "dur": 0.304,
+  "pico_db": -2.0,
+  "rms_db": -24.0,
+  "bytes": 6261
+ },
+ "auto_arranque_1": {
+  "grupo": "auto_arranque",
+  "loop": false,
+  "canales": 1,
+  "dur": 3.2,
+  "pico_db": -3.0,
+  "rms_db": -21.4,
+  "bytes": 27390
+ },
+ "auto_arranque_2": {
+  "grupo": "auto_arranque",
+  "loop": false,
+  "canales": 1,
+  "dur": 3.2,
+  "pico_db": -3.0,
+  "rms_db": -22.1,
+  "bytes": 21149
+ }
+}
