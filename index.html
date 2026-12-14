@@ -3,407 +3,922 @@
   Página para compartir y descargar Chilean Party (raíz del GitHub Pages de sebacondeza/macacangi-releases):
   https://sebacondeza.github.io/macacangi-releases/
   Se publica copiando invite/ a la raíz de ese repo (img/, unirse/ e index.html). La web sin servidor va en jugar/.
+  Rediseño 14-dic-2026: enfocada en el modo Leyendas. Capturas en img/leyendas/ (sacadas del juego), caras en img/caras/.
 -->
 <html lang="es">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Chilean Party: party game gratis chileno para carretear</title>
-    <meta name="description" content="Juega Chilean Party: un party game gratis con tablero 3D chileno, 42 minijuegos, modo Leyendas configurable y partidas online P2P. Descarga para Windows y Linux." />
+    <title>Chilean Party: Leyendas · party game chileno gratis con tablero 3D</title>
+    <meta name="description" content="Chilean Party Leyendas: una fonda en 3D que va del mediodía a la medianoche, chauchas, gaviotas de oro, 25 objetos, 45 minijuegos y un jefe final (King Egg, Claudio Baile o Don Francisco). Gratis para Windows, Linux y el navegador." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://sebacondeza.github.io/macacangi-releases/" />
     <meta name="google-site-verification" content="C3hAZkJav9RDWLQu-9aS6Bcg-3XktcgtZqG92izZudA" />
+    <meta name="theme-color" content="#0b0820" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_CL" />
     <meta property="og:site_name" content="Chilean Party" />
     <meta property="og:url" content="https://sebacondeza.github.io/macacangi-releases/" />
-    <meta property="og:title" content="Chilean Party: party game gratis chileno para carretear" />
-    <meta property="og:description" content="Party game gratis con tablero 3D chileno, 42 minijuegos, modo Leyendas configurable y partidas online P2P. Descarga para Windows y Linux." />
-    <meta property="og:image" content="https://sebacondeza.github.io/macacangi-releases/img/tablero.jpg" />
+    <meta property="og:title" content="Chilean Party: Leyendas · la fonda te espera" />
+    <meta property="og:description" content="Party game chileno gratis: tablero 3D de la fonda, 45 minijuegos, personajes HD y un jefe final esperándote a medianoche. Windows, Linux y navegador." />
+    <meta property="og:image" content="https://sebacondeza.github.io/macacangi-releases/img/leyendas/hero-noche.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Chilean Party: party game gratis chileno para carretear" />
-    <meta name="twitter:description" content="Party game gratis con tablero 3D chileno, 42 minijuegos, modo Leyendas configurable y partidas online P2P. Descarga para Windows y Linux." />
-    <meta name="twitter:image" content="https://sebacondeza.github.io/macacangi-releases/img/tablero.jpg" />
+    <meta name="twitter:title" content="Chilean Party: Leyendas · la fonda te espera" />
+    <meta name="twitter:description" content="Party game chileno gratis: tablero 3D de la fonda, 45 minijuegos, personajes HD y un jefe final esperándote a medianoche." />
+    <meta name="twitter:image" content="https://sebacondeza.github.io/macacangi-releases/img/leyendas/hero-noche.jpg" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Chilean Party",
-        "description": "Party game gratis para jugar con amigos: tablero 3D chileno, 42 minijuegos, modo Leyendas configurable y partidas online P2P.",
+        "description": "Party game gratis para jugar con amigos: modo Leyendas con tablero 3D de la fonda, 45 minijuegos, jefes finales y partidas online P2P.",
         "url": "https://sebacondeza.github.io/macacangi-releases/",
         "applicationCategory": "GameApplication",
         "operatingSystem": ["Windows 10", "Windows 11", "Linux", "Web browser"],
         "inLanguage": "es-CL",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "image": "https://sebacondeza.github.io/macacangi-releases/img/leyendas/hero-noche.jpg",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
       }
     </script>
     <link rel="icon" href="icon.png" />
+    <link rel="preload" as="image" href="img/leyendas/hero-noche.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Cinzel+Decorative:wght@900&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Cinzel+Decorative:wght@700;900&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet" />
     <style>
-      /* tema "consola" (igual que el juego): vidrio oscuro azulado, texto claro, líneas blancas finas */
       :root {
-        --bg: #070b14;
-        --ink: #e8ecf4;
-        --muted: #9aa4b8;
-        --panel: rgba(13, 19, 34, 0.86);
-        --surface: rgba(255, 255, 255, 0.06);
-        --surface2: rgba(255, 255, 255, 0.1);
-        --line: rgba(255, 255, 255, 0.18);
-        --line-strong: rgba(255, 255, 255, 0.7);
-        --red: #ff5252;
-        --blue: #64b5f6;
-        --gold: #ffb300;
+        --night: #0b0820;
+        --night2: #140d33;
+        --ink: #f1eefb;
+        --muted: #b3acd0;
+        --gold: #ffd54f;
+        --gold2: #ffb300;
+        --red: #e1261c;
+        --blue: #1f4fd8;
+        --line: rgba(255, 255, 255, 0.14);
+        --glass: rgba(20, 14, 48, 0.72);
+        --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
       }
       * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; background: var(--bg); }
-      body { margin: 0; font-family: Nunito, system-ui, 'Segoe UI', sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; overflow-x: hidden; }
-      /* fondo animado (como el del menú del juego) */
-      .bg { position: fixed; inset: 0; z-index: -1; overflow: hidden; background: #0a0618; }
-      .bg i { position: absolute; width: 60vmax; height: 60vmax; border-radius: 50%; filter: blur(70px); opacity: 0.55; animation: drift 22s ease-in-out infinite alternate; }
-      .bg i:nth-child(1) { background: #d52b1e; left: -18vmax; top: -22vmax; }
-      .bg i:nth-child(2) { background: #1a3fb8; right: -20vmax; bottom: -25vmax; animation-delay: -7s; }
-      .bg i:nth-child(3) { background: #5b1fa8; left: 30vw; top: 35vh; width: 40vmax; height: 40vmax; opacity: 0.35; animation-delay: -13s; }
-      .bg::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, #05030dcc 100%), repeating-linear-gradient(0deg, #ffffff05 0 1px, transparent 1px 4px); }
-      @keyframes drift { 0% { transform: translate(0, 0) scale(1); } 100% { transform: translate(8vw, 6vh) scale(1.15); } }
-      @media (prefers-reduced-motion: reduce) { .bg i { animation: none; } }
-      a { color: #90caf9; }
-      .wrap { max-width: 1160px; margin: 0 auto; padding: 16px; }
-      .card { background: var(--panel); border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 30px 80px #000a, inset 0 1px 0 #ffffff14; padding: clamp(18px, 3vw, 36px); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+      html { scroll-behavior: smooth; background: var(--night); }
+      body { margin: 0; font-family: Nunito, system-ui, 'Segoe UI', sans-serif; color: var(--ink); background: var(--night); overflow-x: hidden; }
+      img { max-width: 100%; display: block; }
+      a { color: #9fc3ff; }
+      .wrap { width: min(1180px, 100% - 32px); margin: 0 auto; }
       .bangers { font-family: Bangers, Impact, sans-serif; font-weight: 400; letter-spacing: 1px; }
+      .cinzel { font-family: 'Cinzel Decorative', Georgia, serif; font-weight: 900; }
 
-      /* encabezado */
-      header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-      .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: inherit; }
-      .brand img { width: 64px; height: 64px; border-radius: 16px; }
-      .brand h1 { margin: 0; font-size: clamp(36px, 6vw, 58px); line-height: 1; color: var(--red); text-shadow: 3px 3px 0 #fff, 5px 5px 0 var(--ink); }
-      .brand h1 span { color: var(--blue); }
-      .brand p { margin: 4px 0 0; color: var(--muted); font-weight: 800; }
+      /* ---------- barra de arriba ---------- */
+      .nav { position: fixed; inset: 0 0 auto; z-index: 50; display: flex; align-items: center; gap: 18px; padding: 10px clamp(12px, 3vw, 28px); transition: background 0.3s, box-shadow 0.3s, transform 0.4s var(--ease); }
+      .nav.solid { background: rgba(11, 8, 32, 0.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 8px 30px #0008; }
+      .nav .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; font-family: Anton, Impact, sans-serif; letter-spacing: 1px; font-size: 20px; }
+      .nav .brand img { width: 36px; height: 36px; border-radius: 10px; }
+      .nav .brand b { background: linear-gradient(180deg, #fff6cf, #ffd447 45%, #c77d00 55%, #ffe9a0); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 400; }
+      .nav .links { display: flex; gap: 18px; margin-left: auto; font-weight: 800; font-size: 15px; }
+      .nav .links a { color: #e7e2ff; text-decoration: none; opacity: 0.85; }
+      .nav .links a:hover { opacity: 1; color: var(--gold); }
+      .nav .cta { padding: 8px 16px; font-size: 15px; }
+      @media (max-width: 860px) { .nav .links { display: none; } .nav .cta { margin-left: auto; } }
 
-      /* botón de donar (igual que en el juego) */
-      .donate {
-        display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink);
-        background: linear-gradient(180deg, #ffe082, #ffb300); border: 2px solid #3e2723; border-radius: 99px; color: #2a1c10;
-        padding: 6px 18px 6px 8px; box-shadow: 0 4px 0 #3e2723; animation: breathe 2.4s ease-in-out infinite;
+      /* ---------- botones ---------- */
+      .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; color: var(--ink); border: 1px solid var(--line); border-radius: 14px; padding: 12px 20px; font-weight: 900; font-size: 17px; cursor: pointer; background: rgba(255, 255, 255, 0.07); font-family: inherit; transition: transform 0.15s, background 0.2s, box-shadow 0.2s, border-color 0.2s; }
+      .btn:hover { background: rgba(255, 255, 255, 0.14); border-color: #fff6; transform: translateY(-2px); }
+      .btn:active { transform: translateY(1px); }
+      .btn.main { position: relative; overflow: hidden; background: linear-gradient(180deg, #ff5a4a, #c4120a); color: #fff; border-color: #ff9a8f; box-shadow: 0 5px 0 #6d0400, 0 10px 34px #ff2a1a66; }
+      .btn.main:hover { box-shadow: 0 7px 0 #6d0400, 0 14px 44px #ff2a1a88; }
+      .btn.main::after { content: ''; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, #ffffff66 50%, transparent 65%); transform: translateX(-120%); animation: sweep 3.6s 1.2s ease-in-out infinite; }
+      @keyframes sweep { 0%, 55% { transform: translateX(-120%); } 85%, 100% { transform: translateX(120%); } }
+      .btn.gold { background: linear-gradient(180deg, #ffe58a, #ffb300); color: #2a1c10; border-color: #fff0b8; box-shadow: 0 5px 0 #7a4a00; }
+      .btn small { display: block; font-size: 12px; font-weight: 800; opacity: 0.85; }
+      .btn .col { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.15; text-align: left; }
+
+      /* ---------- portada ---------- */
+      .hero { position: relative; min-height: 100svh; display: grid; place-items: center; text-align: center; overflow: hidden; isolation: isolate; padding: 110px 16px 90px; }
+      .slides { position: absolute; inset: 0; z-index: -3; }
+      .slides div { position: absolute; inset: -4%; background-size: cover; background-position: center; opacity: 0; transition: opacity 1.8s ease; transform: scale(1.06); }
+      .slides div.on { opacity: 1; animation: kenburns 9s linear forwards; }
+      @keyframes kenburns { from { transform: scale(1.04) translate(0, 0); } to { transform: scale(1.16) translate(-1.5%, -1%); } }
+      .hero::before { content: ''; position: absolute; inset: 0; z-index: -2; background: radial-gradient(ellipse at 50% 45%, #0b082033 0%, #0b0820aa 55%, #0b0820 100%), linear-gradient(180deg, #0b082099 0%, transparent 25%, transparent 60%, var(--night) 100%); }
+      #sparks { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+      .garland { position: absolute; top: 58px; left: -2%; width: 104%; height: 90px; z-index: 1; pointer-events: none; }
+      .garland g.f { transform-box: fill-box; transform-origin: 50% 0; animation: flutter 2.6s ease-in-out infinite; }
+      @keyframes flutter { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(6deg); } }
+      .hero-inner { max-width: 900px; }
+      .kicker { display: inline-flex; align-items: center; gap: 10px; font-weight: 900; letter-spacing: 4px; text-transform: uppercase; font-size: 13px; color: #ffe7a8; background: #0008; border: 1px solid #ffd54f55; padding: 6px 14px; border-radius: 99px; opacity: 0; animation: rise 0.9s 0.2s var(--ease) forwards; }
+      .kicker i { width: 8px; height: 8px; border-radius: 50%; background: #ff3b30; box-shadow: 0 0 10px #ff3b30; animation: blink 1.4s infinite; }
+      @keyframes blink { 50% { opacity: 0.25; } }
+
+      /* logo dorado (igual que en el juego) */
+      .epic-logo { --fs: clamp(54px, 11vw, 136px); display: inline-flex; flex-direction: column; align-items: center; line-height: 0.9; perspective: 600px; margin-top: 18px; opacity: 0; animation: logoIn 1.2s 0.35s var(--ease) forwards; }
+      @keyframes logoIn { from { opacity: 0; transform: translateY(30px) scale(0.86); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+      .epic-main { display: grid; font-family: Anton, Impact, sans-serif; font-size: var(--fs); letter-spacing: 0.04em; white-space: nowrap; transform: rotateX(16deg) scaleY(1.08); transform-origin: 50% 100%; filter: drop-shadow(0 0 calc(var(--fs) * 0.16) #ff6a0080); }
+      .epic-main > span { grid-area: 1 / 1; }
+      .epic-back { color: #3a1203; -webkit-text-stroke: calc(var(--fs) * 0.05) #1e0801; paint-order: stroke fill; text-shadow: 0 2px 0 #6b2a06, 0 4px 0 #5b1f05, 0 6px 0 #4a1904, 0 8px 0 #3a1203, 0 calc(var(--fs) * 0.14) calc(var(--fs) * 0.2) #000d; }
+      .epic-front { color: transparent; -webkit-background-clip: text; background-clip: text; background-image: linear-gradient(180deg, #fffdf2 0%, #ffe7a0 22%, #f6b600 46%, #8a4a00 50%, #c77d00 56%, #ffd447 78%, #fff6cf 100%); }
+      .epic-shine { color: transparent; -webkit-background-clip: text; background-clip: text; background-image: linear-gradient(105deg, transparent 42%, #ffffffe6 50%, transparent 58%); background-size: 300% 100%; animation: shine 4.5s 1.4s ease-in-out infinite; }
+      @keyframes shine { 0% { background-position: 120% 0; } 35%, 100% { background-position: -40% 0; } }
+      .legend { --ls: clamp(26px, 4.6vw, 56px); display: flex; align-items: center; justify-content: center; gap: calc(var(--ls) * 0.4); margin-top: calc(var(--ls) * 0.25); opacity: 0; animation: rise 1s 0.9s var(--ease) forwards; }
+      .legend span { font-family: 'Cinzel Decorative', Georgia, serif; font-weight: 900; font-size: var(--ls); letter-spacing: 0.1em; line-height: 1.1; color: transparent; -webkit-background-clip: text; background-clip: text; background-image: linear-gradient(180deg, #fffbe6 0%, #ffe082 30%, #ffb300 52%, #a86400 60%, #ffd54f 82%, #fff3c4 100%), linear-gradient(105deg, transparent 40%, #fff 50%, transparent 60%); background-size: 100% 100%, 300% 100%; background-blend-mode: screen; -webkit-text-stroke: calc(var(--ls) * 0.025) #5a3300; animation: lglow 2.6s ease-in-out infinite, lshine 4s 0.5s ease-in-out infinite; }
+      .legend i { font-style: normal; color: #fff3b0; font-size: calc(var(--ls) * 0.6); text-shadow: 0 0 6px #ffd54f, 0 0 14px #ff9800; animation: twinkle 1.6s ease-in-out infinite; }
+      .legend i:last-child { animation-delay: 0.8s; }
+      .legend b { display: block; width: calc(var(--ls) * 2.2); height: 2px; background: linear-gradient(90deg, transparent, #ffd54f); }
+      .legend b:last-of-type { transform: scaleX(-1); }
+      @keyframes lglow { 0%, 100% { filter: drop-shadow(0 2px 0 #3a1d00) drop-shadow(0 0 6px #ffb30088); } 50% { filter: drop-shadow(0 2px 0 #3a1d00) drop-shadow(0 0 18px #ffd54f) drop-shadow(0 0 34px #ff8f00aa); } }
+      @keyframes lshine { 0% { background-position: 0 0, 130% 0; } 40%, 100% { background-position: 0 0, -40% 0; } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.5; transform: scale(0.8) rotate(0deg); } 50% { opacity: 1; transform: scale(1.15) rotate(45deg); } }
+      .tagline { font-size: clamp(18px, 2.3vw, 24px); line-height: 1.45; margin: 22px auto 0; max-width: 720px; text-shadow: 0 2px 12px #000; opacity: 0; animation: rise 1s 1.2s var(--ease) forwards; }
+      .tagline b { color: var(--gold); }
+      .hero-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; opacity: 0; animation: rise 1s 1.45s var(--ease) forwards; }
+      .hero-ctas .btn.main { font-size: 20px; padding: 14px 26px; }
+      .hero-note { margin-top: 14px; font-size: 13px; font-weight: 800; color: #d9d2ff; opacity: 0; animation: rise 1s 1.6s var(--ease) forwards; }
+      @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+      .scroll-hint { position: absolute; bottom: 22px; left: 50%; translate: -50% 0; width: 26px; height: 42px; border: 2px solid #fff8; border-radius: 14px; }
+      .scroll-hint::after { content: ''; position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: #fff; animation: wheel 1.8s infinite; }
+      @keyframes wheel { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
+      .dots-hero { position: absolute; bottom: 30px; right: 24px; display: flex; gap: 6px; }
+      .dots-hero button { width: 10px; height: 10px; padding: 0; border-radius: 50%; border: 0; background: #fff5; cursor: pointer; }
+      .dots-hero button.on { background: var(--gold); box-shadow: 0 0 10px var(--gold); }
+
+      /* ---------- números ---------- */
+      .stats { position: relative; z-index: 2; margin-top: -40px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+      .stat { background: var(--glass); border: 1px solid var(--line); border-radius: 18px; padding: 16px 10px; text-align: center; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+      .stat b { display: block; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(30px, 4vw, 44px); line-height: 1; color: var(--gold); text-shadow: 0 0 20px #ffb30066; }
+      .stat span { font-weight: 800; color: var(--muted); font-size: 14px; }
+      @media (max-width: 760px) { .stats { grid-template-columns: repeat(2, 1fr); } .stat:last-child { grid-column: 1 / -1; } }
+
+      /* ---------- secciones ---------- */
+      section { position: relative; padding: clamp(70px, 9vw, 120px) 0 0; }
+      .eyebrow { display: block; font-weight: 900; letter-spacing: 4px; text-transform: uppercase; font-size: 13px; color: #ff8a7a; margin-bottom: 10px; }
+      h2.title { margin: 0 0 14px; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(34px, 5.4vw, 64px); line-height: 1; letter-spacing: 0.5px; text-transform: uppercase; }
+      h2.title em { font-style: normal; color: transparent; -webkit-background-clip: text; background-clip: text; background-image: linear-gradient(180deg, #fff6cf, #ffd447 45%, #e08a00 60%, #ffe9a0); }
+      .lead { font-size: clamp(17px, 1.6vw, 20px); line-height: 1.55; color: #d8d2f0; max-width: 760px; margin: 0; }
+      .lead b { color: #fff; }
+      .center { text-align: center; }
+      .center .lead { margin: 0 auto; }
+
+      /* aparecer al hacer scroll */
+      .rv { opacity: 0; transform: translateY(40px); transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); transition-delay: var(--d, 0s); }
+      .rv.in { opacity: 1; transform: none; }
+      .rv.zoom { transform: scale(0.92); }
+      .rv.zoom.in { transform: none; }
+
+      /* ---------- intro (cine) ---------- */
+      .cine { position: relative; margin-top: 34px; border-radius: 22px; overflow: hidden; background: #000; box-shadow: 0 40px 100px #000c, 0 0 0 1px #ffffff1f; aspect-ratio: 16 / 9; cursor: pointer; }
+      .cine img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.04); transition: opacity 1s ease, transform 6s linear; }
+      .cine img.on { opacity: 1; transform: scale(1.12); }
+      .cine::before, .cine::after { content: ''; position: absolute; left: 0; right: 0; height: 7%; background: #000; z-index: 2; }
+      .cine::before { top: 0; }
+      .cine::after { bottom: 0; }
+      .cine .cap { position: absolute; left: 0; right: 0; bottom: 9%; z-index: 3; text-align: center; padding: 0 6%; }
+      .cine .cap span { display: inline-block; background: #000a; color: #fff; font-weight: 900; font-size: clamp(14px, 1.9vw, 22px); padding: 8px 16px; border-radius: 10px; text-shadow: 0 1px 2px #000; min-height: 1.4em; }
+      .cine .cap span::after { content: '▌'; color: var(--gold); margin-left: 2px; animation: blink 0.8s steps(1) infinite; }
+      .cine .bar { position: absolute; left: 0; bottom: 0; z-index: 4; height: 4px; width: 100%; display: flex; gap: 4px; padding: 0 4px; }
+      .cine .bar i { flex: 1; background: #ffffff33; border-radius: 2px; overflow: hidden; }
+      .cine .bar i::after { content: ''; display: block; height: 100%; width: var(--p, 0%); background: var(--gold); }
+      .cine .tag { position: absolute; top: 10%; left: 3%; z-index: 3; font-family: Anton, Impact, sans-serif; letter-spacing: 2px; font-size: 14px; background: var(--red); padding: 4px 10px; border-radius: 6px; box-shadow: 0 4px 14px #0008; }
+      .intro-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 18px; }
+      .ip { background: #ffffff0a; border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; line-height: 1.45; color: #d8d2f0; }
+      .ip b { color: #fff; display: block; font-size: 17px; margin-bottom: 2px; }
+      @media (max-width: 760px) { .intro-points { grid-template-columns: 1fr; } }
+
+      /* ---------- día y noche ---------- */
+      .split2 { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(20px, 4vw, 50px); align-items: center; }
+      @media (max-width: 900px) { .split2 { grid-template-columns: 1fr; } }
+      .compare { position: relative; border-radius: 20px; overflow: hidden; aspect-ratio: 16 / 9; box-shadow: 0 30px 80px #000b, 0 0 0 1px #ffffff1f; user-select: none; touch-action: pan-y; }
+      .compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .compare .top { clip-path: inset(0 0 0 var(--x, 50%)); }
+      .compare .handle { position: absolute; top: 0; bottom: 0; left: var(--x, 50%); width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 14px #fff; }
+      .compare .handle::after { content: '☀︎  ☾'; position: absolute; top: 50%; left: 50%; translate: -50% -50%; white-space: nowrap; background: #fff; color: #222; font-weight: 900; font-size: 14px; padding: 8px 10px; border-radius: 99px; box-shadow: 0 4px 16px #0008; }
+      .compare .lbl { position: absolute; top: 12px; font-weight: 900; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; background: #0009; padding: 4px 10px; border-radius: 8px; }
+      .compare .lbl.l { left: 12px; }
+      .compare .lbl.r { right: 12px; }
+      .compare input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+      .checks { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 10px; }
+      .checks li { display: flex; gap: 12px; align-items: flex-start; line-height: 1.45; color: #d8d2f0; }
+      .checks li > span { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: #ffffff10; border: 1px solid var(--line); font-size: 20px; }
+      .checks b { color: #fff; }
+
+      /* pasos de una partida */
+      .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 38px; counter-reset: s; }
+      .stp { position: relative; background: linear-gradient(180deg, #ffffff10, #ffffff05); border: 1px solid var(--line); border-radius: 18px; padding: 18px 14px 16px; }
+      .stp::before { counter-increment: s; content: counter(s); position: absolute; top: -14px; left: 14px; width: 30px; height: 30px; border-radius: 50%; background: var(--red); color: #fff; font: 400 19px/30px Bangers, Impact, sans-serif; text-align: center; box-shadow: 0 4px 12px #e1261c88; }
+      .stp .e { font-size: 30px; }
+      .stp b { display: block; margin: 6px 0 4px; font-size: 16px; }
+      .stp p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+      @media (max-width: 960px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 520px) {
+        .steps { grid-template-columns: 1fr; gap: 16px; }
+        .stp { display: grid; grid-template-columns: 44px 1fr; column-gap: 10px; align-items: center; padding: 14px 14px 12px; }
+        .stp .e { grid-row: span 2; text-align: center; }
+        .stp b { margin: 0; }
       }
-      .donate .mug { display: grid; place-items: center; width: 42px; height: 42px; font-size: 26px; background: #fff8e1; border: 2px solid #3e2723; border-radius: 50%; animation: cheers 2.4s ease-in-out infinite; }
-      .donate b { font-family: Bangers, Impact, sans-serif; font-weight: 400; font-size: 21px; letter-spacing: 1px; display: block; line-height: 1.1; }
-      .donate small { font-size: 12px; font-weight: 800; color: #5d4037; }
-      .donate:hover { animation-play-state: paused; transform: scale(1.05); }
-      @keyframes breathe { 0%, 100% { transform: scale(1); box-shadow: 0 4px 0 #3e2723, 0 0 0 0 #ffb30000; } 50% { transform: scale(1.06); box-shadow: 0 4px 0 #3e2723, 0 0 0 10px #ffb30055; } }
-      @keyframes cheers { 0%, 60%, 100% { transform: rotate(0); } 70% { transform: rotate(-14deg); } 80% { transform: rotate(10deg); } 90% { transform: rotate(-6deg); } }
-      @media (prefers-reduced-motion: reduce) { .donate, .donate .mug { animation: none; } }
 
-      /* portada */
-      .hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; align-items: center; margin-top: 22px; }
-      .shot { width: 100%; display: block; border-radius: 14px; border: 1px solid var(--line-strong); box-shadow: 0 14px 40px #000a; }
-      .pitch h2 { margin: 0 0 8px; font-size: clamp(30px, 4vw, 44px); line-height: 1.05; color: #fff; text-shadow: 0 0 18px #ff525288; }
-      .pitch p { margin: 0 0 14px; font-size: 17px; line-height: 1.45; }
-      .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
-      .tag { background: var(--surface); border: 1px solid var(--line); border-radius: 99px; padding: 4px 11px; font-weight: 800; font-size: 13px; }
+      /* ---------- objetos ---------- */
+      .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 34px; }
+      @media (max-width: 960px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 520px) { .cards { grid-template-columns: 1fr; } }
+      .card { position: relative; border-radius: 18px; overflow: hidden; background: #160f38; border: 1px solid var(--line); transition: transform 0.35s var(--ease), box-shadow 0.35s, border-color 0.35s; }
+      .card:hover { transform: translateY(-6px); box-shadow: 0 24px 50px #000a; border-color: #ffd54f66; }
+      .card .ph { aspect-ratio: 4 / 3; overflow: hidden; }
+      .card .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }
+      .card:hover .ph img { transform: scale(1.08); }
+      .card .tx { padding: 12px 14px 16px; }
+      .card .tx b { display: block; font-size: 17px; margin-bottom: 4px; }
+      .card .tx p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+      .card .badge { position: absolute; top: 10px; left: 10px; font-size: 24px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; background: #0b0820cc; border: 1px solid #ffffff33; }
 
-      .btn { display: flex; align-items: center; justify-content: center; gap: 6px; flex-direction: column; text-align: center; text-decoration: none; color: var(--ink); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 6px 18px #0006; padding: 12px 14px; font-weight: 900; font-size: 18px; cursor: pointer; background: var(--surface); font-family: inherit; transition: background 0.15s, border-color 0.15s, transform 0.1s; }
-      .btn:hover { background: var(--surface2); border-color: var(--line-strong); }
-      .btn small { font-size: 12px; font-weight: 800; color: var(--muted); }
-      .btn:active { transform: translateY(2px); }
-      .btn.main { background: linear-gradient(#ff5252, #c62828); color: #fff; border-color: #ff8a80; box-shadow: 0 4px 0 #7f0000, 0 0 24px #ff174466; }
-      .btn.main:hover { background: linear-gradient(#ff6b6b, #d32f2f); }
-      .btn.main small { color: #ffe0e0; }
-      .btn.gold { background: linear-gradient(#ffe082, #ffb300); color: #2a1c10; border-color: #ffe9a8; }
-      .btn.gold:hover { background: linear-gradient(#ffecb3, #ffc107); }
-      .btn.gold small { color: #5d4037; }
-      .downloads { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-      .downloads .btn.main { grid-column: 1 / -1; font-size: 22px; }
-      .alt-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; font-weight: 800; font-size: 14px; }
-      .note { color: var(--muted); font-size: 13px; font-weight: 700; margin: 10px 0 0; }
+      /* cintas que se mueven solas */
+      .marquee { position: relative; overflow: hidden; margin-top: 16px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+      .marquee .track { display: flex; gap: 12px; width: max-content; animation: slide var(--t, 60s) linear infinite; }
+      .marquee.rev .track { animation-direction: reverse; }
+      .marquee:hover .track { animation-play-state: paused; }
+      @keyframes slide { to { transform: translateX(calc(-50% - 6px)); } }
+      .chip { flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 99px; background: #ffffff0d; border: 1px solid var(--line); font-weight: 800; font-size: 15px; white-space: nowrap; }
+      .chip.super { border-color: #ffd54f88; background: linear-gradient(180deg, #ffd54f22, #ffd54f08); color: #ffe9a8; }
+
+      /* eventos */
+      .events { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 14px; margin-top: 14px; }
+      @media (max-width: 900px) { .events { grid-template-columns: 1fr; } }
+      .card.wide .ph { aspect-ratio: 16 / 9; }
+
+      /* ---------- jefes ---------- */
+      .bosses-sec { background: radial-gradient(ellipse at 50% 0%, #4a0a0a66, transparent 60%); }
+      .bosses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 38px; perspective: 1000px; }
+      @media (max-width: 900px) { .bosses { grid-template-columns: 1fr; } }
+      .boss { position: relative; border-radius: 22px; overflow: hidden; min-height: 440px; display: flex; flex-direction: column; justify-content: flex-end; background: #000; border: 1px solid #ff5a4a44; box-shadow: 0 30px 70px #000c; transform-style: preserve-3d; transition: transform 0.25s ease-out, box-shadow 0.3s; }
+      .boss:hover { box-shadow: 0 30px 90px #ff1a0a55, 0 0 0 1px #ff8a7a; }
+      .boss img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease); }
+      .boss:hover img { transform: scale(1.06); }
+      .boss::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, #000000ee 82%); }
+      .boss .bt { position: relative; z-index: 1; padding: 20px; }
+      .boss .bt small { font-weight: 900; letter-spacing: 3px; text-transform: uppercase; font-size: 12px; color: #ff8a7a; }
+      .boss .bt h3 { margin: 4px 0 8px; font-family: 'Cinzel Decorative', Georgia, serif; font-weight: 900; font-size: 30px; line-height: 1.05; color: #fff3d0; text-shadow: 0 0 18px #ff6a0099; }
+      .boss .bt p { margin: 0; color: #e8e2ff; line-height: 1.45; font-size: 15px; }
+      .boss.ke { justify-content: flex-start; }
+      .boss.ke::after { background: linear-gradient(0deg, transparent 35%, #000000ee 80%); }
+      .boss.ke img { object-position: 50% 100%; }
+      .boss.df img { object-position: 30% 50%; }
+
+      /* ---------- personajes ---------- */
+      .faces .track { gap: 14px; }
+      .face { flex: none; position: relative; width: 118px; text-align: center; }
+      .face img { width: 118px; height: 118px; border-radius: 22px; object-fit: cover; background: linear-gradient(180deg, #3a62c9, #1a2a6c); border: 2px solid #ffffff33; box-shadow: 0 10px 24px #0008; transition: transform 0.3s var(--ease); }
+      .face:hover img { transform: translateY(-6px) rotate(-3deg) scale(1.05); }
+      .face span { display: block; margin-top: 6px; font-weight: 800; font-size: 13px; color: #d8d2f0; }
+      .face.hd img { border-color: #ffd54f; box-shadow: 0 0 0 2px #ffb30055, 0 10px 24px #0008; }
+      .face.hd::before { content: 'HD'; position: absolute; top: -6px; right: -4px; z-index: 1; font: 400 13px/1 Bangers, Impact, sans-serif; letter-spacing: 1px; background: linear-gradient(180deg, #ffe58a, #ffb300); color: #2a1c10; padding: 4px 6px; border-radius: 6px; box-shadow: 0 3px 8px #0008; }
+      .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 30px; }
+      @media (max-width: 760px) { .duo { grid-template-columns: 1fr; } }
+      .shot { position: relative; border-radius: 18px; overflow: hidden; box-shadow: 0 24px 60px #000b, 0 0 0 1px #ffffff1f; }
+      .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 1.2s var(--ease); }
+      .shot:hover img { transform: scale(1.05); }
+      .shot figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 14px 12px; background: linear-gradient(180deg, transparent, #000d); font-weight: 800; font-size: 14px; }
+
+      /* ---------- minijuegos ---------- */
+      .mg { flex: none; position: relative; width: 300px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #160f38; }
+      .mg img { width: 300px; height: 169px; object-fit: cover; transition: transform 0.6s var(--ease); }
+      .mg:hover img { transform: scale(1.08); }
+      .mg span { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 12px 9px; background: linear-gradient(180deg, transparent, #000e); font-weight: 900; font-size: 15px; }
+      @media (max-width: 560px) { .mg { width: 230px; } .mg img { width: 230px; height: 130px; } }
+      details.all { margin-top: 28px; background: #ffffff08; border: 1px solid var(--line); border-radius: 18px; }
+      details.all summary { cursor: pointer; padding: 16px 20px; font-weight: 900; font-size: 17px; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+      details.all summary::-webkit-details-marker { display: none; }
+      details.all summary::after { content: '＋'; font-size: 22px; color: var(--gold); transition: transform 0.3s; }
+      details.all[open] summary::after { transform: rotate(45deg); }
+      .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding: 0 16px 18px; }
+      @media (max-width: 1000px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
+      @media (max-width: 760px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 460px) { .gallery { grid-template-columns: 1fr; } }
+      .gallery figure { margin: 0; background: #ffffff0a; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+      .gallery img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+      .gallery figcaption { padding: 8px 12px 10px; font-size: 13.5px; line-height: 1.35; color: #c9c2e4; }
+      .gallery figcaption b { display: block; font-size: 15px; color: #fff; }
+
+      /* ---------- otros modos y extras ---------- */
+      .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 30px; }
+      @media (max-width: 760px) { .modes { grid-template-columns: 1fr; } }
+      .mode { border-radius: 18px; padding: 20px; border: 1px solid var(--line); background: linear-gradient(135deg, #ffffff0d, #ffffff03); }
+      .mode h3 { margin: 0 0 6px; font-family: Anton, Impact, sans-serif; font-weight: 400; letter-spacing: 3px; font-size: 26px; }
+      .mode.copete h3 { color: transparent; -webkit-background-clip: text; background-clip: text; background-image: linear-gradient(180deg, #fff, #ffc4c4 40%, #e10600 55%, #ff5a4a); }
+      .mode.minis h3 { color: transparent; -webkit-background-clip: text; background-clip: text; background-image: linear-gradient(180deg, #fff, #c9f7ff 40%, #00b8d4 55%, #7c4dff); }
+      .mode p { margin: 0; color: #d8d2f0; line-height: 1.5; }
+      .feats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 14px; }
+      @media (max-width: 900px) { .feats { grid-template-columns: repeat(2, 1fr); } }
+      .feat { background: #ffffff08; border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+      .feat .e { font-size: 26px; }
+      .feat b { display: block; margin: 4px 0 2px; }
+      .feat p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.4; }
+
+      /* ---------- descargar ---------- */
+      .dl-sec { padding-bottom: 40px; }
+      .dl-box { position: relative; margin-top: 34px; border-radius: 28px; overflow: hidden; padding: clamp(22px, 4vw, 44px); background: linear-gradient(180deg, #1a1046ee, #0d0826f2), url('img/leyendas/fonda-noche.jpg') center / cover; border: 1px solid #ffd54f44; box-shadow: 0 40px 100px #000c, inset 0 1px 0 #ffffff22; }
+      .dl-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 14px; }
+      @media (max-width: 900px) { .dl-grid { grid-template-columns: 1fr; } }
+      .dl { display: flex; flex-direction: column; gap: 8px; padding: 20px; border-radius: 20px; text-decoration: none; color: var(--ink); background: #ffffff0d; border: 1px solid var(--line); transition: transform 0.25s var(--ease), background 0.25s, border-color 0.25s; }
+      .dl:hover { transform: translateY(-4px); background: #ffffff16; border-color: #ffffff55; }
+      .dl .ic { font-size: 34px; }
+      .dl b { font-size: 21px; }
+      .dl p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+      .dl .go { margin-top: auto; padding-top: 6px; font-weight: 900; color: #9fc3ff; }
+      .dl.rec { background: linear-gradient(180deg, #ff5a4a, #b80f07); border-color: #ff9a8f; box-shadow: 0 6px 0 #5e0300, 0 20px 50px #ff2a1a55; }
+      .dl.rec p { color: #ffe3df; }
+      .dl.rec .go { color: #fff; }
+      .dl.rec .pill { align-self: flex-start; font-size: 12px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; background: #fff; color: #b80f07; padding: 3px 10px; border-radius: 99px; }
+      .dl-row { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-top: 18px; font-weight: 800; font-size: 14px; }
+      .dl-row .web { padding: 10px 16px; font-size: 16px; }
+      .note { color: var(--muted); font-size: 13px; font-weight: 700; margin: 12px 0 0; line-height: 1.5; }
       #dlNote { color: #81c784; }
-
-      /* compartir */
-      .share { margin-top: 24px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center; background: var(--surface); border: 1px dashed var(--line); border-radius: 16px; padding: 12px; }
-      .share b { font-size: 18px; }
-      .share .btn { flex-direction: row; font-size: 15px; padding: 8px 14px; }
+      .share { margin-top: 26px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center; }
+      .share b { font-size: 17px; }
+      .share .btn { font-size: 15px; padding: 9px 15px; }
       .btn.wa { background: #25d366; color: #fff; border-color: #7fe9a8; box-shadow: 0 4px 0 #0b6b33; }
-      .btn.wa:hover { background: #2ee673; }
+      .news { margin-top: 18px; background: #ffffff08; border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; }
+      .news h3 { margin: 0 0 6px; font-size: 17px; }
+      .news ul { margin: 0; padding-left: 20px; line-height: 1.5; color: #d8d2f0; }
 
-      /* secciones */
-      section { margin-top: 34px; }
-      section > h2 { display: flex; align-items: center; gap: 14px; font-family: Anton, Impact, sans-serif; font-weight: 400; letter-spacing: 3px; text-transform: uppercase; font-size: clamp(20px, 3vw, 26px); margin: 0 0 16px; text-align: center; }
-      section > h2::before, section > h2::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--line-strong), transparent); }
-      .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-      .feature { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
-      .feature .ico { font-size: 30px; }
-      .feature h3 { margin: 4px 0 4px; font-size: 18px; }
-      .feature p { margin: 0; color: #c3cad8; line-height: 1.4; }
-      .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-      .gallery.games { grid-template-columns: repeat(4, 1fr); }
-      @media (max-width: 1100px) { .gallery.games { grid-template-columns: repeat(3, 1fr); } }
-      .gallery figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
-      .gallery img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
-      .gallery figure { transition: transform 0.15s, border-color 0.15s; }
-      .gallery figure:hover { transform: translateY(-3px); border-color: var(--line-strong); }
-      .gallery figcaption { padding: 8px 12px 10px; font-size: 14px; line-height: 1.35; color: #c3cad8; }
-      .gallery figcaption b { display: block; font-size: 16px; color: var(--ink); }
-      .gallery figure.wide { grid-column: 1 / -1; }
-      .gallery figure.wide img { aspect-ratio: auto; object-fit: contain; background: #0b1220; }
-      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; counter-reset: s; }
-      .step { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px 14px 56px; position: relative; line-height: 1.4; }
-      .step::before { counter-increment: s; content: counter(s); position: absolute; left: 14px; top: 12px; width: 30px; height: 30px; border-radius: 50%; background: var(--red); color: #fff; font: 400 20px/30px Bangers, Impact, sans-serif; text-align: center; }
-      .news { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; }
-      .news h3 { margin: 0 0 6px; }
-      .news ul { margin: 0; padding-left: 20px; line-height: 1.45; }
-      footer { text-align: center; color: var(--muted); font-weight: 700; font-size: 14px; padding: 18px 8px 28px; }
+      /* donar */
+      .donate { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; background: linear-gradient(180deg, #ffe082, #ffb300); border: 2px solid #3e2723; border-radius: 99px; color: #2a1c10; padding: 6px 18px 6px 8px; box-shadow: 0 4px 0 #3e2723; animation: breathe 2.4s ease-in-out infinite; }
+      .donate .mug { display: grid; place-items: center; width: 40px; height: 40px; font-size: 24px; background: #fff8e1; border: 2px solid #3e2723; border-radius: 50%; animation: cheers 2.4s ease-in-out infinite; }
+      .donate b { font-family: Bangers, Impact, sans-serif; font-weight: 400; font-size: 20px; letter-spacing: 1px; display: block; line-height: 1.1; }
+      .donate small { font-size: 12px; font-weight: 800; color: #5d4037; }
+      @keyframes breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+      @keyframes cheers { 0%, 60%, 100% { transform: rotate(0); } 70% { transform: rotate(-14deg); } 80% { transform: rotate(10deg); } 90% { transform: rotate(-6deg); } }
+
+      footer { margin-top: 60px; padding: 30px 16px 40px; text-align: center; color: var(--muted); font-weight: 700; font-size: 14px; border-top: 1px solid var(--line); }
       footer a { color: #ffe082; }
 
-      @media (max-width: 900px) {
-        .hero { grid-template-columns: 1fr; }
-        .features, .gallery, .gallery.games, .steps { grid-template-columns: 1fr 1fr; }
+      /* barra fija de descarga (teléfono) */
+      .sticky { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; display: none; align-items: center; gap: 10px; padding: 10px 10px 10px 14px; border-radius: 18px; background: rgba(20, 12, 52, 0.92); border: 1px solid #ffd54f55; box-shadow: 0 14px 40px #000c; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); transform: translateY(140%); transition: transform 0.45s var(--ease); }
+      .sticky.show { transform: none; }
+      .sticky b { font-size: 14px; line-height: 1.2; }
+      .sticky small { display: block; color: var(--muted); font-weight: 800; font-size: 12px; }
+      .sticky .btn { margin-left: auto; padding: 10px 16px; font-size: 15px; white-space: nowrap; flex: none; }
+      @media (max-width: 760px) { .sticky { display: flex; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation-duration: 0.001s !important; animation-iteration-count: 1 !important; transition-duration: 0.001s !important; }
+        .marquee .track { animation: none; flex-wrap: wrap; width: auto; }
+        .rv { opacity: 1; transform: none; }
       }
-      @media (max-width: 560px) {
-        header { justify-content: center; }
-        .brand img { width: 52px; height: 52px; }
-        .features, .gallery, .gallery.games, .steps, .downloads { grid-template-columns: 1fr; }
-      }
-      .brand-sub { display: block; font-size: 0.45em; letter-spacing: 3px; color: #ffd54f; line-height: 1; }
-          /* Logo épico (igual que en el juego) */
-      .epic-h1 { margin: 0; line-height: 1; }
-      .epic-logo { --fs: clamp(40px, 7vw, 76px); display: inline-flex; flex-direction: column; align-items: center; line-height: 0.9; perspective: 600px; text-shadow: none; letter-spacing: 0; color: inherit; }
-      .epic-logo.xl { --fs: clamp(56px, 11vw, 140px); }
-      .epic-logo.sm { --fs: 30px; }
-      .epic-main {
-        display: grid; font-family: Anton, Impact, sans-serif; font-size: var(--fs); letter-spacing: 0.04em; white-space: nowrap;
-        transform: rotateX(16deg) scaleY(1.08); transform-origin: 50% 100%;
-        filter: drop-shadow(0 0 calc(var(--fs) * 0.14) #ff6a0070);
-      }
-      .epic-logo .epic-main > span { grid-area: 1 / 1; }
-      /* relieve: contorno oscuro + extrusión hacia abajo (detrás) */
-      .epic-logo .epic-back {
-        color: #3a1203; -webkit-text-stroke: calc(var(--fs) * 0.05) #1e0801; paint-order: stroke fill;
-        text-shadow: 0 2px 0 #6b2a06, 0 4px 0 #5b1f05, 0 6px 0 #4a1904, 0 8px 0 #3a1203, 0 calc(var(--fs) * 0.14) calc(var(--fs) * 0.2) #000d;
-      }
-      /* metal dorado (adelante) */
-      .epic-logo .epic-front {
-        color: transparent; -webkit-background-clip: text; background-clip: text;
-        background-image: linear-gradient(180deg, #fffdf2 0%, #ffe7a0 22%, #f6b600 46%, #8a4a00 50%, #c77d00 56%, #ffd447 78%, #fff6cf 100%);
-      }
-      /* brillo que recorre las letras */
-      .epic-logo .epic-shine {
-        color: transparent; -webkit-background-clip: text; background-clip: text;
-        background-image: linear-gradient(105deg, transparent 42%, #ffffffe6 50%, transparent 58%); background-size: 300% 100%;
-        animation: epic-shine 4.5s 0.8s ease-in-out infinite;
-      }
-      @keyframes epic-shine { 0% { background-position: 120% 0; } 35%, 100% { background-position: -40% 0; } }
-      .epic-sub { display: flex; align-items: center; gap: calc(var(--fs) * 0.14); margin-top: calc(var(--fs) * 0.1); }
-      .epic-sub i { display: block; width: calc(var(--fs) * 0.9); height: calc(var(--fs) * 0.06); border-radius: 2px; background: linear-gradient(90deg, transparent, #d50000 30%, #ff5252 70%, #ffd54f); box-shadow: 0 0 10px #ff1744aa; }
-      .epic-sub i:last-child { transform: scaleX(-1); }
-      .epic-logo .epic-sub span, .mode .epic-sub span {
-        font-family: Anton, Impact, sans-serif; font-size: calc(var(--fs) * 0.32); letter-spacing: 0.32em; margin-right: -0.32em; white-space: nowrap;
-        color: transparent; -webkit-background-clip: text; background-clip: text;
-        background-image: linear-gradient(180deg, #ffffff 0%, #ffc4c4 40%, #e10600 52%, #ff5a4a 100%);
-        filter: drop-shadow(0 2px 0 #3a0000) drop-shadow(0 0 8px #ff174488);
-      }
-      .epic-logo.sm .epic-sub { margin-top: 2px; }
-      .epic-logo.sm .epic-sub i { display: none; }
-      .epic-logo.sm .epic-main { transform: none; }
-      /* Logos de los modos (iguales que en el juego) */
-      .modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 18px; }
-      @media (max-width: 760px) { .modes { grid-template-columns: 1fr; } }
-      .mode .epic-sub.minis i { background: linear-gradient(90deg, transparent, #7c4dff 30%, #00e5ff 70%, #b2ff59); box-shadow: 0 0 10px #00e5ffaa; }
-      .mode .epic-sub.minis span { background-image: linear-gradient(180deg, #ffffff 0%, #c9f7ff 40%, #00b8d4 52%, #7c4dff 100%); filter: drop-shadow(0 2px 0 #1a0a4a) drop-shadow(0 0 8px #00e5ff88); }
-      .mode { --fs: 58px; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 12px; border-radius: 16px; background: #0003; border: 2px solid #fff2; text-align: center; }
-      .mode p { margin: 0; font-size: 14px; opacity: 0.85; }
-      .mode .epic-sub { margin-top: 0; }
-      .mode .epic-sub i { width: 36px; }
-      .legend-logo { --ls: calc(var(--fs) * 0.42); display: flex; align-items: center; justify-content: center; gap: calc(var(--ls) * 0.35); }
-      .legend-logo span {
-        font-family: 'Cinzel Decorative', Georgia, serif; font-weight: 900; font-size: var(--ls); letter-spacing: 0.08em; line-height: 1.1; white-space: nowrap;
-        color: transparent; -webkit-background-clip: text; background-clip: text;
-        background-image: linear-gradient(180deg, #fffbe6 0%, #ffe082 30%, #ffb300 52%, #a86400 60%, #ffd54f 82%, #fff3c4 100%), linear-gradient(105deg, transparent 40%, #fff 50%, transparent 60%);
-        background-size: 100% 100%, 300% 100%; background-blend-mode: screen;
-        -webkit-text-stroke: calc(var(--ls) * 0.025) #5a3300;
-        animation: legend-glow 2.6s ease-in-out infinite, legend-shine 4s 0.5s ease-in-out infinite;
-      }
-      .legend-logo i { font-style: normal; color: #fff3b0; font-size: calc(var(--ls) * 0.55); text-shadow: 0 0 6px #ffd54f, 0 0 14px #ff9800; animation: legend-twinkle 1.6s ease-in-out infinite; }
-      .legend-logo i:last-child { animation-delay: 0.8s; }
-      @keyframes legend-glow { 0%, 100% { filter: drop-shadow(0 2px 0 #3a1d00) drop-shadow(0 0 6px #ffb30088); } 50% { filter: drop-shadow(0 2px 0 #3a1d00) drop-shadow(0 0 16px #ffd54f) drop-shadow(0 0 30px #ff8f00aa); } }
-      @keyframes legend-shine { 0% { background-position: 0 0, 130% 0; } 40%, 100% { background-position: 0 0, -40% 0; } }
-      @keyframes legend-twinkle { 0%, 100% { opacity: 0.5; transform: scale(0.8) rotate(0deg); } 50% { opacity: 1; transform: scale(1.15) rotate(45deg); } }
     </style>
   </head>
   <body>
-    <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="wrap">
-      <main class="card">
-        <header>
-          <a class="brand" href="./">
-            <img src="icon.png" alt="" />
-            <div>
-              <h1 class="epic-h1"><div class="epic-logo" role="img" aria-label="Chilean Party"><div class="epic-main" aria-hidden="true"><span class="epic-back">CHILEAN PARTY</span><span class="epic-front">CHILEAN PARTY</span><span class="epic-shine">CHILEAN PARTY</span></div></div></h1>
-              <p>El juego de tablero gratis para armar la previa con tus amigos: dados, minijuegos y puras risas.</p>
-            </div>
-          </a>
-          <a class="donate" href="https://paypal.me/scondeza" target="_blank" rel="noreferrer" title="Si te gustó el juego, invítame una chela (PayPal)">
-            <span class="mug" aria-hidden="true">🍺</span>
-            <span><b>Invítame una chela</b><small>Donar con PayPal</small></span>
-          </a>
-        </header>
+    <!-- barra de arriba -->
+    <nav class="nav" id="nav">
+      <a class="brand" href="#top"><img src="icon.png" alt="" /><b>CHILEAN PARTY</b></a>
+      <div class="links">
+        <a href="#intro">La intro</a>
+        <a href="#fonda">La fonda</a>
+        <a href="#jefes">Jefes</a>
+        <a href="#personajes">Personajes</a>
+        <a href="#minijuegos">Minijuegos</a>
+      </div>
+      <a class="btn main cta" href="#descargar">⬇️ Descargar</a>
+    </nav>
 
-        <div class="hero">
-          <img class="shot" src="img/tablero.jpg" alt="El tablero 3D de Chilean Party con las fichas, las casillas y el mapa de Chile" />
-          <div class="pitch">
-            <h2 class="bangers">El tablero 3D del carrete, con cartas bien chilenas</h2>
-            <p>Un <b>party game gratis de temática chilena</b> para jugar con amigos: lanza el dado, cae en <b>Yo nunca</b>, <b>Karaoke</b> o <b>Cultura chupística</b>, y compitan en 42 minijuegos. Jueguen online por P2P, en un solo PC o desde el celular.</p>
-            <div class="tags">
-              <span class="tag">🎮 42 minijuegos</span>
-              <span class="tag">👥 2 a 8 jugadores</span>
-              <span class="tag">🎭 37 personajes</span>
-              <span class="tag">🌐 Online sin servidor</span>
-              <span class="tag">📱 También en el celular</span>
-              <span class="tag">🕹️ Control de Xbox</span>
-              <span class="tag">🆓 Gratis</span>
-            </div>
-            <div class="downloads">
-              <a id="dlSetup" class="btn main" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">
-                ⬇️ Descargar para Windows<small>Instalador · se actualiza solo · recomendado</small>
-              </a>
-              <a id="dlPortable" class="btn gold" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">
-                🎒 Portable<small>Un solo .exe, sin instalar</small>
-              </a>
-              <a class="btn" href="jugar/">🌐 Jugar en el navegador<small>PC o celular, sin descargar</small></a>
-            </div>
-            <div class="alt-links">
-              <a id="dlLinux" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">🐧 Linux / Steam Deck (AppImage)</a>
-              <a href="https://github.com/sebacondeza/macacangi-releases/releases">Todas las versiones</a>
-            </div>
-            <p class="note"><span id="ver">Windows 10/11 · Linux</span> · +18: es un juego para tomar. Toma con responsabilidad.</p>
-            <p id="dlNote" class="note" hidden>✅ La descarga empezó. Si Windows avisa que es una app poco común, toca <b>Más información → Ejecutar de todas formas</b>.</p>
+    <!-- portada -->
+    <header class="hero" id="top">
+      <div class="slides" id="slides" aria-hidden="true">
+        <div style="background-image: url('img/leyendas/hero-noche.jpg')"></div>
+        <div style="background-image: url('img/leyendas/hero-epico.jpg')"></div>
+        <div style="background-image: url('img/leyendas/hero-dia.jpg')"></div>
+        <div style="background-image: url('img/leyendas/hero-kingegg.jpg')"></div>
+      </div>
+      <canvas id="sparks" aria-hidden="true"></canvas>
+      <svg class="garland" id="garland" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="hero-inner">
+        <span class="kicker"><i></i>Modo nuevo · Gratis</span>
+        <h1 style="margin: 0">
+          <div class="epic-logo" role="img" aria-label="Chilean Party">
+            <div class="epic-main" aria-hidden="true"><span class="epic-back">CHILEAN PARTY</span><span class="epic-front">CHILEAN PARTY</span><span class="epic-shine">CHILEAN PARTY</span></div>
+          </div>
+          <div class="legend" role="img" aria-label="Leyendas"><b></b><i>✦</i><span>LEYENDAS</span><i>✦</i><b></b></div>
+        </h1>
+        <p class="tagline">La fonda abre a <b>mediodía</b>. Junta chauchas, compra <b>gaviotas de oro</b>, sobrevive a tus amigos… y a <b>medianoche</b> el jefe final los está esperando.</p>
+        <div class="hero-ctas">
+          <a class="btn main" data-asset="setup" href="https://github.com/sebacondeza/macacangi-releases/releases/latest"><span class="col">⬇️ Descargar para Windows<small>Gratis · se actualiza solo</small></span></a>
+          <a class="btn" href="jugar/"><span class="col">🌐 Jugar en el navegador<small>PC o celular, sin instalar</small></span></a>
+        </div>
+        <p class="hero-note"><span class="ver">Windows 10/11 · Linux · Navegador</span> · 2 a 8 jugadores · +18</p>
+      </div>
+      <div class="dots-hero" id="heroDots"></div>
+      <div class="scroll-hint" aria-hidden="true"></div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <div class="stats">
+          <div class="stat rv"><b data-count="45">45</b><span>minijuegos</span></div>
+          <div class="stat rv" style="--d: 0.08s"><b data-count="37">37</b><span>personajes</span></div>
+          <div class="stat rv" style="--d: 0.16s"><b data-count="25">25</b><span>objetos</span></div>
+          <div class="stat rv" style="--d: 0.24s"><b data-count="3">3</b><span>jefes finales</span></div>
+          <div class="stat rv" style="--d: 0.32s"><b data-count="8">8</b><span>jugadores online</span></div>
+        </div>
+      </div>
+
+      <!-- intro -->
+      <section id="intro">
+        <div class="wrap">
+          <div class="center rv">
+            <span class="eyebrow">Cada partida parte con su película</span>
+            <h2 class="title">Una intro que <em>nunca es igual</em></h2>
+            <p class="lead">Tus personajes llegan a la fonda, pelan, se pican y se tiran tallas con sus propias voces. Hasta que aparece el jefe final a amenazarlos. Los diálogos cambian en cada partida y el orden de los turnos se decide ahí mismo, con un dado y con el corazón.</p>
+          </div>
+          <div class="cine rv zoom" id="cine" title="Toca para avanzar">
+            <span class="tag">▶ INTRO DE LEYENDAS</span>
+            <img src="img/leyendas/intro-1.jpg" alt="Los jugadores llegan a la Fonda Leyendas" class="on" />
+            <img src="img/leyendas/intro-2.jpg" alt="Diálogo entre los personajes HD paseando por la fonda" loading="lazy" />
+            <img src="img/leyendas/intro-3.jpg" alt="Los personajes recorren la fonda frente al escenario" loading="lazy" />
+            <img src="img/leyendas/intro-4.jpg" alt="King Egg aparece y amenaza a los jugadores" loading="lazy" />
+            <img src="img/leyendas/intro-5.jpg" alt="Los jugadores discuten quién va primero" loading="lazy" />
+            <img src="img/leyendas/intro-6.jpg" alt="Pantalla dividida épica con todos los jugadores" loading="lazy" />
+            <img src="img/leyendas/intro-7.jpg" alt="Cada jugador grita su frase antes de partir" loading="lazy" />
+            <div class="cap"><span id="cineCap"></span></div>
+            <div class="bar" id="cineBar"></div>
+          </div>
+          <div class="intro-points">
+            <div class="ip rv"><b>🎙️ Diálogos con voz</b>Cada personaje tiene sus frases y su forma de hablar. La intro evita repetir lo que ya escuchaste.</div>
+            <div class="ip rv" style="--d: 0.1s"><b>👑 El jefe se presenta</b>King Egg, Claudio Baile o Don Francisco llegan con su música propia a dejar claro quién manda.</div>
+            <div class="ip rv" style="--d: 0.2s"><b>⚡ Pantalla dividida</b>Todos los jugadores en cuadro, gritando su frase antes de tirar el dado del orden.</div>
           </div>
         </div>
+      </section>
 
-        <div class="share">
-          <b>📣 Compártelo con tu grupo:</b>
-          <a class="btn wa" id="wa" href="#" target="_blank" rel="noreferrer">💬 WhatsApp</a>
-          <button class="btn" id="copy" type="button">📋 Copiar link</button>
-          <button class="btn" id="native" type="button" hidden>📤 Compartir…</button>
-        </div>
-
-        <section>
-          <h2>¿Qué trae?</h2>
-          <div class="modes">
-            <div class="mode"><div class="epic-sub" role="img" aria-label="Copeteverse"><i></i><span>COPETEVERSE</span><i></i></div><p>🍻 Juego de tragos: tablero hasta el final, casillas de castigo y minijuegos entre rondas.</p></div>
-            <div class="mode"><div class="legend-logo" role="img" aria-label="Leyendas"><i>✦</i><span>LEYENDAS</span><i>✦</i></div><p>👑 Modo tablero: chauchas, zonas, cofre y batalla final contra el jefe. Configura qué objetos estarán disponibles, también en salas P2P.</p></div>
-            <div class="mode"><div class="epic-sub minis" role="img" aria-label="Minijuegos"><i></i><span>MINIJUEGOS</span><i></i></div><p>🎡 Sin tablero: la ruleta elige el minijuego y cada victoria te sube en tu pedestal. Partidas de 5, 10 o 15 minijuegos.</p></div>
+      <!-- la fonda -->
+      <section id="fonda">
+        <div class="wrap">
+          <div class="split2">
+            <div class="rv">
+              <span class="eyebrow">Tablero 3D de la fonda</span>
+              <h2 class="title">Del mediodía <em>a la medianoche</em></h2>
+              <p class="lead">El tablero es una fonda completa: ramadas, escenario, baños con fila, juegos criollos, carretas y caminos por el potrero. Con cada ronda el cielo pasa del sol al atardecer y a la noche, y se prenden los faroles.</p>
+              <ul class="checks">
+                <li><span>🪙</span><div><b>Chauchas y zonas.</b> Junta monedas en las casillas y captura zonas para cobrarle peaje a los demás.</div></li>
+                <li><span>🕊️</span><div><b>Gaviotas de oro.</b> Llega al cofre y compra gaviotas. Gana el que tenga más al final.</div></li>
+                <li><span>🎲</span><div><b>Tú eliges las reglas.</b> 8, 12 o 16 rondas, el rango del dado, el jefe y qué objetos salen en la tienda. Online lo decide el anfitrión.</div></li>
+              </ul>
+            </div>
+            <div class="compare rv zoom" id="compare" style="--x: 50%">
+              <img src="img/leyendas/fonda-dia.jpg" alt="La fonda de día" loading="lazy" />
+              <img class="top" src="img/leyendas/fonda-noche.jpg" alt="La misma fonda a medianoche con los faroles prendidos" loading="lazy" />
+              <span class="lbl l">Ronda 1</span><span class="lbl r">Última ronda</span>
+              <div class="handle"></div>
+              <input type="range" min="0" max="100" value="50" aria-label="Comparar la fonda de día y de noche" />
+            </div>
           </div>
-          <div class="features">
-            <div class="feature"><div class="ico">🎲</div><h3>Tablero 3D a la chilena</h3><p>Entre 50 y 100 casillas y dado a elección (con cero, D8, D10, D12 o D20): Yo nunca, Karaoke, Cultura chupística, Ejercicio, VS, Bombal, Desastre natural y más. El orden se decide con un dado. Personalízalas con tus propias imágenes.</p></div>
-            <div class="feature"><div class="ico">👑</div><h3>Modo Leyendas configurable</h3><p>Tablero de La Fonda con chauchas, zonas, cofre, gaviotas de oro, eventos nuevos y un cielo que pasa del día al atardecer y a la medianoche con las rondas, que parte con su propia cinemática de presentación. Elige el rango del dado, el jefe (Claudio Baile, King Egg o Don Francisco) y habilita solo los objetos que quieras en la tienda, los regalos y los premios. En online P2P lo configura el anfitrión para todos.</p></div>
-            <div class="feature"><div class="ico">🎮</div><h3>42 minijuegos</h3><p>Batalla de gallos en el escenario, batalla de aura, baile con Los Prisioneros y La Ley, Pictionary en la sala de clases, karts por Santiago y Concepción, haciendo la cimarra, tejo en la fonda, balaceras, La Pulenta, Black Jack con naipes chilenos… y se suman más.</p></div>
-            <div class="feature"><div class="ico">🌐</div><h3>Online P2P sin servidor</h3><p>Crea una sala y tus amigos entran con un código de 4 letras, cada uno desde su casa. Conexión directa entre jugadores, sin abrir puertos. Contraseña opcional.</p></div>
-            <div class="feature"><div class="ico">🖥️</div><h3>O en un solo PC</h3><p>Pónganlo en la tele y se pasan el turno. Funciona sin internet.</p></div>
-            <div class="feature"><div class="ico">🤖</div><h3>Juega contra la CPU</h3><p>¿Faltan amigos? Agrega CPUs en Fácil, Medio, Difícil o Imposible, en Copeteverse, Leyendas y Minijuegos, en un PC u online, y también en Probar minijuegos. Tiran el dado, usan objetos y juegan de verdad 20 minijuegos.</p></div>
-            <div class="feature"><div class="ico">🕹️</div><h3>Con control de Xbox</h3><p>Minijuegos a pantalla completa con sala de espera, reglas y controles a la vista. Enchufa tus controles: en un PC, cada control maneja a su jugador.</p></div>
-            <div class="feature"><div class="ico">📱</div><h3>Desde el celular</h3><p>Entra a una sala desde el navegador del teléfono: joysticks y botones táctiles en cada minijuego, pensados para jugar con la mano derecha.</p></div>
-            <div class="feature"><div class="ico">🎵</div><h3>Música por partida y minijuego</h3><p>Elige la música del tablero y escucha temas propios durante los minijuegos. Ajusta por separado el volumen de la música, los efectos y las casillas.</p></div>
-            <div class="feature"><div class="ico">🎬</div><h3>Escenarios nuevos con cinemática</h3><p>Karts de competición, el Casino de Viña, el lote baldío, la fonda, el pasaje y el desierto, hechos en 3D con más detalle. Cada uno se presenta con una cinemática antes de jugar.</p></div>
-            <div class="feature"><div class="ico">🏆</div><h3>Premiación en 3D</h3><p>Después de cada minijuego, podio en HD con objetos según el lugar, gaviotas de trofeo y el castigo para el último. Con «Ver detalles» revisas los puntajes de cada uno.</p></div>
-            <div class="feature"><div class="ico">👀</div><h3>Modo espectador</h3><p>Para transmitir en Discord sin mostrar las cartas ni los secretos de nadie.</p></div>
-            <div class="feature"><div class="ico">🔄</div><h3>Siempre al día</h3><p>La app se actualiza sola con cada versión nueva. Tú solo juega.</p></div>
-          </div>
-        </section>
 
-        <section>
-          <h2>Los minijuegos</h2>
-          <div class="gallery games">
-            <figure><a href="img/kingegg.jpg" target="_blank"><img src="img/kingegg.jpg" alt="Batalla contra King Egg" loading="lazy" width="1280" height="720" /></a><figcaption><b>🥚 Batalla contra King Egg</b>Jefe final estilo souls: rómpele la cáscara entre todos esquivando sus rodadas, saltos y la corona.</figcaption></figure>
-            <figure><a href="img/huevo.jpg" target="_blank"><img src="img/huevo.jpg" alt="Rompe el huevo" loading="lazy" width="1280" height="720" /></a><figcaption><b>🥚 Rompe el huevo</b>Duelo contra King Egg en su casilla: 60 segundos para romperle toda la cáscara esquivando sus rodadas y saltos.</figcaption></figure>
-            <figure><a href="img/claudio.jpg" target="_blank"><img src="img/claudio.jpg" alt="Batalla contra Claudio Baile" loading="lazy" width="1280" height="720" /></a><figcaption><b>👑 Batalla contra Claudio Baile</b>Jefe final en la disco: todos bailan contra él con flechas y la barra muestra quién va ganando.</figcaption></figure>
-            <figure><a href="img/millonario.jpg" target="_blank"><img src="img/millonario.jpg" alt="¿Quién quiere ser millonario?" loading="lazy" width="1280" height="720" /></a><figcaption><b>💰 ¿Quién quiere ser millonario?</b>Un set renovado donde Don Francisco, ahora en HD, te hace 12 preguntas con 50:50, llamada a un amigo y el público.</figcaption></figure>
-            <figure><a href="img/pichulomon.jpg" target="_blank"><img src="img/pichulomon.jpg" alt="PokeBox" loading="lazy" width="1280" height="720" /></a><figcaption><b>📦 PokeBox</b>Torneo de PokeBoxes por turnos: el Profesor Salmón te da tus 2 PokeBoxes chilenas y, con Quelte Quelte de réferi, luchas, usas la mochila o cambias desde un menú al estilo de los juegos antiguos.</figcaption></figure>
-            <figure><a href="img/chacal.jpg" target="_blank"><img src="img/chacal.jpg" alt="El Chacal de la Trompeta" loading="lazy" width="1280" height="720" /></a><figcaption><b>🎺 El Chacal de la Trompeta</b>Concurso de canto: sigue la melodía o el Chacal toca la trompeta y ¡FUERAAA!</figcaption></figure>
-            <figure><a href="img/canto.jpg" target="_blank"><img src="img/canto.jpg" alt="Batalla de gallos" loading="lazy" width="1280" height="720" /></a><figcaption><b>🎤 Batalla de gallos</b>Duelo de canto por turnos en el escenario, con las chicas Yeye bailando arriba de los parlantes. La barra se va hacia el que canta mejor.</figcaption></figure>
-            <figure><a href="img/aura.jpg" target="_blank"><img src="img/aura.jpg" alt="Batalla de aura" loading="lazy" width="1280" height="720" /></a><figcaption><b>⚡ Batalla de aura</b>Carga un aura de fuego estilo anime y choca rayos en el desierto de Atacama.</figcaption></figure>
-            <figure><a href="img/baile.jpg" target="_blank"><img src="img/baile.jpg" alt="Baile en la disco" loading="lazy" width="1280" height="720" /></a><figcaption><b>💃 Baile en la disco</b>Flechas al ritmo de la canción (corta o completa) con DJ, láseres y público que celebra o abuchea según cómo bailes.</figcaption></figure>
-            <figure><a href="img/cimarra.jpg" target="_blank"><img src="img/cimarra.jpg" alt="Haciendo la cimarra" loading="lazy" width="1280" height="720" /></a><figcaption><b>🎒 Haciendo la cimarra</b>1 contra todos: escápate del colegio por una de las 3 salidas sin que te pille el inspector.</figcaption></figure>
-            <figure><a href="img/tira.jpg" target="_blank"><img src="img/tira.jpg" alt="Tirar la cuerda" loading="lazy" width="1280" height="720" /></a><figcaption><b>🪢 Tirar la cuerda</b>Al ritmo del bombo, por equipos y sobre un pozo de barro.</figcaption></figure>
-            <figure><a href="img/pictionary.jpg" target="_blank"><img src="img/pictionary.jpg" alt="Pictionary chileno" loading="lazy" width="1280" height="720" /></a><figcaption><b>🎨 Pictionary chileno</b>En la sala de clases: uno dibuja una palabra bien chilena y los demás adivinan.</figcaption></figure>
-            <figure><a href="img/kart-santiago.jpg" target="_blank"><img src="img/kart-santiago.jpg" alt="Kart Santiaguino" loading="lazy" width="1280" height="720" /></a><figcaption><b>🚕 Kart Santiaguino</b>Por Santiago: Templo Votivo, Estación Central, Costanera, La Moneda y el Mapocho.</figcaption></figure>
-            <figure><a href="img/kart-concepcion.jpg" target="_blank"><img src="img/kart-concepcion.jpg" alt="Kart Penquista" loading="lazy" width="1280" height="720" /></a><figcaption><b>🏎️ Kart Penquista</b>En karts de competición por el puente Llacolén, con empanadas voladoras, completos teledirigidos y cóndores.</figcaption></figure>
-            <figure><a href="img/balacera-estacion.jpg" target="_blank"><img src="img/balacera-estacion.jpg" alt="Balacera en Estación Central" loading="lazy" width="1280" height="720" /></a><figcaption><b>🚂 Balacera en Estación Central</b>Todos contra todos bajo la nave de fierro, entre trenes de EFE.</figcaption></figure>
-            <figure><a href="img/metro.jpg" target="_blank"><img src="img/metro.jpg" alt="Balacera en el Metro" loading="lazy" width="1280" height="720" /></a><figcaption><b>🔫 Balacera en el Metro</b>Todos contra todos en Baquedano (sin pasar la Bip).</figcaption></figure>
-            <figure><a href="img/pulenta.jpg" target="_blank"><img src="img/pulenta.jpg" alt="La Pulenta" loading="lazy" width="1280" height="720" /></a><figcaption><b>🃏 La Pulenta</b>Cartas bien chilenas en la mesa de la abuela: vino, choclo, palta y mar.</figcaption></figure>
-            <figure><a href="img/blackjack.jpg" target="_blank"><img src="img/blackjack.jpg" alt="Black Jack" loading="lazy" width="1280" height="720" /></a><figcaption><b>♠️ Black Jack</b>Una mano contra la casa en el Casino de Viña, con naipes curaos de copihues, empanadas, huasos y chinas.</figcaption></figure>
-            <figure><a href="img/cachipun.jpg" target="_blank"><img src="img/cachipun.jpg" alt="Cachipún" loading="lazy" width="1280" height="720" /></a><figcaption><b>✊ Cachipún</b>Piedra, papel o tijera contra todos a la vez, con las manos al centro.</figcaption></figure>
-            <figure><a href="img/pong.jpg" target="_blank"><img src="img/pong.jpg" alt="Pong por ejes" loading="lazy" width="1280" height="720" /></a><figcaption><b>🏓 Pong por ejes</b>Cada uno defiende su lado: cancha, triángulo o cuadrado. El último en pie gana.</figcaption></figure>
-            <figure><a href="img/impostor.jpg" target="_blank"><img src="img/impostor.jpg" alt="El Impostor" loading="lazy" width="1280" height="720" /></a><figcaption><b>🕵️ El Impostor</b>Todos tienen la palabra menos uno. A votar quién anda perdido.</figcaption></figure>
-            <figure><a href="img/chismosos.jpg" target="_blank"><img src="img/chismosos.jpg" alt="Chismosos del pasaje" loading="lazy" width="1280" height="720" /></a><figcaption><b>🧹 Chismosos del pasaje</b>Sal a "barrer" para pelar la pelea sin que te pillen.</figcaption></figure>
-            <figure><a href="img/copiar.jpg" target="_blank"><img src="img/copiar.jpg" alt="Copiar en la prueba" loading="lazy" width="1280" height="720" /></a><figcaption><b>📱 Copiar en la prueba</b>Copia del celu mientras la profe escribe… y que no se dé vuelta.</figcaption></figure>
-            <figure><a href="img/sastreria.jpg" target="_blank"><img src="img/sastreria.jpg" alt="Sastrería de la Fonda" loading="lazy" width="1280" height="720" /></a><figcaption><b>🧵 Sastrería de la Fonda</b>Mide, corta, cose y plancha un poncho chilote, traje de huaso o vestido de china.</figcaption></figure>
-            <figure><a href="img/cocina.jpg" target="_blank"><img src="img/cocina.jpg" alt="Cocinería El Curao" loading="lazy" width="1280" height="720" /></a><figcaption><b>🍳 Cocinería El Curao</b>Escribe los ingredientes del completo, la empanada y el pastel de choclo.</figcaption></figure>
-            <figure><a href="img/cuerda.jpg" target="_blank"><img src="img/cuerda.jpg" alt="Corta la cuerda" loading="lazy" width="1280" height="720" /></a><figcaption><b>✂️ Corta la cuerda</b>Que el huesillo caiga justo en el vaso de mote con huesillo.</figcaption></figure>
-            <figure><a href="img/tejo.jpg" target="_blank"><img src="img/tejo.jpg" alt="Tejo en la fonda" loading="lazy" width="1280" height="720" /></a><figcaption><b>🥏 Tejo en la fonda</b>Chuzazo sobre la lienza: 5 puntos. Ojo con el viento.</figcaption></figure>
-            <figure><a href="img/papas.jpg" target="_blank"><img src="img/papas.jpg" alt="La bolsa de papitas" loading="lazy" width="1280" height="720" /></a><figcaption><b>🥔 La bolsa de papitas</b>Junta un puñado sin que te pique el ají… y saca la mano antes de que llegue la mamá.</figcaption></figure>
-            <figure><a href="img/bomba.jpg" target="_blank"><img src="img/bomba.jpg" alt="Entregar la bomba" loading="lazy" width="1280" height="720" /></a><figcaption><b>💣 Entregar la bomba</b>Escribe la palabra y pásala altiro. Cero lealtad.</figcaption></figure>
-            <figure><a href="img/botones.jpg" target="_blank"><img src="img/botones.jpg" alt="Botón bomba" loading="lazy" width="1280" height="720" /></a><figcaption><b>🔴 Botón bomba</b>Un botón por jugador y uno esconde la bomba. ¿Cuál aprietas?</figcaption></figure>
-            <figure><a href="img/duelo.jpg" target="_blank"><img src="img/duelo.jpg" alt="Duelo de huasos" loading="lazy" width="1280" height="720" /></a><figcaption><b>🤠 Duelo de huasos</b>Cuando el juez baje el pañuelo, ¡aprieta! Si te adelantas, quedas como pollo.</figcaption></figure>
-            <figure><a href="img/sacos.jpg" target="_blank"><img src="img/sacos.jpg" alt="Carrera de sacos" loading="lazy" width="1280" height="720" /></a><figcaption><b>🥔 Carrera de sacos</b>Machaca tu tecla como si se acabara la chicha.</figcaption></figure>
-            <figure><a href="img/luzverde.jpg" target="_blank"><img src="img/luzverde.jpg" alt="Luz verde, luz roja" loading="lazy" width="1280" height="720" /></a><figcaption><b>🚦 Luz verde, luz roja</b>Corre con luz verde y quédate como estatua con luz roja.</figcaption></figure>
-            <figure><a href="img/colectivo.jpg" target="_blank"><img src="img/colectivo.jpg" alt="Esperando el colectivo" loading="lazy" width="1280" height="720" /></a><figcaption><b>🚕 Esperando el colectivo</b>Hazle señas machacando el botón. El último se queda… y lo asaltan.</figcaption></figure>
-            <figure><a href="img/palomas.jpg" target="_blank"><img src="img/palomas.jpg" alt="Alimentar palomas" loading="lazy" width="1280" height="720" /></a><figcaption><b>🕊️ Alimentar palomas</b>3 palomas por jugador, y una puede volverse dorada (3 puntos).</figcaption></figure>
-            <figure><a href="img/platanos.jpg" target="_blank"><img src="img/platanos.jpg" alt="Chauchas en el lote" loading="lazy" width="1280" height="720" /></a><figcaption><b>🪙 Chauchas en el lote</b>En el lote baldío: salta por llantas y tubos de cemento, junta chauchas y aturde a los demás para que boten las suyas.</figcaption></figure>
-            <figure><a href="img/golf.jpg" target="_blank"><img src="img/golf.jpg" alt="Mini golf chileno" loading="lazy" width="1280" height="720" /></a><figcaption><b>⛳ Mini golf chileno</b>De La Moneda a Rapa Nui, esquivando moais.</figcaption></figure>
-            <figure><a href="img/cronometro.jpg" target="_blank"><img src="img/cronometro.jpg" alt="Cronómetro ciego" loading="lazy" width="1280" height="720" /></a><figcaption><b>⏱️ Cronómetro ciego</b>Detén el reloj justo en 10 segundos… pero a los 1.5 s se esconde y quedas a pura fe.</figcaption></figure>
-            <figure><a href="img/dactilografo.jpg" target="_blank"><img src="img/dactilografo.jpg" alt="Dactilógrafo" loading="lazy" width="1280" height="720" /></a><figcaption><b>⌨️ Dactilógrafo</b>Escribe el texto lo más rápido que puedas en la oficina, sin faltas que la profe está mirando.</figcaption></figure>
-            <figure><a href="img/dibujo.jpg" target="_blank"><img src="img/dibujo.jpg" alt="Copia el dibujo" loading="lazy" width="1280" height="720" /></a><figcaption><b>✏️ Copia el dibujo</b>En la galería: copia el dibujo chileno lo más parecido posible en 25 segundos.</figcaption></figure>
-            <figure><a href="img/saltar.jpg" target="_blank"><img src="img/saltar.jpg" alt="Saltar la cuerda" loading="lazy" width="1280" height="720" /></a><figcaption><b>🪢 Saltar la cuerda</b>Salta justo cuando pase la cuerda, como en el recreo. Cada vez va más rápido.</figcaption></figure>
-            <figure><a href="img/laberinto.jpg" target="_blank"><img src="img/laberinto.jpg" alt="Laberinto del viñedo" loading="lazy" width="1280" height="720" /></a><figcaption><b>🍇 Laberinto del viñedo</b>Un laberinto de parras distinto cada vez, tapado por la neblina y con barro que te frena. Hay una sola salida: corta las parras con serruchos y pégale a los demás para quitarles el suyo.</figcaption></figure>
-            <figure><a href="img/trauco.jpg" target="_blank"><img src="img/trauco.jpg" alt="El Trauco: La última cosecha" loading="lazy" width="1280" height="720" /></a><figcaption><b>🪓 El Trauco: La última cosecha</b>Jefe final de terror en primera persona en Chiloé: lluvia, barro y algo que los observa entre los árboles. Exploren con linterna, abran puertas y encuentren la salida a tiempo.</figcaption></figure>
-          </div>
-        </section>
-
-        <section>
-          <h2>37 personajes animados y sorpresas en cada turno</h2>
-          <div class="gallery">
-            <figure class="wide"><a href="img/personajes.jpg" target="_blank"><img src="img/personajes.jpg" alt="Los personajes del juego en grupo: Chocman, Moai, Mote con huesillo, Empanada, Completo, Huaso, Terremoto, Ají, gatos, Don Graf, Nalcaman, Vampiro de Talca, Doctor Parecido, Chilectrín, Popín, Jurelsín, Cóndor, Copihue, Humita, O'Higgins, Arturo Prat y más" loading="lazy" width="1516" height="352" /></a><figcaption><b>🎭 Elige tu personaje</b>37 personajes 3D que caminan, bailan, celebran, lloran y se caen: Sonia, Niku, Nea y la nueva Violeta en el estilo HD, Chocman, el Moai, el mote con huesillo, la empanada, el completo, el huaso, el terremoto, el ají, los gatos, Don Graf, Nalcaman, el Vampiro de Talca, el Doctor Parecido, el minero, Chilectrín, la gotita de gas, Renacín, Teletín, los bichitos del banco, Popín, Jurelsín, Prontín, el cóndor, El Epidemia, el indio pícaro, el copihue, la humita, O'Higgins, Arturo Prat, Piñera y Lindorfo. Sonia, Nea, Piñera, Chocman, Nalcaman, Popín, El Epidemia, el huaso, el copihue, los gatos y el Doctor Parecido ya vienen remodelados en HD. Se eligen desde una grilla con la cara de cada uno: al tocarlo aparece de cuerpo entero con su frase, se tiñe con tu color y los que nadie elige aparecen de público en los minijuegos.</figcaption></figure>
-            <figure><a href="img/evento.jpg" target="_blank"><img src="img/evento.jpg" alt="El Pudú del Destino entrega un cohete" loading="lazy" /></a><figcaption><b>🦌 Eventos al inicio del turno</b>El Pudú del Destino te regala un cohete, te cae un meteoro, te funa el abogado, te atrasan los mormones, pasa el viejo del saco… ahora todos en 3D.</figcaption></figure>
-            <figure><a href="img/desastre.jpg" target="_blank"><img src="img/desastre.jpg" alt="Un tornado cruza el tablero y levanta a los jugadores" loading="lazy" /></a><figcaption><b>🌪️ Desastres naturales</b>Un tornado cruza el tablero y cambia a todos de lugar. También hay terremoto grado 8, diluvio y manifestación.</figcaption></figure>
-          </div>
-        </section>
-
-        <section>
-          <h2>Jugar online en 3 pasos</h2>
           <div class="steps">
-            <div class="step"><b>Descarguen el juego</b><br />O abran la versión del navegador. Es gratis.</div>
-            <div class="step"><b>Uno crea la sala</b><br />En <i>Online → 🌐 P2P directo → Crear sala</i>. Si quiere, le pone contraseña.</div>
-            <div class="step"><b>Los demás entran con el código</b><br />El anfitrión comparte el link o dicta las 4 letras. ¡Salud! 🍻</div>
+            <div class="stp rv"><div class="e">🎲</div><b>Tira el dado</b><p>Avanza por la fonda y elige camino en los desvíos.</p></div>
+            <div class="stp rv" style="--d: 0.08s"><div class="e">🛒</div><b>Compra y ataca</b><p>Tienda, regalos y eventos sorpresa al inicio del turno.</p></div>
+            <div class="stp rv" style="--d: 0.16s"><div class="e">🎮</div><b>Minijuego</b><p>Al final de cada ronda, todos compiten por chauchas.</p></div>
+            <div class="stp rv" style="--d: 0.24s"><div class="e">🕊️</div><b>Gaviotas de oro</b><p>El cofre cambia de lugar cada vez que alguien compra.</p></div>
+            <div class="stp rv" style="--d: 0.32s"><div class="e">👑</div><b>Batalla final</b><p>A medianoche, todos contra el jefe por la última gaviota.</p></div>
           </div>
-        </section>
 
-        <section id="novedades" hidden>
-          <h2>Novedades</h2>
-          <div class="news"><h3 id="newsTitle"></h3><ul id="newsList"></ul></div>
-        </section>
-      </main>
-      <footer>
-        Hecho en Chile 🇨🇱 por GranSeba · <a href="https://github.com/sebacondeza/macacangi-releases/releases">Versiones</a> · +18 · Si vas a manejar, no tomes.
-      </footer>
+          <div class="duo">
+            <figure class="shot rv" style="margin: 0"><img src="img/leyendas/mapa.jpg" alt="Vista de toda la fonda desde arriba" loading="lazy" /><figcaption>🗺️ Caminos alternativos por el potrero y las carretas</figcaption></figure>
+            <figure class="shot rv" style="margin: 0; --d: 0.1s"><img src="img/leyendas/orden.jpg" alt="Los jugadores saltan para golpear su dado y decidir el orden" loading="lazy" /><figcaption>🎲 El orden se decide saltando y golpeando tu dado</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- objetos -->
+      <section id="objetos">
+        <div class="wrap">
+          <div class="center rv">
+            <span class="eyebrow">Tienda, regalos y puro caos</span>
+            <h2 class="title">25 objetos <em>para arruinarle el día a tus amigos</em></h2>
+            <p class="lead">Atropella a todos a caballo, apunta con la pistola, maneja una chinchilla explosiva o regala una torta de piña… si no te tropiezas antes.</p>
+          </div>
+          <div class="cards">
+            <div class="card rv"><span class="badge">🐎</span><div class="ph"><img src="img/leyendas/obj-caballo.jpg" alt="Un jugador avanza montado en el caballo chileno" loading="lazy" /></div><div class="tx"><b>Caballo chileno</b><p>Dos dados y aplastas a los que estén en tu camino. A veces sale burro.</p></div></div>
+            <div class="card rv" style="--d: 0.08s"><span class="badge">🔫</span><div class="ph"><img src="img/leyendas/obj-pistola.jpg" alt="Cinemática después de un disparo con la pistola" loading="lazy" /></div><div class="tx"><b>Pistola solucionadora</b><p>Apuntas tú mismo con el mouse o los botones. De cerca, es cinemática.</p></div></div>
+            <div class="card rv" style="--d: 0.16s"><span class="badge">🏏</span><div class="ph"><img src="img/leyendas/obj-bate.jpg" alt="Golpe con el bate con clavos" loading="lazy" /></div><div class="tx"><b>Bate con clavos</b><p>Giras, corres y le das al que esté cerca. Sin comentarios.</p></div></div>
+            <div class="card rv" style="--d: 0.24s"><span class="badge">🐭</span><div class="ph"><img src="img/leyendas/obj-chinchilla.jpg" alt="La chinchilla a control remoto explota junto a un jugador" loading="lazy" /></div><div class="tx"><b>Chinchilla a control remoto</b><p>La manejas libre por la fonda y explota al chocar.</p></div></div>
+          </div>
+          <div class="marquee" style="--t: 70s" aria-label="Todos los objetos">
+            <div class="track" id="items"></div>
+          </div>
+          <div class="events">
+            <div class="card wide rv"><span class="badge">🦌</span><div class="ph"><img src="img/leyendas/ev-pudu.jpg" alt="El Pudú del Destino le regala un cohete a un jugador" loading="lazy" /></div><div class="tx"><b>Eventos al inicio del turno</b><p>El Pudú del Destino te regala un cohete, te cae un meteoro, te funa el abogado, te atrasan los mormones…</p></div></div>
+            <div class="card rv" style="--d: 0.08s"><span class="badge">🎒</span><div class="ph"><img src="img/leyendas/ev-saco.jpg" alt="El viejo del saco se lleva un objeto" loading="lazy" /></div><div class="tx"><b>El viejo del saco</b><p>Se lleva un objeto de tu mochila y pierdes el turno persiguiéndolo.</p></div></div>
+            <div class="card rv" style="--d: 0.16s"><span class="badge">🌙</span><div class="ph"><img src="img/leyendas/fonda-cerca-noche.jpg" alt="La fonda de noche con los faroles prendidos" loading="lazy" /></div><div class="tx"><b>La noche cambia todo</b><p>Las últimas rondas se juegan a la luz de los faroles, con el jefe cada vez más cerca.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- jefes -->
+      <section id="jefes" class="bosses-sec">
+        <div class="wrap">
+          <div class="center rv">
+            <span class="eyebrow">Elige quién los espera al final</span>
+            <h2 class="title">Tres jefes. <em>Una sola noche.</em></h2>
+            <p class="lead">Antes de partir eligen al jefe. Aparece en la intro, visita el tablero para desafiarlos y en la última ronda todos lo enfrentan juntos. Los que le ganan se llevan una gaviota de oro.</p>
+          </div>
+          <div class="bosses">
+            <article class="boss ke rv" data-tilt><img src="img/leyendas/jefe-kingegg.jpg" alt="King Egg ensangrentado en su trono" loading="lazy" /><div class="bt"><small>Batalla estilo souls</small><h3>King Egg</h3><p>Suben una escalera al vacío hasta su trono. Cinemática, sangre y un huevo con corona que esquiva, rueda y salta. Rómpanle la cáscara… y prepárense para lo que sale de adentro.</p></div></article>
+            <article class="boss rv" data-tilt style="--d: 0.1s"><img src="img/leyendas/jefe-claudio.jpg" alt="Batalla de baile contra Claudio Baile en la disco" loading="lazy" /><div class="bt"><small>Duelo de baile</small><h3>Claudio Baile</h3><p>En la Discoteca El Curao, todos bailan contra él con flechas al ritmo de la canción. La barra muestra quién va ganando.</p></div></article>
+            <article class="boss df rv" data-tilt style="--d: 0.2s"><img src="img/leyendas/jefe-donfrancisco.jpg" alt="Don Francisco en el set de ¿Quién quiere ser millonario?" loading="lazy" /><div class="bt"><small>Concurso de la tele</small><h3>Don Francisco</h3><p>12 preguntas con 50:50, llamada a un amigo y el público. Y en el tablero lo acompaña el Chacal de la Trompeta haciendo desmanes.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- personajes -->
+      <section id="personajes">
+        <div class="wrap">
+          <div class="center rv">
+            <span class="eyebrow">Remodelados en HD</span>
+            <h2 class="title">37 personajes <em>bien chilenos</em></h2>
+            <p class="lead">Caminan, bailan, celebran, lloran y se caen. Sonia, Nea, Violeta, Piñera, Chocman, Nalcaman, Popín, El Epidemia, el huaso, el copihue, los gatos y el Doctor Parecido ya vienen en HD. Los que nadie elige aparecen de público en los minijuegos.</p>
+          </div>
+        </div>
+        <div class="marquee faces" style="--t: 80s; margin-top: 34px"><div class="track" id="faces1"></div></div>
+        <div class="marquee faces rev" style="--t: 90s"><div class="track" id="faces2"></div></div>
+        <div class="wrap">
+          <div class="duo">
+            <figure class="shot rv" style="margin: 0"><img src="img/leyendas/intro-3.jpg" alt="Personajes HD paseando por la fonda" loading="lazy" /><figcaption>✨ Personajes HD en la intro de Leyendas</figcaption></figure>
+            <figure class="shot rv" style="margin: 0; --d: 0.1s"><img src="img/leyendas/fonda-cerca.jpg" alt="Los jugadores en la entrada de la fonda" loading="lazy" /><figcaption>🎨 Se tiñen con tu color y caminan por todo el tablero</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- minijuegos -->
+      <section id="minijuegos">
+        <div class="wrap">
+          <div class="center rv">
+            <span class="eyebrow">Uno al final de cada ronda</span>
+            <h2 class="title">45 minijuegos <em>a la chilena</em></h2>
+            <p class="lead">Karts por Santiago y Concepción, batalla de gallos, Pictionary en la sala de clases, haciendo la cimarra, balaceras en el Metro, tejo, Black Jack con naipes curaos, ¡Se cae el cerro! en el Villarrica y muchos más. Con controles de Xbox, teclado o el celular.</p>
+          </div>
+        </div>
+        <div class="marquee" style="--t: 75s; margin-top: 34px"><div class="track" id="mg1"></div></div>
+        <div class="marquee rev" style="--t: 85s"><div class="track" id="mg2"></div></div>
+        <div class="wrap">
+          <details class="all">
+            <summary>Ver todos los minijuegos</summary>
+            <div class="gallery" id="allGames"></div>
+          </details>
+        </div>
+      </section>
+
+      <!-- otros modos -->
+      <section id="mas">
+        <div class="wrap">
+          <div class="center rv">
+            <span class="eyebrow">Y además</span>
+            <h2 class="title">Otros modos <em>y cómo jugar</em></h2>
+          </div>
+          <div class="modes">
+            <div class="mode copete rv"><h3>COPETEVERSE</h3><p>🍻 El juego de tragos: tablero de 50 a 100 casillas con Yo nunca, Karaoke, Cultura chupística, VS, Desastre natural y más. Para mayores de 18.</p></div>
+            <div class="mode minis rv" style="--d: 0.1s"><h3>MINIJUEGOS</h3><p>🎡 Sin tablero: la ruleta elige el minijuego y cada victoria te sube en tu pedestal. Partidas de 5, 10 o 15.</p></div>
+          </div>
+          <div class="feats">
+            <div class="feat rv"><div class="e">🌐</div><b>Online sin servidor</b><p>Sala con código de 4 letras, conexión directa P2P.</p></div>
+            <div class="feat rv" style="--d: 0.06s"><div class="e">🖥️</div><b>O en un solo PC</b><p>En la tele, pasándose el turno. Sin internet.</p></div>
+            <div class="feat rv" style="--d: 0.12s"><div class="e">📱</div><b>Desde el celular</b><p>Entra a una sala desde el navegador, con controles táctiles.</p></div>
+            <div class="feat rv" style="--d: 0.18s"><div class="e">🤖</div><b>Contra la CPU</b><p>Fácil, Medio, Difícil o Imposible. Usan objetos y juegan minijuegos.</p></div>
+            <div class="feat rv"><div class="e">🕹️</div><b>Control de Xbox</b><p>En un PC, cada control maneja a su jugador.</p></div>
+            <div class="feat rv" style="--d: 0.06s"><div class="e">👀</div><b>Modo espectador</b><p>Para transmitir en Discord sin mostrar secretos.</p></div>
+            <div class="feat rv" style="--d: 0.12s"><div class="e">🎵</div><b>Música por partida</b><p>Elige la música y ajusta cada volumen por separado.</p></div>
+            <div class="feat rv" style="--d: 0.18s"><div class="e">🔄</div><b>Siempre al día</b><p>El instalador se actualiza solo con cada versión.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- descargar -->
+      <section id="descargar" class="dl-sec">
+        <div class="wrap">
+          <div class="center rv">
+            <span class="eyebrow">Gratis, sin cuentas ni anuncios</span>
+            <h2 class="title">La fonda <em>te está esperando</em></h2>
+            <p class="lead">Descárgalo, arma la sala y comparte el código con tu grupo. <span class="ver">Windows 10/11 · Linux · Navegador</span>.</p>
+          </div>
+          <div class="dl-box rv zoom">
+            <div class="dl-grid">
+              <a id="dlSetup" class="dl rec" data-asset="setup" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">
+                <span class="pill">Recomendado</span>
+                <span class="ic">🪟</span><b>Instalador para Windows</b>
+                <p>Se instala en un clic y se actualiza solo con cada versión nueva.</p>
+                <span class="go size" data-for="setup">⬇️ Descargar</span>
+              </a>
+              <a id="dlPortable" class="dl" data-asset="portable" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">
+                <span class="ic">🎒</span><b>Portable</b>
+                <p>Un solo .exe, sin instalar. Para un pendrive o un PC prestado.</p>
+                <span class="go size" data-for="portable">⬇️ Descargar .exe</span>
+              </a>
+              <a id="dlLinux" class="dl" data-asset="linux" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">
+                <span class="ic">🐧</span><b>Linux / Steam Deck</b>
+                <p>AppImage: dale permiso de ejecución y ábrelo.</p>
+                <span class="go size" data-for="linux">⬇️ Descargar AppImage</span>
+              </a>
+            </div>
+            <div class="dl-row">
+              <a class="btn web" href="jugar/">🌐 Jugar en el navegador (PC o celular)</a>
+              <a href="https://github.com/sebacondeza/macacangi-releases/releases">Todas las versiones</a>
+              <a class="donate" href="https://paypal.me/scondeza" target="_blank" rel="noreferrer" title="Si te gustó el juego, invítame una chela (PayPal)"><span class="mug" aria-hidden="true">🍺</span><span><b>Invítame una chela</b><small>Donar con PayPal</small></span></a>
+            </div>
+            <p id="dlNote" class="note" hidden>✅ La descarga empezó. Si Windows avisa que es una app poco común, toca <b>Más información → Ejecutar de todas formas</b>.</p>
+            <p class="note">+18 en el modo Copeteverse: es un juego para tomar. Toma con responsabilidad.</p>
+            <div class="news" id="novedades" hidden><h3 id="newsTitle"></h3><ul id="newsList"></ul></div>
+          </div>
+          <div class="share">
+            <b>📣 Compártelo con tu grupo:</b>
+            <a class="btn wa" id="wa" href="#" target="_blank" rel="noreferrer">💬 WhatsApp</a>
+            <button class="btn" id="copy" type="button">📋 Copiar link</button>
+            <button class="btn" id="native" type="button" hidden>📤 Compartir…</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>Hecho en Chile 🇨🇱 por GranSeba · <a href="https://github.com/sebacondeza/macacangi-releases/releases">Versiones</a> · <a href="privacidad/">Privacidad</a> · +18 · Si vas a manejar, no tomes.</footer>
+
+    <div class="sticky" id="sticky">
+      <div><b>Chilean Party: Leyendas</b><small>Gratis · Windows, Linux y navegador</small></div>
+      <a class="btn main" href="#descargar">⬇️ Descargar</a>
     </div>
+
     <script>
-      // Compartir
+      const RM = matchMedia('(prefers-reduced-motion: reduce)').matches
+
+      // ---------- banderines de la fonda ----------
+      ;(() => {
+        const svg = document.getElementById('garland')
+        const cols = ['#d52b1e', '#ffffff', '#0039a6']
+        let html = '<path d="M0 8 Q600 46 1200 8" fill="none" stroke="#2a1a0a" stroke-width="2"/>'
+        const n = 34
+        for (let i = 0; i < n; i++) {
+          const t = (i + 0.5) / n
+          const x = t * 1200
+          const y = 8 + 38 * 4 * t * (1 - t) * 0.5 + 0.5
+          html += `<g class="f" style="animation-delay:${(-i * 0.23).toFixed(2)}s"><path d="M${x - 13} ${y} L${x + 13} ${y} L${x} ${y + 30} Z" fill="${cols[i % 3]}" opacity="0.95"/></g>`
+        }
+        svg.innerHTML = html
+      })()
+
+      // ---------- portada: fotos que cambian solas ----------
+      ;(() => {
+        const slides = [...document.querySelectorAll('#slides div')]
+        const dots = document.getElementById('heroDots')
+        let i = 0, timer
+        slides.forEach((_, k) => {
+          const b = document.createElement('button')
+          b.setAttribute('aria-label', `Imagen ${k + 1}`)
+          b.onclick = () => show(k, true)
+          dots.appendChild(b)
+        })
+        const show = (k, user) => {
+          slides[i].classList.remove('on'); dots.children[i].classList.remove('on')
+          i = k
+          void slides[i].offsetWidth
+          slides[i].classList.add('on'); dots.children[i].classList.add('on')
+          if (user) restart()
+        }
+        const restart = () => { clearInterval(timer); if (!RM) timer = setInterval(() => show((i + 1) % slides.length), 6500) }
+        show(0); restart()
+      })()
+
+      // ---------- chispas / luciérnagas ----------
+      ;(() => {
+        const cv = document.getElementById('sparks')
+        if (RM) return
+        const ctx = cv.getContext('2d')
+        let W, H, parts = []
+        const resize = () => {
+          const r = Math.min(devicePixelRatio || 1, 2)
+          W = cv.clientWidth; H = cv.clientHeight
+          cv.width = W * r; cv.height = H * r; ctx.setTransform(r, 0, 0, r, 0, 0)
+        }
+        resize(); addEventListener('resize', resize)
+        const spawn = (y) => ({ x: Math.random() * W, y: y ?? H + 10, r: 0.8 + Math.random() * 2.2, vy: 0.25 + Math.random() * 0.7, vx: (Math.random() - 0.5) * 0.3, ph: Math.random() * 6.28, hue: Math.random() < 0.75 ? 42 : 8 })
+        for (let k = 0; k < 70; k++) parts.push(spawn(Math.random() * H))
+        let vis = true
+        new IntersectionObserver(([e]) => (vis = e.isIntersecting)).observe(cv)
+        const tick = (t) => {
+          requestAnimationFrame(tick)
+          if (!vis) return
+          ctx.clearRect(0, 0, W, H)
+          for (const p of parts) {
+            p.y -= p.vy; p.x += p.vx + Math.sin(t / 900 + p.ph) * 0.25
+            if (p.y < -10) Object.assign(p, spawn())
+            const a = 0.35 + 0.45 * Math.sin(t / 400 + p.ph) ** 2
+            const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 5)
+            g.addColorStop(0, `hsla(${p.hue},100%,70%,${a})`); g.addColorStop(1, `hsla(${p.hue},100%,50%,0)`)
+            ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 5, 0, 6.29); ctx.fill()
+          }
+        }
+        requestAnimationFrame(tick)
+      })()
+
+      // ---------- barra de arriba y barra fija ----------
+      ;(() => {
+        const nav = document.getElementById('nav'), sticky = document.getElementById('sticky'), dl = document.getElementById('descargar')
+        const onScroll = () => {
+          nav.classList.toggle('solid', scrollY > 40)
+          const r = dl.getBoundingClientRect()
+          sticky.classList.toggle('show', scrollY > innerHeight * 0.8 && !(r.top < innerHeight && r.bottom > 0))
+        }
+        addEventListener('scroll', onScroll, { passive: true }); onScroll()
+      })()
+
+      // ---------- aparecer al hacer scroll + contadores ----------
+      ;(() => {
+        const io = new IntersectionObserver((es) => es.forEach((e) => {
+          if (!e.isIntersecting) return
+          e.target.classList.add('in'); io.unobserve(e.target)
+          const b = e.target.querySelector('[data-count]')
+          if (b && !RM) {
+            const to = +b.dataset.count, t0 = performance.now()
+            const step = (t) => { const k = Math.min(1, (t - t0) / 1400); b.textContent = Math.round(to * (1 - (1 - k) ** 3)); if (k < 1) requestAnimationFrame(step) }
+            requestAnimationFrame(step)
+          }
+        }), { threshold: 0.15 })
+        document.querySelectorAll('.rv').forEach((el) => io.observe(el))
+      })()
+
+      // ---------- intro: película con subtítulos ----------
+      ;(() => {
+        const box = document.getElementById('cine')
+        const imgs = [...box.querySelectorAll('img')]
+        const cap = document.getElementById('cineCap')
+        const bar = document.getElementById('cineBar')
+        const CAPS = [
+          'Fiestas Patrias en la Fonda Leyendas. Llegan los invitados…',
+          'Se pasean, se pican y se tiran tallas entre ellos.',
+          'Cada personaje con sus propias frases y su voz.',
+          'Hasta que aparece el jefe final a amenazarlos.',
+          '¿Quién va primero? Nadie se pone de acuerdo.',
+          'Se decide con un dado… y con el corazón.',
+          '¡Hoy no hay sopaipilla que los detenga!',
+        ]
+        imgs.forEach(() => bar.appendChild(document.createElement('i')))
+        const D = 5200
+        let i = 0, t0 = 0, typing, started = false
+        const type = (s) => {
+          clearInterval(typing); cap.textContent = ''
+          let k = 0
+          typing = setInterval(() => { cap.textContent = s.slice(0, ++k); if (k >= s.length) clearInterval(typing) }, RM ? 0 : 28)
+        }
+        const show = (k) => {
+          imgs[i].classList.remove('on'); i = k; imgs[i].classList.add('on'); t0 = performance.now(); type(CAPS[i])
+          ;[...bar.children].forEach((el, j) => el.style.setProperty('--p', j < i ? '100%' : '0%'))
+        }
+        const loop = (t) => {
+          requestAnimationFrame(loop)
+          if (!started) return
+          const p = Math.min(1, (t - t0) / D)
+          bar.children[i].style.setProperty('--p', `${p * 100}%`)
+          if (p >= 1) show((i + 1) % imgs.length)
+        }
+        box.addEventListener('click', () => show((i + 1) % imgs.length))
+        new IntersectionObserver(([e]) => { started = e.isIntersecting; if (started && !cap.textContent) show(0); else if (started) t0 = performance.now() - 0 }, { threshold: 0.35 }).observe(box)
+        requestAnimationFrame(loop)
+      })()
+
+      // ---------- día / noche ----------
+      ;(() => {
+        const c = document.getElementById('compare'), inp = c.querySelector('input')
+        const set = (v) => { c.style.setProperty('--x', v + '%'); inp.value = v }
+        inp.addEventListener('input', () => { auto = false; set(inp.value) })
+        let auto = !RM
+        // al aparecer, el sol se va y vuelve una vez para que se note que se puede mover
+        new IntersectionObserver(([e], o) => {
+          if (!e.isIntersecting || !auto) return
+          o.disconnect()
+          const t0 = performance.now()
+          const anim = (t) => {
+            if (!auto) return
+            const k = Math.min(1, (t - t0) / 3200)
+            set(50 + Math.sin(k * Math.PI * 2) * 38 * (1 - k * 0.4))
+            if (k < 1) requestAnimationFrame(anim); else set(50)
+          }
+          requestAnimationFrame(anim)
+        }, { threshold: 0.6 }).observe(c)
+      })()
+
+      // ---------- objetos (cinta) ----------
+      ;(() => {
+        const ITEMS = ['🐎 Caballo chileno', '🍄 Honguito', '🎂 Torta de piña', '🥟 Empanada de pino', '🫓 Sopaipilla', '🌭 Completo', '👮 Insignia de carabineros', '🧣 Manta de Castilla', '🔫 Pistola', '💥 Escopeta recortada', '🏏 Bate', '🪀 Trompo', '🤍 Pañuelo de cueca', '🪢 Lazo de huaso', '🔒 Candado de la ramada', '🌶️ Ají cacho de cabra', '🧤 Mano de lanza', '🐭 Chinchilla a control remoto', '🧹 Escobillón']
+        const SUPER = ['☠️ Chicha del Diablo', '🎸 Guitarra de payador', '🚀 Super Cohete', '🧲 Mega Imán', '🍍 Terremoto', '🗝️ Llave del cofre']
+        const all = [...ITEMS.map((t) => [t, '']), ...SUPER.map((t) => [t + ' · SÚPER', 'super'])]
+        const tr = document.getElementById('items')
+        for (const rep of [0, 1]) for (const [t, c] of all) {
+          const s = document.createElement('span'); s.className = 'chip ' + c; s.textContent = t
+          if (rep) s.setAttribute('aria-hidden', 'true')
+          tr.appendChild(s)
+        }
+      })()
+
+      // ---------- personajes (caras) ----------
+      ;(() => {
+        const T = [['chocman', 'Chocman', 1], ['moai', 'Moai'], ['mote', 'Mote con huesillo'], ['empanada', 'Empanada'], ['completo', 'Completo'], ['huaso', 'Huaso', 1], ['terremoto', 'Terremoto'], ['aji', 'Ají'], ['calico', 'Gata calicó', 1], ['gatonegro', 'Gato negro', 1], ['dongraf', 'Don Graf'], ['nalcaman', 'Nalcaman', 1], ['vampiro', 'Vampiro de Talca'], ['doctor', 'Doctor Parecido', 1], ['minero', 'Minero'], ['chilectrin', 'Chilectrín'], ['gasco', 'Gotita de gas'], ['renacin', 'Renacín'], ['teletin', 'Teletín'], ['bcirojo', 'Bichito rojo'], ['bciazul', 'Bichito azul'], ['popin', 'Popín', 1], ['jurelsin', 'Jurelsín'], ['prontin', 'Prontín'], ['condor', 'Cóndor'], ['epidemia', 'El Epidemia', 1], ['indio', 'Indio pícaro'], ['copihue', 'Copihue', 1], ['humita', 'Humita'], ['ohiggins', "O'Higgins"], ['prat', 'Arturo Prat'], ['pinera', 'Piñera', 1], ['lindorfo', 'Lindorfo'], ['sonia', 'Sonia', 1], ['niku', 'Niku', 1], ['nea', 'Nea', 1], ['violeta', 'Violeta', 1]]
+        // primero los HD, intercalados con los demás para que la cinta se vea variada
+        const hd = T.filter((t) => t[2]), rest = T.filter((t) => !t[2])
+        const mix = []
+        while (hd.length || rest.length) { if (hd.length) mix.push(hd.shift()); if (rest.length) mix.push(rest.shift()) }
+        const half = Math.ceil(mix.length / 2)
+        const fill = (id, list) => {
+          const tr = document.getElementById(id)
+          for (const rep of [0, 1]) for (const [k, name, isHd] of list) {
+            const d = document.createElement('div'); d.className = 'face' + (isHd ? ' hd' : '')
+            if (rep) d.setAttribute('aria-hidden', 'true')
+            d.innerHTML = `<img src="img/caras/${k}.webp" alt="${rep ? '' : name}" loading="lazy" width="118" height="118"><span>${name}</span>`
+            tr.appendChild(d)
+          }
+        }
+        fill('faces1', mix.slice(0, half)); fill('faces2', mix.slice(half))
+      })()
+
+      // ---------- minijuegos ----------
+      ;(() => {
+        const G = [
+          ['kingegg', '🥚 Batalla contra King Egg', 'Jefe final estilo souls: rómpele la cáscara entre todos esquivando sus rodadas, saltos y la corona.'],
+          ['cerro', '🌋 ¡Se cae el cerro!', 'En el volcán Villarrica: las baldosas se caen al pisarlas. Salta, lánzate y agarra a los demás para ser el último en pie.'],
+          ['claudio', '👑 Batalla contra Claudio Baile', 'Jefe final en la disco: todos bailan contra él con flechas y la barra muestra quién va ganando.'],
+          ['millonario', '💰 ¿Quién quiere ser millonario?', 'Don Francisco en HD te hace 12 preguntas con 50:50, llamada a un amigo y el público.'],
+          ['huevo', '🥚 Rompe el huevo', 'Duelo contra King Egg en su casilla: 60 segundos para romperle toda la cáscara.'],
+          ['pichulomon', '📦 PokeBox', 'Torneo por turnos: el Profesor Salmón te da tus 2 PokeBoxes chilenas y Quelte Quelte hace de réferi.'],
+          ['chacal', '🎺 El Chacal de la Trompeta', 'Concurso de canto: sigue la melodía o el Chacal toca la trompeta y ¡FUERAAA!'],
+          ['canto', '🎤 Batalla de gallos', 'Duelo de canto por turnos en el escenario, con las chicas Yeye bailando arriba de los parlantes.'],
+          ['aura', '⚡ Batalla de aura', 'Carga un aura de fuego estilo anime y choca rayos en el desierto de Atacama.'],
+          ['baile', '💃 Baile en la disco', 'Flechas al ritmo de la canción con DJ, láseres y público que celebra o abuchea.'],
+          ['cimarra', '🎒 Haciendo la cimarra', '1 contra todos: escápate del colegio por una de las 3 salidas sin que te pille el inspector.'],
+          ['tira', '🪢 Tirar la cuerda', 'Al ritmo del bombo, por equipos y sobre un pozo de barro.'],
+          ['pictionary', '🎨 Pictionary chileno', 'En la sala de clases: uno dibuja una palabra bien chilena y los demás adivinan.'],
+          ['kart-santiago', '🚕 Kart Santiaguino', 'Por Santiago: Templo Votivo, Estación Central, Costanera, La Moneda y el Mapocho.'],
+          ['kart-concepcion', '🏎️ Kart Penquista', 'En karts de competición por el puente Llacolén, con empanadas voladoras y cóndores.'],
+          ['balacera-estacion', '🚂 Balacera en Estación Central', 'Todos contra todos bajo la nave de fierro, entre trenes de EFE.'],
+          ['metro', '🔫 Balacera en el Metro', 'Todos contra todos en Baquedano (sin pasar la Bip).'],
+          ['pulenta', '🃏 La Pulenta', 'Cartas bien chilenas en la mesa de la abuela: vino, choclo, palta y mar. También en versión Plus.'],
+          ['blackjack', '♠️ Black Jack', 'En mesa compartida contra el crupier del Casino de Viña, con naipes curaos.'],
+          ['cachipun', '✊ Cachipún', 'Piedra, papel o tijera contra todos a la vez, con las manos al centro.'],
+          ['pong', '🏓 Pong por ejes', 'Cada uno defiende su lado. El último en pie gana.'],
+          ['impostor', '🕵️ El Impostor', 'Todos tienen la palabra menos uno. A votar quién anda perdido.'],
+          ['chismosos', '🧹 Chismosos del pasaje', 'Sal a "barrer" para pelar la pelea sin que te pillen.'],
+          ['copiar', '📱 Copiar en la prueba', 'Copia del celu mientras la profe escribe… y que no se dé vuelta.'],
+          ['sastreria', '🧵 Sastrería de la Fonda', 'Mide, corta, cose y plancha un poncho chilote, traje de huaso o vestido de china.'],
+          ['cocina', '🍳 Cocinería El Curao', 'Escribe los ingredientes del completo, la empanada y el pastel de choclo.'],
+          ['cuerda', '✂️ Corta la cuerda', 'Que el huesillo caiga justo en el vaso de mote con huesillo.'],
+          ['tejo', '🥏 Tejo en la fonda', 'Chuzazo sobre la lienza: 5 puntos. Ojo con el viento.'],
+          ['papas', '🥔 La bolsa de papitas', 'Junta un puñado sin que te pique el ají… y saca la mano antes de que llegue la mamá.'],
+          ['bomba', '💣 Entregar la bomba', 'Escribe la palabra y pásala altiro. Cero lealtad.'],
+          ['botones', '🔴 Botón bomba', 'Un botón por jugador y uno esconde la bomba. ¿Cuál aprietas?'],
+          ['duelo', '🤠 Duelo de huasos', 'Cuando el juez baje el pañuelo, ¡aprieta! Si te adelantas, quedas como pollo.'],
+          ['sacos', '🥔 Carrera de sacos', 'Machaca tu tecla como si se acabara la chicha.'],
+          ['luzverde', '🚦 Luz verde, luz roja', 'Corre con luz verde y quédate como estatua con luz roja.'],
+          ['colectivo', '🚕 Esperando el colectivo', 'Hazle señas machacando el botón. El último se queda… y lo asaltan.'],
+          ['palomas', '🕊️ Alimentar palomas', '3 palomas por jugador, y una puede volverse dorada.'],
+          ['platanos', '🪙 Chauchas en el lote', 'En el lote baldío: salta por llantas y tubos, junta chauchas y aturde a los demás.'],
+          ['golf', '⛳ Mini golf chileno', 'De La Moneda a Rapa Nui, esquivando moais.'],
+          ['cronometro', '⏱️ Cronómetro ciego', 'Detén el reloj justo en 10 segundos… pero a los 1.5 s se esconde.'],
+          ['dactilografo', '⌨️ Dactilógrafo', 'Escribe el texto lo más rápido que puedas, sin faltas.'],
+          ['dibujo', '✏️ Copia el dibujo', 'En la galería: copia el dibujo chileno lo más parecido posible en 25 segundos.'],
+          ['saltar', '🪢 Saltar la cuerda', 'Salta justo cuando pase la cuerda, como en el recreo.'],
+          ['laberinto', '🍇 Laberinto del viñedo', 'Un laberinto de parras distinto cada vez, con neblina, barro y serruchos.'],
+          ['trauco', '🪓 El Trauco: La última cosecha', 'Terror en primera persona en Chiloé: lluvia, barro y algo que los observa entre los árboles.'],
+        ]
+        const src = (k) => (k === 'cerro' ? 'img/cerro.jpg' : `img/${k}.jpg`)
+        const row1 = G.filter((_, i) => i % 2 === 0), row2 = G.filter((_, i) => i % 2 === 1)
+        const fill = (id, list) => {
+          const tr = document.getElementById(id)
+          for (const rep of [0, 1]) for (const [k, name] of list) {
+            const d = document.createElement('div'); d.className = 'mg'
+            if (rep) d.setAttribute('aria-hidden', 'true')
+            d.innerHTML = `<img src="${src(k)}" alt="${rep ? '' : name.replace(/^\S+\s/, '')}" loading="lazy" width="300" height="169"><span>${name}</span>`
+            tr.appendChild(d)
+          }
+        }
+        fill('mg1', row1); fill('mg2', row2)
+        const all = document.getElementById('allGames')
+        for (const [k, name, desc] of G) {
+          const f = document.createElement('figure')
+          f.innerHTML = `<img src="${src(k)}" alt="" loading="lazy" width="1280" height="720"><figcaption><b></b></figcaption>`
+          f.querySelector('b').textContent = name
+          f.querySelector('figcaption').append(desc)
+          all.appendChild(f)
+        }
+      })()
+
+      // ---------- jefes: se inclinan con el mouse ----------
+      ;(() => {
+        if (RM || !matchMedia('(hover: hover)').matches) return
+        document.querySelectorAll('[data-tilt]').forEach((el) => {
+          el.addEventListener('pointermove', (e) => {
+            const r = el.getBoundingClientRect()
+            const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5
+            el.style.transform = `rotateY(${x * 10}deg) rotateX(${-y * 10}deg) translateZ(10px)`
+          })
+          el.addEventListener('pointerleave', () => (el.style.transform = ''))
+        })
+      })()
+
+      // ---------- compartir ----------
       const PAGE = 'https://sebacondeza.github.io/macacangi-releases/'
-      const MSG = '¡Juguemos Chilean Party! 🍻 El juego de tablero gratis para jugar con amigos: '
+      const MSG = '¡Juguemos Chilean Party: Leyendas! 🍻 El party game chileno gratis para jugar con amigos: '
       document.getElementById('wa').href = 'https://wa.me/?text=' + encodeURIComponent(MSG + PAGE)
       const copyBtn = document.getElementById('copy')
       copyBtn.addEventListener('click', async () => {
-        try {
-          await navigator.clipboard.writeText(PAGE)
-          copyBtn.textContent = '✅ Link copiado'
-        } catch {
-          prompt('Copia este link:', PAGE)
-        }
+        try { await navigator.clipboard.writeText(PAGE); copyBtn.textContent = '✅ Link copiado' } catch { prompt('Copia este link:', PAGE) }
         setTimeout(() => (copyBtn.textContent = '📋 Copiar link'), 1800)
       })
       if (navigator.share) {
@@ -412,40 +927,40 @@
         nat.addEventListener('click', () => navigator.share({ title: 'Chilean Party', text: MSG, url: PAGE }).catch(() => {}))
       }
 
-      // Descargas directas de la última versión (sin pasar por la página de GitHub) y sus novedades.
-      // Si la consulta falla, los botones siguen llevando a los releases.
-      const ASSETS = { dlSetup: /^Curao-Party-Setup-[\d.]+\.exe$/, dlPortable: /-portable\.exe$/, dlLinux: /\.AppImage$/ }
+      // ---------- descargas directas de la última versión y sus novedades ----------
+      // Si la consulta falla, los botones siguen llevando a la página de releases.
+      const ASSETS = { setup: /^Curao-Party-Setup-[\d.]+\.exe$/, portable: /-portable\.exe$/, linux: /\.AppImage$/ }
       fetch('https://api.github.com/repos/sebacondeza/macacangi-releases/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
         .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
         .then((rel) => {
           const version = String(rel.tag_name || '').replace(/^v/, '')
-          document.getElementById('ver').textContent = `Versión ${version} · Windows 10/11 · Linux`
-          for (const [id, re] of Object.entries(ASSETS)) {
+          document.querySelectorAll('.ver').forEach((el) => (el.textContent = `Versión ${version} · Windows 10/11 · Linux`))
+          for (const [kind, re] of Object.entries(ASSETS)) {
             const asset = (rel.assets || []).find((a) => re.test(a.name))
-            const el = document.getElementById(id)
             if (!asset || !/^https:\/\/github\.com\//.test(asset.browser_download_url)) continue
-            el.href = asset.browser_download_url
-            el.title = `${asset.name} · ${(asset.size / 1048576).toFixed(0)} MB`
-            el.addEventListener('click', () => (document.getElementById('dlNote').hidden = false))
+            const mb = asset.size / 1048576
+            const size = mb > 1024 ? `${(mb / 1024).toFixed(1)} GB` : `${mb.toFixed(0)} MB`
+            document.querySelectorAll(`[data-asset="${kind}"]`).forEach((el) => {
+              el.href = asset.browser_download_url
+              el.title = `${asset.name} · ${size}`
+              el.addEventListener('click', () => (document.getElementById('dlNote').hidden = false))
+            })
+            document.querySelectorAll(`.size[data-for="${kind}"]`).forEach((el) => (el.textContent += ` · ${size}`))
           }
-          // novedades de la última versión (como texto, sin HTML)
           const lines = String(rel.body || '')
             .split(/\r?\n/)
             .map((l) => l.trim().replace(/^[-*]\s+/, '').replace(/\*\*|__|`/g, ''))
             .filter((l) => l && !/^#/.test(l))
             .slice(0, 8)
           if (lines.length) {
-            document.getElementById('newsTitle').textContent = `Versión ${version}`
+            document.getElementById('newsTitle').textContent = `🆕 Novedades de la versión ${version}`
             const ul = document.getElementById('newsList')
-            for (const l of lines) {
-              const li = document.createElement('li')
-              li.textContent = l
-              ul.appendChild(li)
-            }
+            for (const l of lines) { const li = document.createElement('li'); li.textContent = l; ul.appendChild(li) }
             document.getElementById('novedades').hidden = false
           }
         })
         .catch(() => {})
     </script>
   </body>
+
 </html>
