@@ -3,14 +3,14 @@
   Página para compartir y descargar Chilean Party (raíz del GitHub Pages de sebacondeza/macacangi-releases):
   https://sebacondeza.github.io/macacangi-releases/
   Se publica copiando invite/ a la raíz de ese repo (img/, unirse/ e index.html). La web sin servidor va en jugar/.
-  Rediseño 14-dic-2026: enfocada en el modo Leyendas. Capturas en img/leyendas/ (sacadas del juego), caras en img/caras/.
+  Rediseño 14-dic-2026: enfocada en el modo Leyendas. Al día con la 0.1.58 (23-dic-2026). Capturas en img/leyendas/ (sacadas del juego), caras en img/caras/.
 -->
 <html lang="es">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Chilean Party: Leyendas · party game chileno gratis con tablero 3D</title>
-    <meta name="description" content="Chilean Party Leyendas: una fonda en 3D que va del mediodía a la medianoche, chauchas, gaviotas de oro, 25 objetos, 45 minijuegos y un jefe final (King Egg, Claudio Baile o Don Francisco). Gratis para Windows, Linux y el navegador." />
+    <meta name="description" content="Chilean Party Leyendas: una fonda en 3D que va del mediodía a la medianoche, chauchas, gaviotas de oro, 25 objetos, 47 minijuegos y un jefe final (King Egg, Claudio Baile o Don Francisco). Gratis para Windows, Linux y el navegador." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://sebacondeza.github.io/macacangi-releases/" />
     <meta name="google-site-verification" content="C3hAZkJav9RDWLQu-9aS6Bcg-3XktcgtZqG92izZudA" />
@@ -20,18 +20,18 @@
     <meta property="og:site_name" content="Chilean Party" />
     <meta property="og:url" content="https://sebacondeza.github.io/macacangi-releases/" />
     <meta property="og:title" content="Chilean Party: Leyendas · la fonda te espera" />
-    <meta property="og:description" content="Party game chileno gratis: tablero 3D de la fonda, 45 minijuegos, personajes HD y un jefe final esperándote a medianoche. Windows, Linux y navegador." />
+    <meta property="og:description" content="Party game chileno gratis: tablero 3D de la fonda, 47 minijuegos, 37 personajes y un jefe final esperándote a medianoche. Windows, Linux y navegador." />
     <meta property="og:image" content="https://sebacondeza.github.io/macacangi-releases/img/leyendas/hero-noche.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Chilean Party: Leyendas · la fonda te espera" />
-    <meta name="twitter:description" content="Party game chileno gratis: tablero 3D de la fonda, 45 minijuegos, personajes HD y un jefe final esperándote a medianoche." />
+    <meta name="twitter:description" content="Party game chileno gratis: tablero 3D de la fonda, 47 minijuegos, 37 personajes y un jefe final esperándote a medianoche." />
     <meta name="twitter:image" content="https://sebacondeza.github.io/macacangi-releases/img/leyendas/hero-noche.jpg" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Chilean Party",
-        "description": "Party game gratis para jugar con amigos: modo Leyendas con tablero 3D de la fonda, 45 minijuegos, jefes finales y partidas online P2P.",
+        "description": "Party game gratis para jugar con amigos: modo Leyendas con tablero 3D de la fonda, 47 minijuegos, jefes finales y partidas online P2P.",
         "url": "https://sebacondeza.github.io/macacangi-releases/",
         "applicationCategory": "GameApplication",
         "operatingSystem": ["Windows 10", "Windows 11", "Linux", "Web browser"],
@@ -372,6 +372,7 @@
         <a href="#jefes">Jefes</a>
         <a href="#personajes">Personajes</a>
         <a href="#minijuegos">Minijuegos</a>
+        <a href="#victoria">Victoria</a>
       </div>
       <a class="btn main cta" href="#descargar">⬇️ Descargar</a>
     </nav>
@@ -387,7 +388,7 @@
       <canvas id="sparks" aria-hidden="true"></canvas>
       <svg class="garland" id="garland" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
       <div class="hero-inner">
-        <span class="kicker"><i></i>Modo nuevo · Gratis</span>
+        <span class="kicker"><i></i>Personajes renovados · Gratis</span>
         <h1 style="margin: 0">
           <div class="epic-logo" role="img" aria-label="Chilean Party">
             <div class="epic-main" aria-hidden="true"><span class="epic-back">CHILEAN PARTY</span><span class="epic-front">CHILEAN PARTY</span><span class="epic-shine">CHILEAN PARTY</span></div>
@@ -408,8 +409,8 @@
     <main>
       <div class="wrap">
         <div class="stats">
-          <div class="stat rv"><b data-count="45">45</b><span>minijuegos</span></div>
-          <div class="stat rv" style="--d: 0.08s"><b data-count="35">35</b><span>personajes</span></div>
+          <div class="stat rv"><b data-count="47">47</b><span>minijuegos</span></div>
+          <div class="stat rv" style="--d: 0.08s"><b data-count="37">37</b><span>personajes</span></div>
           <div class="stat rv" style="--d: 0.16s"><b data-count="25">25</b><span>objetos</span></div>
           <div class="stat rv" style="--d: 0.24s"><b data-count="3">3</b><span>jefes finales</span></div>
           <div class="stat rv" style="--d: 0.32s"><b data-count="8">8</b><span>jugadores online</span></div>
@@ -427,8 +428,8 @@
           <div class="cine rv zoom" id="cine" title="Toca para avanzar">
             <span class="tag">▶ INTRO DE LEYENDAS</span>
             <img src="img/leyendas/intro-1.jpg" alt="Los jugadores llegan a la Fonda Leyendas" class="on" />
-            <img src="img/leyendas/intro-2.jpg" alt="Diálogo entre los personajes HD paseando por la fonda" loading="lazy" />
-            <img src="img/leyendas/intro-3.jpg" alt="Los personajes recorren la fonda frente al escenario" loading="lazy" />
+            <img src="img/leyendas/intro-2.jpg" alt="Violeta conversa con la Empanada y Loreto camino a la fonda" loading="lazy" />
+            <img src="img/leyendas/intro-3.jpg" alt="La Empanada le responde a Chocman" loading="lazy" />
             <img src="img/leyendas/intro-4.jpg" alt="King Egg aparece y amenaza a los jugadores" loading="lazy" />
             <img src="img/leyendas/intro-5.jpg" alt="Los jugadores discuten quién va primero" loading="lazy" />
             <img src="img/leyendas/intro-6.jpg" alt="Pantalla dividida épica con todos los jugadores" loading="lazy" />
@@ -437,9 +438,9 @@
             <div class="bar" id="cineBar"></div>
           </div>
           <div class="intro-points">
-            <div class="ip rv"><b>🎙️ Diálogos con voz</b>Cada personaje tiene sus frases y su forma de hablar. La intro evita repetir lo que ya escuchaste.</div>
+            <div class="ip rv"><b>🎙️ Diálogos con voz</b>Cada personaje tiene sus frases, sus amigos y sus rivales: conversan distinto según con quién les toque. La intro evita repetir lo que ya escuchaste.</div>
             <div class="ip rv" style="--d: 0.1s"><b>👑 El jefe se presenta</b>King Egg, Claudio Baile o Don Francisco llegan con su música propia a dejar claro quién manda.</div>
-            <div class="ip rv" style="--d: 0.2s"><b>⚡ Pantalla dividida</b>Todos los jugadores en cuadro, gritando su frase antes de tirar el dado del orden.</div>
+            <div class="ip rv" style="--d: 0.2s"><b>⚡ Pantalla dividida</b>Hasta 8 jugadores en cuadro, gritando su frase antes de tirar el dado del orden.</div>
           </div>
         </div>
       </section>
@@ -455,7 +456,7 @@
               <ul class="checks">
                 <li><span>🪙</span><div><b>Chauchas y zonas.</b> Junta monedas en las casillas y captura zonas para cobrarle peaje a los demás.</div></li>
                 <li><span>🕊️</span><div><b>Gaviotas de oro.</b> Llega al cofre y compra gaviotas. Gana el que tenga más al final.</div></li>
-                <li><span>🎲</span><div><b>Tú eliges las reglas.</b> 8, 12 o 16 rondas, el rango del dado, el jefe y qué objetos salen en la tienda. Online lo decide el anfitrión.</div></li>
+                <li><span>🎲</span><div><b>Tú eliges las reglas.</b> De 4 a 40 rondas, el rango del dado, el jefe y qué objetos salen en la tienda. Online lo decide el anfitrión.</div></li>
               </ul>
             </div>
             <div class="compare rv zoom" id="compare" style="--x: 50%">
@@ -476,7 +477,7 @@
           </div>
 
           <div class="duo">
-            <figure class="shot rv" style="margin: 0"><img src="img/leyendas/mapa.jpg" alt="Vista de toda la fonda desde arriba" loading="lazy" /><figcaption>🗺️ Caminos alternativos por el potrero y las carretas</figcaption></figure>
+            <figure class="shot rv" style="margin: 0"><img src="img/leyendas/tablero-turno.jpg" alt="Turno de Sonia en el tablero de la fonda con 8 jugadores" loading="lazy" /><figcaption>🗺️ Caminos alternativos y hasta 8 jugadores por partida</figcaption></figure>
             <figure class="shot rv" style="margin: 0; --d: 0.1s"><img src="img/leyendas/orden.jpg" alt="Los jugadores saltan para golpear su dado y decidir el orden" loading="lazy" /><figcaption>🎲 El orden se decide saltando y golpeando tu dado</figcaption></figure>
           </div>
         </div>
@@ -516,7 +517,7 @@
             <p class="lead">Antes de partir eligen al jefe. Aparece en la intro, visita el tablero para desafiarlos y en la última ronda todos lo enfrentan juntos. Los que le ganan se llevan una gaviota de oro.</p>
           </div>
           <div class="bosses">
-            <article class="boss ke rv" data-tilt><img src="img/leyendas/jefe-kingegg.jpg" alt="King Egg ensangrentado en su trono" loading="lazy" /><div class="bt"><small>Batalla estilo souls</small><h3>King Egg</h3><p>Suben una escalera al vacío hasta su trono. Cinemática, sangre y un huevo con corona que esquiva, rueda y salta. Rómpanle la cáscara… y prepárense para lo que sale de adentro.</p></div></article>
+            <article class="boss ke rv" data-tilt><img src="img/leyendas/jefe-kingegg.jpg" alt="King Egg, un huevo monstruoso con corona de espinas, ruge en su arena" loading="lazy" /><div class="bt"><small>Batalla estilo souls</small><h3>King Egg</h3><p>Suben una escalera al vacío hasta su trono. Ahí los espera un huevo de pesadilla con corona de espinas que ataca, rueda y salta. Rómpanle la cáscara… y prepárense para lo que sale de adentro.</p></div></article>
             <article class="boss rv" data-tilt style="--d: 0.1s"><img src="img/leyendas/jefe-claudio.jpg" alt="Batalla de baile contra Claudio Baile en la disco" loading="lazy" /><div class="bt"><small>Duelo de baile</small><h3>Claudio Baile</h3><p>En la Discoteca El Curao, todos bailan contra él con flechas al ritmo de la canción. La barra muestra quién va ganando.</p></div></article>
             <article class="boss df rv" data-tilt style="--d: 0.2s"><img src="img/leyendas/jefe-donfrancisco.jpg" alt="Don Francisco en el set de ¿Quién quiere ser millonario?" loading="lazy" /><div class="bt"><small>Concurso de la tele</small><h3>Don Francisco</h3><p>12 preguntas con 50:50, llamada a un amigo y el público. Y en el tablero lo acompaña el Chacal de la Trompeta haciendo desmanes.</p></div></article>
           </div>
@@ -527,17 +528,17 @@
       <section id="personajes">
         <div class="wrap">
           <div class="center rv">
-            <span class="eyebrow">Remodelados en HD</span>
-            <h2 class="title">33 personajes <em>bien chilenos</em></h2>
-            <p class="lead">Caminan, bailan, celebran, lloran y se caen. Casi todos ya vienen en HD: Sonia, Nea, Violeta, Piñera, Chocman, la empanada, el completo, el ají, la humita, el cóndor, el Moai, Don Graf, el Indio pícaro, Chispita, la Gotita de gas, Renacín, Jurelsín, los gatos, el vampiro y muchos más. Los que nadie elige aparecen de público en los minijuegos.</p>
+            <span class="eyebrow">Todos con modelo nuevo</span>
+            <h2 class="title">37 personajes <em>bien chilenos</em></h2>
+            <p class="lead">Rehicimos el elenco completo en estilo anime: Sonia, Nea, Violeta, Loreto, Chocman, Copihue, Piñera, el Vampiro de Talca, las tres Yeyé, la empanada, el completo, el Moai, los gatos y muchos más. Cada uno tiene su logo, sus frases y su propia pose de victoria. Los que nadie elige aparecen de público.</p>
           </div>
         </div>
         <div class="marquee faces" style="--t: 80s; margin-top: 34px"><div class="track" id="faces1"></div></div>
         <div class="marquee faces rev" style="--t: 90s"><div class="track" id="faces2"></div></div>
         <div class="wrap">
           <div class="duo">
-            <figure class="shot rv" style="margin: 0"><img src="img/leyendas/intro-3.jpg" alt="Personajes HD paseando por la fonda" loading="lazy" /><figcaption>✨ Personajes HD en la intro de Leyendas</figcaption></figure>
-            <figure class="shot rv" style="margin: 0; --d: 0.1s"><img src="img/leyendas/fonda-cerca.jpg" alt="Los jugadores en la entrada de la fonda" loading="lazy" /><figcaption>🎨 Se tiñen con tu color y caminan por todo el tablero</figcaption></figure>
+            <figure class="shot rv" style="margin: 0"><img src="img/leyendas/intro-5.jpg" alt="Chocman, Copihue, el Huaso y Nea en la entrada de la fonda" loading="lazy" /><figcaption>✨ Chocman, Copihue, el Huaso y Nea</figcaption></figure>
+            <figure class="shot rv" style="margin: 0; --d: 0.1s"><img src="img/leyendas/intro-2.jpg" alt="Loreto, la Empanada y Violeta conversando" loading="lazy" /><figcaption>💬 Loreto, la Empanada y Violeta</figcaption></figure>
           </div>
         </div>
       </section>
@@ -547,8 +548,8 @@
         <div class="wrap">
           <div class="center rv">
             <span class="eyebrow">Uno al final de cada ronda</span>
-            <h2 class="title">45 minijuegos <em>a la chilena</em></h2>
-            <p class="lead">Karts por Santiago y Concepción, batalla de gallos, Pictionary en la sala de clases, haciendo la cimarra, balaceras en el Metro, tejo, Black Jack con naipes curaos, ¡Se cae el cerro! en el Villarrica y muchos más. Con controles de Xbox, teclado o el celular.</p>
+            <h2 class="title">47 minijuegos <em>a la chilena</em></h2>
+            <p class="lead">Karts por Santiago y Concepción, batalla de gallos, Pictionary en la sala de clases, haciendo la cimarra, balaceras en el Metro, tejo, torneos de PokeBox, Hexagonía volcánica en el Villarrica y muchos más. Con controles de Xbox, teclado o el celular.</p>
           </div>
         </div>
         <div class="marquee" style="--t: 75s; margin-top: 34px"><div class="track" id="mg1"></div></div>
@@ -558,6 +559,22 @@
             <summary>Ver todos los minijuegos</summary>
             <div class="gallery" id="allGames"></div>
           </details>
+        </div>
+      </section>
+
+      <!-- victoria -->
+      <section id="victoria">
+        <div class="wrap">
+          <div class="center rv">
+            <span class="eyebrow">Después de cada minijuego</span>
+            <h2 class="title">Gana <em>con estilo</em></h2>
+            <p class="lead">El que gana posa con su propia celebración, dice su frase y se lleva el fondo: 15 lugares de Chile que se van turnando, de Rapa Nui a Torres del Paine. Los demás aplauden… o se tapan la cara.</p>
+          </div>
+          <figure class="shot rv" style="margin: 34px 0 0"><img src="img/victoria/paine.jpg" alt="Violeta gana con Torres del Paine de fondo; Chocman, Copihue y la Empanada quedan detrás" loading="lazy" /><figcaption>🏔️ Violeta en Torres del Paine</figcaption></figure>
+          <div class="duo" style="margin-top: 14px">
+            <figure class="shot rv" style="margin: 0"><img src="img/victoria/moai.jpg" alt="Chocman gana con los moais de Rapa Nui de fondo" loading="lazy" /><figcaption>🗿 Chocman en Rapa Nui</figcaption></figure>
+            <figure class="shot rv" style="margin: 0; --d: 0.1s"><img src="img/victoria/chiloe.jpg" alt="Sonia gana con los palafitos de Chiloé de fondo" loading="lazy" /><figcaption>🏘️ Sonia en los palafitos de Chiloé</figcaption></figure>
+          </div>
         </div>
       </section>
 
@@ -575,11 +592,11 @@
           <div class="feats">
             <div class="feat rv"><div class="e">🌐</div><b>Online sin servidor</b><p>Sala con código de 4 letras, conexión directa P2P.</p></div>
             <div class="feat rv" style="--d: 0.06s"><div class="e">🖥️</div><b>O en un solo PC</b><p>En la tele, pasándose el turno. Sin internet.</p></div>
-            <div class="feat rv" style="--d: 0.12s"><div class="e">📱</div><b>Desde el celular</b><p>Entra a una sala desde el navegador, con controles táctiles.</p></div>
+            <div class="feat rv" style="--d: 0.12s"><div class="e">📱</div><b>Desde el celular</b><p>En el navegador, con controles táctiles y el teléfono en horizontal.</p></div>
             <div class="feat rv" style="--d: 0.18s"><div class="e">🤖</div><b>Contra la CPU</b><p>Fácil, Medio, Difícil o Imposible. Usan objetos y juegan minijuegos.</p></div>
             <div class="feat rv"><div class="e">🕹️</div><b>Control de Xbox</b><p>En un PC, cada control maneja a su jugador.</p></div>
             <div class="feat rv" style="--d: 0.06s"><div class="e">👀</div><b>Modo espectador</b><p>Para transmitir en Discord sin mostrar secretos.</p></div>
-            <div class="feat rv" style="--d: 0.12s"><div class="e">🎵</div><b>Música por partida</b><p>Elige la música y ajusta cada volumen por separado.</p></div>
+            <div class="feat rv" style="--d: 0.12s"><div class="e">🎛️</div><b>Gráficos a tu medida</b><p>De Patata a Ultra, para que corra en tu PC o en tu teléfono.</p></div>
             <div class="feat rv" style="--d: 0.18s"><div class="e">🔄</div><b>Siempre al día</b><p>El instalador se actualiza solo con cada versión.</p></div>
           </div>
         </div>
@@ -811,35 +828,34 @@
 
       // ---------- personajes (caras) ----------
       ;(() => {
-        const T = [['chocman', 'Chocman', 1], ['moai', 'Moai', 1], ['mote', 'Mote con huesillo'], ['empanada', 'Empanada', 1], ['completo', 'Completo', 1], ['huaso', 'Huaso', 1], ['terremoto', 'Terremoto'], ['aji', 'Ají', 1], ['calico', 'Gata calicó', 1], ['gatonegro', 'Gato negro', 1], ['dongraf', 'Don Graf', 1], ['nalcaman', 'Nalcaman', 1], ['vampiro', 'Vampiro de Talca', 1], ['doctor', 'Doctor Parecido', 1], ['chilectrin', 'Chispita', 1], ['gasco', 'Gotita de gas', 1], ['renacin', 'Renacín', 1], ['popin', 'Popín', 1], ['jurelsin', 'Jurelsín', 1], ['prontin', 'Prontín'], ['epidemia', 'El Epidemia', 1], ['indio', 'Indio pícaro', 1], ['copihue', 'Copihue', 1], ['humita', 'Humita', 1], ['ohiggins', "O'Higgins"], ['prat', 'Arturo Prat'], ['pinera', 'Piñera', 1], ['lindorfo', 'Lindorfo'], ['sonia', 'Sonia', 1], ['niku', 'Niku', 1], ['nea', 'Nea', 1], ['violeta', 'Violeta', 1], ['superpollo', 'Super Pollo']]
-        // primero los HD, intercalados con los demás para que la cinta se vea variada
-        const hd = T.filter((t) => t[2]), rest = T.filter((t) => !t[2])
-        const mix = []
-        while (hd.length || rest.length) { if (hd.length) mix.push(hd.shift()); if (rest.length) mix.push(rest.shift()) }
-        const half = Math.ceil(mix.length / 2)
+        const T = [['sonia', 'Sonia'], ['chocman', 'Chocman'], ['empanada', 'Empanada'], ['violeta', 'Violeta'], ['moai', 'Moai'], ['huaso', 'Huaso'], ['copihue', 'Copihue'], ['vampiro', 'Vampiro de Talca'], ['calico', 'Gato calicó'], ['nea', 'Nea'], ['completo', 'Completo'], ['loreto', 'Loreto'], ['pinera', 'Piñera'], ['terremoto', 'Terremoto'], ['yeye_rubia', 'Yeyé rubia'], ['dongraf', 'Don Graf'], ['ohiggins', "O'Higgins"], ['aji', 'Ají'], ['niku', 'Niku'], ['superpollo', 'Super Pollo'], ['prat', 'Arturo Prat'], ['mote', 'Mote con huesillo'], ['yeye', 'Yeyé castaña'], ['gatonegro', 'Gato negro'], ['doctor', 'Doctor Parecido'], ['humita', 'Humita'], ['lindorfo', 'Lindorfo'], ['chilectrin', 'Chispita'], ['epidemia', 'El Epidemia'], ['yeye_pelirroja', 'Yeyé pelirroja'], ['indio', 'Indio pícaro'], ['gasco', 'Gotita de gas'], ['popin', 'Popín'], ['jurelsin', 'Jurelsín'], ['nalcaman', 'Nalcaman'], ['renacin', 'Renacín'], ['prontin', 'Prontín']]
+        const half = Math.ceil(T.length / 2)
         const fill = (id, list) => {
           const tr = document.getElementById(id)
-          for (const rep of [0, 1]) for (const [k, name, isHd] of list) {
-            const d = document.createElement('div'); d.className = 'face' + (isHd ? ' hd' : '')
+          for (const rep of [0, 1]) for (const [k, name] of list) {
+            const d = document.createElement('div'); d.className = 'face'
             if (rep) d.setAttribute('aria-hidden', 'true')
             d.innerHTML = `<img src="img/caras/${k}.webp" alt="${rep ? '' : name}" loading="lazy" width="118" height="118"><span>${name}</span>`
             tr.appendChild(d)
           }
         }
-        fill('faces1', mix.slice(0, half)); fill('faces2', mix.slice(half))
+        fill('faces1', T.slice(0, half)); fill('faces2', T.slice(half))
       })()
 
       // ---------- minijuegos ----------
       ;(() => {
         const G = [
-          ['kingegg', '🥚 Batalla contra King Egg', 'Jefe final estilo souls: rómpele la cáscara entre todos esquivando sus rodadas, saltos y la corona.'],
-          ['cerro', '🌋 ¡Se cae el cerro!', 'En el volcán Villarrica: las baldosas se caen al pisarlas. Salta, lánzate y agarra a los demás para ser el último en pie.'],
+          ['kingegg', '🥚 Batalla contra King Egg', 'Jefe final estilo souls: todos juntos contra un huevo de pesadilla, con espada, escudo o dos espadas.'],
+          ['pokexp', '🧪 PokeXpedition 33', 'Eres del SAG y bajas a rescatar crías de PokeBox en cuevas y minas de Chile… donde los adultos asustan. Experimental: se activa en Armar partida.'],
+          ['pelea', '🥊 Pelea en las alturas', 'Lucha de plataformas en una isla flotando encima de Chile. Todos contra todos.'],
+          ['costanera', '🚁 Escape Costanera', 'Cooperativo para 4: suban juntos desde el estacionamiento hasta el helicóptero. Experimental: se activa en Armar partida.'],
+          ['cerro', '🌋 Hexagonía volcánica', 'Cuatro pisos de baldosas flotando en el cráter del Villarrica. Cada una se cae al pisarla: gana el último en pie.'],
           ['claudio', '👑 Batalla contra Claudio Baile', 'Jefe final en la disco: todos bailan contra él con flechas y la barra muestra quién va ganando.'],
-          ['millonario', '💰 ¿Quién quiere ser millonario?', 'Don Francisco en HD te hace 12 preguntas con 50:50, llamada a un amigo y el público.'],
+          ['millonario', '💰 ¿Quién quiere ser millonario?', 'Don Francisco te hace 12 preguntas con 50:50, llamada a un amigo y el público.'],
           ['huevo', '🥚 Rompe el huevo', 'Duelo contra King Egg en su casilla: 60 segundos para romperle toda la cáscara.'],
-          ['pichulomon', '📦 PokeBox', 'Torneo por turnos: el Profesor Salmón te da tus 2 PokeBoxes chilenas y Quelte Quelte hace de réferi.'],
+          ['pichulomon', '📦 PokeBox', 'Torneo con animales chilenos: ñandú, pudú, chungungo, quiltro y más, cada uno con sus ataques. Quelte Quelte hace de árbitro.'],
           ['chacal', '🎺 El Chacal de la Trompeta', 'Concurso de canto: sigue la melodía o el Chacal toca la trompeta y ¡FUERAAA!'],
-          ['canto', '🎤 Batalla de gallos', 'Duelo de canto por turnos en el escenario, con las chicas Yeye bailando arriba de los parlantes.'],
+          ['canto', '🎤 Batalla de gallos', 'Duelo de canto por turnos en el escenario, al ritmo de las flechas.'],
           ['aura', '⚡ Batalla de aura', 'Carga un aura de fuego estilo anime y choca rayos en el desierto de Atacama.'],
           ['baile', '💃 Baile en la disco', 'Flechas al ritmo de la canción con DJ, láseres y público que celebra o abuchea.'],
           ['cimarra', '🎒 Haciendo la cimarra', '1 contra todos: escápate del colegio por una de las 3 salidas sin que te pille el inspector.'],
@@ -849,7 +865,7 @@
           ['kart-concepcion', '🏎️ Kart Penquista', 'En karts de competición por el puente Llacolén, con empanadas voladoras y cóndores.'],
           ['balacera-estacion', '🚂 Balacera en Estación Central', 'Todos contra todos bajo la nave de fierro, entre trenes de EFE.'],
           ['metro', '🔫 Balacera en el Metro', 'Todos contra todos en Baquedano (sin pasar la Bip).'],
-          ['pulenta', '🃏 La Pulenta', 'Cartas bien chilenas en la mesa de la abuela: vino, choclo, palta y mar. También en versión Plus.'],
+          ['pulenta', "🔥 La Pulenta Po'oe", 'Cartas bien chilenas en la mesa de la abuela: vino, choclo, palta y mar. Los +2 y +4 se acumulan.'],
           ['blackjack', '♠️ Black Jack', 'En mesa compartida contra el crupier del Casino de Viña, con naipes curaos.'],
           ['cachipun', '✊ Cachipún', 'Piedra, papel o tijera contra todos a la vez, con las manos al centro.'],
           ['pong', '🏓 Pong por ejes', 'Cada uno defiende su lado. El último en pie gana.'],
@@ -870,14 +886,14 @@
           ['palomas', '🕊️ Alimentar palomas', '3 palomas por jugador, y una puede volverse dorada.'],
           ['platanos', '🪙 Chauchas en el lote', 'En el lote baldío: salta por llantas y tubos, junta chauchas y aturde a los demás.'],
           ['golf', '⛳ Mini golf chileno', 'De La Moneda a Rapa Nui, esquivando moais.'],
-          ['cronometro', '⏱️ Cronómetro ciego', 'Detén el reloj justo en 10 segundos… pero a los 1.5 s se esconde.'],
+          ['cronometro', '⏱️ Cronómetro ciego', 'Detén el reloj justo en 5, 7 o 10 segundos… pero a los 1,5 s se esconde.'],
           ['dactilografo', '⌨️ Dactilógrafo', 'Escribe el texto lo más rápido que puedas, sin faltas.'],
           ['dibujo', '✏️ Copia el dibujo', 'En la galería: copia el dibujo chileno lo más parecido posible en 25 segundos.'],
           ['saltar', '🪢 Saltar la cuerda', 'Salta justo cuando pase la cuerda, como en el recreo.'],
           ['laberinto', '🍇 Laberinto del viñedo', 'Un laberinto de parras distinto cada vez, con neblina, barro y serruchos.'],
-          ['trauco', '🪓 El Trauco: La última cosecha', 'Terror en primera persona en Chiloé: lluvia, barro y algo que los observa entre los árboles.'],
+          ['trauco', '🪓 El Trauco: La última cosecha', 'Terror en primera persona en Chiloé: algo los observa entre los árboles. Experimental: se activa en Armar partida.'],
         ]
-        const src = (k) => (k === 'cerro' ? 'img/cerro.jpg' : `img/${k}.jpg`)
+        const src = (k) => `img/${k}.jpg`
         const row1 = G.filter((_, i) => i % 2 === 0), row2 = G.filter((_, i) => i % 2 === 1)
         const fill = (id, list) => {
           const tr = document.getElementById(id)
