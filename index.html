@@ -1036,7 +1036,7 @@
             .split(/\r?\n/)
             .map((l) => l.trim().replace(/^[-*]\s+/, '').replace(/\*\*|__|`/g, ''))
             .filter((l) => l && !/^#/.test(l))
-            .slice(0, 8)
+            .slice(0, 14)
           if (lines.length) {
             document.getElementById('newsTitle').textContent = `🆕 Novedades de la versión ${version}`
             const ul = document.getElementById('newsList')
