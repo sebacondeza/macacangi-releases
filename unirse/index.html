@@ -2,83 +2,70 @@
 <!--
   Página de invitación de Chilean Party (se publica en GitHub Pages de sebacondeza/macacangi-releases).
   Link: https://sebacondeza.github.io/macacangi-releases/unirse/#sala=ABCD&host=192.168.1.20:7777
-  Sala P2P directo (sin servidor ni IP): …/unirse/#sala=ABCD&host=p2p
+  Sala con conexión directa (sin servidor ni IP): …/unirse/#sala=ABCD&host=p2p
   Sala con contraseña: se agrega &clave=1 (solo el aviso; la contraseña nunca va en el link)
   Solo espectador: se agrega &mirar=1
   Los datos van después del # (no llegan al servidor). Abre macacangi://unirse?sala=…&host=… en el juego.
+  En un teléfono no hay app: el botón principal es jugar en el navegador (../jugar/) y no se intenta abrir macacangi://.
+  Mismo estilo que «En línea» en el juego (src/components/enLinea.css). Usa ../img/unirse/ (fondo y brochazos).
 -->
 <html lang="es">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Únete a Chilean Party</title>
     <meta name="description" content="Te invitaron a una partida de Chilean Party, el juego de tablero gratis para jugar con amigos." />
-    <meta property="og:title" content="¡Te invitaron a Chilean Party! 🍻" />
-    <meta property="og:description" content="Toca el link para abrir el juego y entrar a la sala." />
-    <meta property="og:image" content="https://sebacondeza.github.io/macacangi-releases/icon.png" />
+    <meta name="theme-color" content="#0d1238" />
+    <meta property="og:title" content="¡Te invitaron a Chilean Party!" />
+    <meta property="og:description" content="Toca el link para entrar a la sala." />
+    <meta property="og:image" content="https://sebacondeza.github.io/macacangi-releases/img/unirse/fonda.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="../icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
     <style>
-      :root {
-        --bg: #5d3a1a;
-        --panel: #fbf3e2;
-        --ink: #2a1c10;
-        --muted: #7a6650;
-        --red: #c62828;
-        --blue: #1565c0;
-        --line: #c9b58c;
-      }
       * { box-sizing: border-box; }
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        padding: 16px;
-        font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
-        color: var(--ink);
-        background: repeating-linear-gradient(90deg, #5d3a1a 0 40px, #63401e 40px 80px);
-      }
-      .card {
-        width: 100%;
-        max-width: 520px;
-        background: var(--panel);
-        border: 6px solid #3b2a1a;
-        border-radius: 24px;
-        padding: 28px 24px;
-        box-shadow: 0 20px 60px #0008;
-        text-align: center;
-      }
-      img { width: 88px; height: 88px; }
-      h1 { margin: 8px 0 4px; font-size: 30px; font-weight: 900; color: var(--red); letter-spacing: 0.5px; }
-      h1 span { color: var(--blue); }
-      p { margin: 6px 0; }
-      .muted { color: var(--muted); font-size: 14px; }
-      .room { margin: 18px 0; display: grid; gap: 8px; }
-      .room div { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #fff; border: 2px solid var(--line); border-radius: 12px; padding: 10px 14px; }
-      .room b { font-family: ui-monospace, Consolas, monospace; font-size: 20px; color: var(--blue); user-select: all; word-break: break-all; }
-      .btn { display: block; width: 100%; margin-top: 10px; padding: 14px 18px; border-radius: 14px; border: 3px solid var(--ink); font-size: 18px; font-weight: 900; text-decoration: none; cursor: pointer; box-shadow: 0 4px 0 var(--ink); }
-      .btn.open { background: #e53935; color: #fff; }
-      .btn.get { background: #ffd54f; color: var(--ink); margin-top: 0; }
-      .btn.get.alt { background: #fff3c4; }
-      .btn small { display: block; margin-top: 2px; font-size: 12px; font-weight: 700; color: var(--muted); }
-      .get-box { margin-top: 16px; padding: 12px; border: 2px dashed var(--line); border-radius: 16px; background: #fff8; }
-      .get-title { margin: 0 0 10px; font-weight: 900; }
-      .get-title small { color: var(--muted); font-weight: 700; }
-      .get-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-      @media (max-width: 420px) { .get-grid { grid-template-columns: 1fr; } }
-      .linux { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 800; color: var(--blue); }
-      .btn.web { background: #fff; color: var(--ink); }
-      .btn:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--ink); }
-      .bad { color: var(--red); font-weight: 700; }
-      .lock { background: #f3e5f5; border: 2px solid #6a1b9a; color: #4a148c; border-radius: 12px; padding: 10px 14px; margin: 0 0 12px; }
-      .help { margin-top: 18px; text-align: left; font-size: 14px; color: var(--muted); }
-      .help li { margin: 4px 0; }
-      .brand-sub { display: block; font-size: 0.45em; letter-spacing: 3px; color: #ffd54f; line-height: 1; }
-          /* Logo épico (igual que en el juego) */
+      [hidden] { display: none !important; }
+      html { background: #120a2e; }
+      body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 22px; padding: 28px 16px; font: 700 16px/1.45 Nunito, system-ui, sans-serif; color: #fff; }
+      /* el cuadro de la fonda, el mismo de la pantalla de inicio */
+      body::before { content: ''; position: fixed; inset: 0; z-index: -1; background: linear-gradient(#070a2266, #070a2233 40%, #070a22a6), url('../img/unirse/fonda.jpg') center / cover; }
+      main { width: min(520px, calc(100vw - 32px)); padding: 24px 28px 22px; border-radius: 20px 28px 18px 30px; background: #0d1238e8; }
+      h2 { margin: 0; font: 400 36px/1.05 Bangers, Impact, sans-serif; letter-spacing: 1px; }
+      p { margin: 6px 0 0; color: #cfd6ff; }
+      a { color: #ffe08a; }
+
+      .codigo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 16px; }
+      .codigo span { display: grid; place-items: center; height: 88px; border: 3px solid #ffffff7a; border-radius: 14px 18px 13px 19px; background: #060922c9; font: 400 58px/1 Bangers, Impact, sans-serif; color: #ffe08a; }
+      .codigo span:nth-child(even) { border-radius: 18px 13px 19px 14px; }
+      .host b { color: #fff; user-select: all; word-break: break-all; }
+      .clave { margin-top: 14px; padding: 10px 14px; border-radius: 12px 15px 11px 16px; background: #ffffff1a; color: #fff; }
+
+      /* botón de brochazo: la forma viene de la máscara y el color, de --c (abajo) y --l (la parte cargada de pintura) */
+      .pincel { --c: #1a2158; --l: #2f3c8c; --m: url('../img/unirse/brocha3.webp'); position: relative; isolation: isolate; display: grid; place-items: center; align-content: center; min-height: 64px; margin-top: 8px; padding: 0 20px; color: #fff; text-align: center; text-decoration: none; font: 400 24px/1 Bangers, Impact, sans-serif; letter-spacing: 1px; text-shadow: 0 2px 0 #0006; transition: transform 0.16s cubic-bezier(0.2, 1.5, 0.4, 1); }
+      .pincel::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(172deg, var(--l) 34%, var(--c) 36%); -webkit-mask: var(--m) center / 100% 100% no-repeat; mask: var(--m) center / 100% 100% no-repeat; transition: filter 0.16s; }
+      .pincel.grande { min-height: 82px; margin-top: 18px; font-size: 34px; }
+      .pincel.rojo { --c: #b3222c; --l: #e2452f; --m: url('../img/unirse/brocha1.webp'); }
+      .pincel.azul { --c: #14539c; --l: #2a83cf; --m: url('../img/unirse/brocha2.webp'); }
+      .pincel:hover, .pincel:focus-visible { transform: scale(1.04) rotate(-1deg); outline: none; }
+      .pincel:hover::before, .pincel:focus-visible::before { filter: brightness(1.22); }
+      .pincel:focus-visible { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
+      .pincel:active { transform: scale(0.97); }
+
+      .bajar { margin-top: 18px; padding-top: 16px; border-top: 2px solid #ffffff26; }
+      .bajar p { margin: 0; }
+      .bajar .otras { margin-top: 8px; font-size: 15px; }
+      details { margin-top: 14px; color: #cfd6ff; }
+      summary { cursor: pointer; font-weight: 800; padding: 6px 0; }
+      details ul { margin: 4px 0 0; padding-left: 20px; }
+      details li { margin: 6px 0; }
+      @media (max-width: 480px) { main { padding: 20px 18px 18px; } h2 { font-size: 31px; } .codigo span { height: 76px; font-size: 48px; } .pincel.grande { font-size: 29px; } }
+      @media (prefers-reduced-motion: reduce) { .pincel { transition: none; } .epic-logo .epic-shine { animation: none; } }
+
+      /* Logo épico (igual que en el juego) */
       .epic-h1 { margin: 0; line-height: 1; }
-      .epic-logo { --fs: clamp(36px, 9vw, 54px); display: inline-flex; flex-direction: column; align-items: center; line-height: 0.9; perspective: 600px; text-shadow: none; letter-spacing: 0; color: inherit; }
-      .epic-logo.xl { --fs: clamp(56px, 11vw, 140px); }
-      .epic-logo.sm { --fs: 30px; }
+      .epic-logo { --fs: clamp(44px, 12vw, 68px); display: inline-flex; flex-direction: column; align-items: center; line-height: 0.9; perspective: 600px; text-shadow: none; letter-spacing: 0; color: inherit; }
       .epic-main {
         display: grid; font-family: Anton, Impact, sans-serif; font-size: var(--fs); letter-spacing: 0.04em; white-space: nowrap;
         transform: rotateX(16deg) scaleY(1.08); transform-origin: 50% 100%;
@@ -102,93 +89,85 @@
         animation: epic-shine 4.5s 0.8s ease-in-out infinite;
       }
       @keyframes epic-shine { 0% { background-position: 120% 0; } 35%, 100% { background-position: -40% 0; } }
-      .epic-sub { display: flex; align-items: center; gap: calc(var(--fs) * 0.14); margin-top: calc(var(--fs) * 0.1); }
-      .epic-sub i { display: block; width: calc(var(--fs) * 0.9); height: calc(var(--fs) * 0.06); border-radius: 2px; background: linear-gradient(90deg, transparent, #d50000 30%, #ff5252 70%, #ffd54f); box-shadow: 0 0 10px #ff1744aa; }
-      .epic-sub i:last-child { transform: scaleX(-1); }
-      .epic-logo .epic-sub span {
-        font-family: Anton, Impact, sans-serif; font-size: calc(var(--fs) * 0.32); letter-spacing: 0.32em; margin-right: -0.32em; white-space: nowrap;
-        color: transparent; -webkit-background-clip: text; background-clip: text;
-        background-image: linear-gradient(180deg, #ffffff 0%, #ffc4c4 40%, #e10600 52%, #ff5a4a 100%);
-        filter: drop-shadow(0 2px 0 #3a0000) drop-shadow(0 0 8px #ff174488);
-      }
-      .epic-logo.sm .epic-sub { margin-top: 2px; }
-      .epic-logo.sm .epic-sub i { display: none; }
-      .epic-logo.sm .epic-main { transform: none; }
     </style>
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <main class="card">
-      <img src="../icon.png" alt="" />
-      <h1 class="epic-h1"><div class="epic-logo" role="img" aria-label="Chilean Party"><div class="epic-main" aria-hidden="true"><span class="epic-back">CHILEAN PARTY</span><span class="epic-front">CHILEAN PARTY</span><span class="epic-shine">CHILEAN PARTY</span></div></div></h1>
+    <h1 class="epic-h1"><div class="epic-logo" role="img" aria-label="Chilean Party"><div class="epic-main" aria-hidden="true"><span class="epic-back">CHILEAN PARTY</span><span class="epic-front">CHILEAN PARTY</span><span class="epic-shine">CHILEAN PARTY</span></div></div></h1>
+    <main>
       <div id="ok" hidden>
-        <p id="inviteText">¡Te invitaron a una partida!</p>
-        <div class="room">
-          <div><span>Sala</span><b id="code"></b></div>
-          <div><span id="hostLabel">IP del anfitrión</span><b id="host"></b></div>
-        </div>
-        <p id="locked" class="lock" hidden>🔒 Esta sala tiene <b>contraseña</b>. No va en el link: pídesela al anfitrión y escríbela en el juego al entrar.</p>
-        <a id="open" class="btn open" href="#">🎲 Abrir el juego y unirme</a>
-        <p class="muted">Si tu navegador pregunta, permite abrir <b>Chilean Party</b>.</p>
-        <section class="get-box">
-          <p class="get-title">⬇️ ¿No lo tienes? Descárgalo <small id="ver"></small></p>
-          <div class="get-grid">
-            <a id="dlSetup" class="btn get" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">
-              💿 Instalador<small>Windows · se actualiza solo · recomendado</small>
-            </a>
-            <a id="dlPortable" class="btn get alt" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">
-              🎒 Portable<small>Windows · un solo .exe, sin instalar</small>
-            </a>
-          </div>
-          <a id="dlLinux" class="linux" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">🐧 Linux / Steam Deck (AppImage)</a>
-          <p id="dlNote" class="muted" hidden>✅ La descarga empezó. Ábrelo una vez y vuelve a tocar el link de invitación.</p>
+        <h2 id="inviteText">Te invitaron a una sala</h2>
+        <div id="code" class="codigo" role="img"></div>
+        <p id="hostRow" class="host" hidden>IP del anfitrión: <b id="host"></b></p>
+        <p id="locked" class="clave" hidden>Esta sala tiene <b>contraseña</b>. No va en el link: pídesela al anfitrión.</p>
+        <a id="web" class="pincel" href="#" hidden>Jugar en el navegador</a>
+        <a id="open" class="pincel rojo grande" href="#">Abrir el juego</a>
+        <p id="openNote">Si el navegador pregunta, permite abrir Chilean Party.</p>
+        <p id="soloPc" hidden>Este link solo funciona con el juego instalado en un computador. Ábrelo desde ahí.</p>
+        <section id="bajar" class="bajar">
+          <p>¿No tienes el juego? Es gratis. Instálalo, ábrelo una vez y vuelve a este link.</p>
+          <a id="dlSetup" class="pincel azul" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">Descargar para Windows</a>
+          <p class="otras">
+            También <a id="dlPortable" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">portable, sin instalar</a> o para
+            <a id="dlLinux" href="https://github.com/sebacondeza/macacangi-releases/releases/latest">Linux y Steam Deck</a>. <span id="ver"></span>
+          </p>
+          <p id="dlNote" class="clave" hidden>La descarga empezó. Abre el juego una vez y vuelve a este link.</p>
         </section>
-        <a id="web" class="btn web" href="#" hidden>🌐 Jugar en el navegador</a>
-        <ul class="help" id="helpIp">
-          <li>En Windows elige el <b>Instalador</b> (se actualiza solo) o el <b>Portable</b>. Ábrelo una vez y vuelve a tocar el link.</li>
-          <li>¿No se abre? En el juego ve a <b>Online → Unirse por IP</b> y escribe la IP y el código de arriba.</li>
-          <li>Si no conecta y están en redes distintas, usen Tailscale (gratis) y pidan el link de nuevo.</li>
-        </ul>
-        <ul class="help" id="helpP2p" hidden>
-          <li>Sala <b>P2P directo</b>: se conectan directo al PC del anfitrión, sin servidor ni IP.</li>
-          <li>En Windows elige el <b>Instalador</b> (se actualiza solo) o el <b>Portable</b>. Ábrelo una vez y vuelve a tocar el link. También puedes jugar en el navegador.</li>
-          <li>¿No se abre? En el juego ve a <b>Online → 🌐 P2P directo → Unirse</b> y escribe el código de arriba.</li>
-          <li>Si no logra conectar (algunas redes no permiten la conexión directa), usen Tailscale (gratis) y el modo por IP.</li>
-        </ul>
+        <details>
+          <summary>¿No puedes entrar?</summary>
+          <ul>
+            <li id="ayudaDirecta">Abre el juego, entra a <b>En línea</b> y escribe el código de arriba.</li>
+            <li id="ayudaIp" hidden>Abre el juego, entra a <b>En línea</b>, marca <b>Conectarse por IP</b> y escribe la IP y el código de arriba.</li>
+            <li>El anfitrión tiene que seguir en la sala.</li>
+            <li>Algunas redes no dejan conectarse directo. Prueben con otra red o usen Tailscale (gratis) y la conexión por IP.</li>
+          </ul>
+        </details>
       </div>
-      <p id="bad" class="bad" hidden>Este link de invitación está incompleto. Pídele al anfitrión que lo copie de nuevo.</p>
+      <div id="bad" hidden>
+        <h2>Este link está incompleto</h2>
+        <p>Pídele al anfitrión que lo copie de nuevo. Si tienes el código de 4 letras, también puedes escribirlo en el juego, en <b>En línea</b>.</p>
+        <a class="pincel rojo grande" href="../jugar/">Jugar en el navegador</a>
+      </div>
     </main>
     <script>
+      const $ = (id) => document.getElementById(id)
       const q = new URLSearchParams(location.hash.slice(1))
       const code = (q.get('sala') || '').trim().toUpperCase()
       const host = (q.get('host') || '').trim()
       const valid = /^[A-Z]{4}$/.test(code) && /^[\w.\-:[\]]{1,80}$/.test(host)
+      // el iPad se presenta como Mac: se reconoce por la pantalla táctil
+      const telefono = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)
       if (valid) {
-        document.getElementById('ok').hidden = false
-        document.getElementById('code').textContent = code
         const p2p = host === 'p2p'
         const locked = q.get('clave') === '1'
         const spectate = q.get('mirar') === '1'
-        document.getElementById('locked').hidden = !locked
-        document.getElementById('inviteText').textContent = spectate ? 'Te invitaron a mirar una partida.' : '¡Te invitaron a una partida!'
-        document.getElementById('host').textContent = p2p ? 'P2P directo' : host
-        if (p2p) {
-          document.getElementById('hostLabel').textContent = 'Conexión'
-          document.getElementById('helpIp').hidden = true
-          document.getElementById('helpP2p').hidden = false
-          // versión web sin servidor (publicada en ../jugar/)
-          const web = document.getElementById('web')
-          web.href = `../jugar/?sala=${code}&p2p=1${locked ? '&clave=1' : ''}`
-          web.hidden = spectate
-        }
+        $('ok').hidden = false
+        $('code').setAttribute('aria-label', `Código de la sala: ${code}`)
+        for (const l of code) $('code').appendChild(document.createElement('span')).textContent = l
+        $('locked').hidden = !locked
+        if (spectate) $('inviteText').textContent = 'Te invitaron a mirar una partida'
+        $('host').textContent = host
+        $('hostRow').hidden = p2p
+        $('ayudaIp').hidden = p2p
+        $('ayudaDirecta').hidden = !p2p
+        // versión web sin servidor (publicada en ../jugar/): solo salas de conexión directa, y no sirve para mirar
+        const web = p2p && !spectate
+        $('web').hidden = !web
+        if (web) $('web').href = `../jugar/?sala=${code}&p2p=1${locked ? '&clave=1' : ''}`
         const url = `macacangi://unirse?sala=${code}&host=${encodeURIComponent(host)}${locked ? '&clave=1' : ''}${spectate ? '&mirar=1' : ''}`
-        if (spectate) document.getElementById('open').textContent = '👀 Abrir el juego y mirar'
-        document.getElementById('open').href = url
-        // intenta abrir el juego al tiro (el navegador pide permiso)
-        setTimeout(() => (location.href = url), 400)
+        $('open').href = url
+        if (spectate) $('open').textContent = 'Abrir el juego y mirar'
+        if (telefono) {
+          for (const id of ['open', 'openNote', 'bajar']) $(id).hidden = true
+          $('soloPc').hidden = web
+          $('web').className = 'pincel rojo grande'
+          $('web').textContent = 'Entrar a la sala'
+        } else {
+          $('openNote').after($('web')) // en el PC, primero el juego instalado
+          // intenta abrir el juego al tiro (el navegador pide permiso)
+          setTimeout(() => (location.href = url), 400)
+        }
       } else {
-        document.getElementById('bad').hidden = false
+        $('bad').hidden = false
       }
 
       // Descarga directa: se busca la última versión y los botones bajan el archivo al tiro
@@ -201,14 +180,14 @@
       fetch('https://api.github.com/repos/sebacondeza/macacangi-releases/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
         .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
         .then((rel) => {
-          document.getElementById('ver').textContent = `· versión ${String(rel.tag_name || '').replace(/^v/, '')}`
+          $('ver').textContent = `Versión ${String(rel.tag_name || '').replace(/^v/, '')}.`
           for (const [id, re] of Object.entries(ASSETS)) {
             const asset = (rel.assets || []).find((a) => re.test(a.name))
-            const el = document.getElementById(id)
+            const el = $(id)
             if (!asset || !/^https:\/\/github\.com\//.test(asset.browser_download_url)) continue
             el.href = asset.browser_download_url
             el.title = `${asset.name} · ${(asset.size / 1048576).toFixed(0)} MB`
-            el.addEventListener('click', () => (document.getElementById('dlNote').hidden = false))
+            el.addEventListener('click', () => ($('dlNote').hidden = false))
           }
         })
         .catch(() => {})
