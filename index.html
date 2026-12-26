@@ -3,14 +3,14 @@
   Página para compartir y descargar Chilean Party (raíz del GitHub Pages de sebacondeza/macacangi-releases):
   https://sebacondeza.github.io/macacangi-releases/
   Se publica copiando invite/ a la raíz de ese repo (img/, unirse/ e index.html). La web sin servidor va en jugar/.
-  Rediseño 14-dic-2026: enfocada en el modo Leyendas. Al día con la 0.1.62 (25-dic-2026). Capturas en img/leyendas/ (sacadas del juego), caras en img/caras/.
+  Rediseño 14-dic-2026: enfocada en el modo Leyendas. Al día con la 0.1.64 (26-dic-2026). Capturas en img/leyendas/ (sacadas del juego), caras en img/caras/.
 -->
 <html lang="es">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Chilean Party: Leyendas · party game chileno gratis con tablero 3D</title>
-    <meta name="description" content="Chilean Party Leyendas: una fonda en 3D que va del mediodía a la medianoche, chauchas, gaviotas de oro, 25 objetos, 57 minijuegos y un jefe final (King Egg, Claudio Baile o Don Francisco). Gratis para Windows, Linux y el navegador." />
+    <meta name="description" content="Chilean Party Leyendas: una fonda en 3D que va del mediodía a la medianoche, chauchas, gaviotas de oro, 25 objetos, 59 minijuegos y un jefe final (King Egg, Claudio Baile o Don Francisco). Gratis para Windows, Linux y el navegador." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://sebacondeza.github.io/macacangi-releases/" />
     <meta name="google-site-verification" content="C3hAZkJav9RDWLQu-9aS6Bcg-3XktcgtZqG92izZudA" />
@@ -20,18 +20,18 @@
     <meta property="og:site_name" content="Chilean Party" />
     <meta property="og:url" content="https://sebacondeza.github.io/macacangi-releases/" />
     <meta property="og:title" content="Chilean Party: Leyendas · la fonda te espera" />
-    <meta property="og:description" content="Party game chileno gratis: tablero 3D de la fonda, 57 minijuegos, 37 personajes y un jefe final esperándote a medianoche. Windows, Linux y navegador." />
+    <meta property="og:description" content="Party game chileno gratis: tablero 3D de la fonda, 59 minijuegos, 37 personajes y un jefe final esperándote a medianoche. Windows, Linux y navegador." />
     <meta property="og:image" content="https://sebacondeza.github.io/macacangi-releases/img/leyendas/hero-noche.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Chilean Party: Leyendas · la fonda te espera" />
-    <meta name="twitter:description" content="Party game chileno gratis: tablero 3D de la fonda, 57 minijuegos, 37 personajes y un jefe final esperándote a medianoche." />
+    <meta name="twitter:description" content="Party game chileno gratis: tablero 3D de la fonda, 59 minijuegos, 37 personajes y un jefe final esperándote a medianoche." />
     <meta name="twitter:image" content="https://sebacondeza.github.io/macacangi-releases/img/leyendas/hero-noche.jpg" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Chilean Party",
-        "description": "Party game gratis para jugar con amigos: modo Leyendas con tablero 3D de la fonda, 57 minijuegos, jefes finales y partidas online P2P.",
+        "description": "Party game gratis para jugar con amigos: modo Leyendas con tablero 3D de la fonda, 59 minijuegos, jefes finales y partidas online P2P.",
         "url": "https://sebacondeza.github.io/macacangi-releases/",
         "applicationCategory": "GameApplication",
         "operatingSystem": ["Windows 10", "Windows 11", "Linux", "Web browser"],
@@ -410,7 +410,7 @@
     <main>
       <div class="wrap">
         <div class="stats">
-          <div class="stat rv"><b data-count="57">57</b><span>minijuegos</span></div>
+          <div class="stat rv"><b data-count="59">59</b><span>minijuegos</span></div>
           <div class="stat rv" style="--d: 0.08s"><b data-count="37">37</b><span>personajes</span></div>
           <div class="stat rv" style="--d: 0.16s"><b data-count="25">25</b><span>objetos</span></div>
           <div class="stat rv" style="--d: 0.24s"><b data-count="3">3</b><span>jefes finales</span></div>
@@ -566,8 +566,8 @@
         <div class="wrap">
           <div class="center rv">
             <span class="eyebrow">Uno al final de cada ronda</span>
-            <h2 class="title">57 minijuegos <em>a la chilena</em></h2>
-            <p class="lead">Karts por Santiago y Concepción, batalla de gallos, Pictionary en la sala de clases, haciendo la cimarra, balaceras en el Metro, tejo, torneos de PokeBox, Gran Golf por nueve lugares de Chile, taca taca, bolitas a La Troya y muchos más. Con controles de Xbox, teclado o el celular.</p>
+            <h2 class="title">59 minijuegos <em>a la chilena</em></h2>
+            <p class="lead">Karts por Santiago y Concepción, batalla de gallos, Pictionary en la sala de clases, haciendo la cimarra, balaceras en el Metro, guerra por el pisco en el desierto, un juego de cartas para la Reina, tejo, torneos de PokeBox, Gran Golf por nueve lugares de Chile, taca taca, bolitas a La Troya y muchos más. Con controles de Xbox, teclado o el celular.</p>
           </div>
         </div>
         <div class="marquee" style="--t: 75s; margin-top: 34px"><div class="track" id="mg1"></div></div>
@@ -904,6 +904,8 @@
       // ---------- minijuegos ----------
       ;(() => {
         const G = [
+          ['guerra', '⚔️ Guerra', 'Chile contra Perú en el desierto, por equipos: roba la damajuana de pisco del rival, vacíala en el alambique y que reviente todo. Con 12 armas, de la katana a la bazuca.'],
+          ['carta', "💌 Carta pa\' la Reina", 'Juego de cartas de 2 a 8: adivina, mira y desafía a los demás para que tu carta de amor sea la que llega.'],
           ['kingegg', '🥚 Batalla contra King Egg', 'Jefe final estilo souls: todos juntos contra un huevo de pesadilla, con golpe fuerte, parry, rodar y fijar al jefe.'],
           ['pokexp', '🧪 PokeXpedition 33', 'Eres del SAG y bajas a rescatar crías de PokeBox en cuevas y minas de Chile… donde los adultos asustan. Experimental: se activa en Armar partida.'],
           ['azotea', '🏙️ Última Azotea', 'Hordas de infectados en la azotea de la Gran Torre Costanera: aguanten juntos 5 oleadas y después el último en pie se va en helicóptero. Experimental: se activa en Armar partida.'],
@@ -911,7 +913,7 @@
           ['grangolf', '🏌️ Gran Golf', 'Golf en tercera persona por nueve lugares de Chile, de San Pedro a Punta Arenas y Rapa Nui, con saltos, rampas y poderes.'],
           ['tacataca', '⚽ Taca taca', 'Rojos contra azules en la mesa del bar: cada uno maneja sus barras y gana el primero en 5 goles.'],
           ['ollas', '🍲 Ollas a presión', 'Deja ollas que revientan en cruz, rompe fardos y arranca de las tuyas. Tres rondas.'],
-          ['bolones', '⛄ Bolones de nieve', 'Parado sobre un bolón en la Laguna del Inca: choca a los demás y bótalos al agua.'],
+          ['bolones', '⛄ Bolones de nieve', 'Parado sobre un bolón en la Laguna del Inca: hazlo crecer rodando, choca a los demás y bótalos al agua.'],
           ['laseres', '🚨 Láseres en la bóveda', '45 láseres, cada vez más rápidos, y solo 3 vidas. El verde no se salta.'],
           ['ciegas', '🕯️ Laberinto a ciegas', 'Memoriza el laberinto antes de que corten la luz y encuentra la salida.'],
           ['loteo', '🚩 Loteo brujo', 'Cada cuadro que pisas es tuyo y nadie más puede pasar. Gana quien junte más terreno.'],
@@ -932,10 +934,10 @@
           ['pictionary', '🎨 Pictionary chileno', 'En la sala de clases: uno dibuja una palabra bien chilena y los demás adivinan.'],
           ['kart-santiago', '🚕 Kart Santiaguino', 'Por Santiago: Templo Votivo, Estación Central, Costanera, La Moneda y el Mapocho.'],
           ['kart-concepcion', '🏎️ Kart Penquista', 'En karts de competición por el puente Llacolén, con empanadas voladoras y cóndores.'],
-          ['balacera-estacion', '🚂 Balacera en Estación Central', 'Todos contra todos bajo la nave de fierro, entre trenes de EFE.'],
-          ['metro', '🔫 Balacera en el Metro', 'Todos contra todos en Baquedano (sin pasar la Bip).'],
-          ['pulenta', "🔥 La Pulenta Po'oe", 'Cartas bien chilenas en la mesa de la abuela: vino, choclo, palta y mar. Los +2 y +4 se acumulan.'],
-          ['blackjack', '♠️ Black Jack', 'En mesa compartida contra el crupier del Casino de Viña, con naipes curaos.'],
+          ['balacera-estacion', '🚂 Balacera en Estación Central', 'Todos contra todos bajo la nave de fierro, entre trenes que pasan de verdad. Metralleta, escopeta y rifle están en el piso.'],
+          ['metro', '🔫 Balacera en el Metro', 'Todos contra todos en Baquedano: busca armas en el piso, cruza por las vías y ojo, que el metro atropella.'],
+          ['pulenta', "🔥 La Pulenta Po'oe", 'Cartas bien chilenas en primera persona, sentado a la mesa de la abuela: vino, choclo, palta y mar. Los +2 y +4 se acumulan.'],
+          ['blackjack', '♠️ Black Jack', 'En mesa compartida: el crupier del Casino de Viña baraja, reparte y paga delante tuyo.'],
           ['cachipun', '✊ Cachipún', 'Piedra, papel o tijera contra todos a la vez, cada personaje con su propia mano.'],
           ['pong', '🏓 Pong por ejes', 'Cada uno defiende su lado. El último en pie gana.'],
           ['impostor', '🕵️ El Impostor', 'Todos tienen la palabra menos uno. A votar quién anda perdido.'],
